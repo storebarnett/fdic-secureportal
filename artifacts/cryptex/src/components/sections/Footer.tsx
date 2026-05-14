@@ -34,10 +34,9 @@ export default function Footer() {
 
             <div className="mb-6">
               <img
-                src="/fdic-nobg.png"
+                src="/fdic-bluebackground.webp"
                 alt="FDIC"
-                className="h-8 object-contain mb-4"
-                style={{ filter: "brightness(0) invert(1) opacity(0.35)" }}
+                className="h-7 object-contain mb-4 rounded-md opacity-60"
               />
               <p className="text-white/40 text-sm leading-relaxed max-w-xs">
                 Protecting FDIC-insured institutions with real-time fraud detection, transaction monitoring, and automated compliance since 1933.

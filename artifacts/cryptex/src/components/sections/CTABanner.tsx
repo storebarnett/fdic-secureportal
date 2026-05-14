@@ -22,10 +22,10 @@ export default function CTABanner() {
           <div className="relative z-10">
             <div className="flex justify-center mb-8">
               <img
-                src="/fdic-nobg.png"
-                alt="FDIC"
-                className="h-16 object-contain"
-                style={{ filter: "brightness(0) invert(1) opacity(0.85)" }}
+                src="/fdic-bluebackground.webp"
+                alt="FDIC Federal Deposit Insurance Corporation"
+                className="h-20 object-contain rounded-2xl"
+                style={{ boxShadow: "0 0 40px rgba(93,95,239,0.25)" }}
               />
             </div>
             <h2 className="text-4xl lg:text-6xl font-bold text-white tracking-tight mb-5">
