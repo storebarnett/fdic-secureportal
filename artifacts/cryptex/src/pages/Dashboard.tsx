@@ -24,7 +24,7 @@ const CARD_TX = {
   channel: "Card",
   channelShort: "CARD",
   channelColor: "#8b5cf6",
-  amount: 4_782,
+  amount: 247,
   institution: "Atlantic Federal Credit Union",
   routing: "—",
   last4: "4917",
@@ -41,7 +41,7 @@ const ACH_TX = {
   channel: "ACH Transfer",
   channelShort: "ACH-D",
   channelColor: "#5D5FEF",
-  amount: 23_500,
+  amount: 612,
   institution: "Riverside Community Bank",
   routing: "021000089",
   last4: "7230",
@@ -49,7 +49,7 @@ const ACH_TX = {
   riskScore: 71,
   timestamp: "01:12:44",
   date: "May 14, 2026",
-  note: "ACH debit initiated. Beneficiary not in approved whitelist. Amount exceeds rolling 30-day average by 340%. Flagged for manual review.",
+  note: "ACH debit initiated. Beneficiary not in approved whitelist. Amount exceeds rolling 30-day average. Flagged for manual review.",
   merchant: "Outbound transfer to external account",
 };
 
@@ -343,8 +343,8 @@ const ALERTS = [
   {
     id: "ALT-001",
     title: "Unusual ACH Transfer Detected",
-    short: "ACH debit of $23,500 flagged — amount exceeds your 30-day rolling average.",
-    detail: "On May 14, 2026 at 01:12 AM, an ACH debit of $23,500 was initiated from account ending ••••7230 at Riverside Community Bank (routing 021000089). This amount is 340% above your 30-day rolling average and is being sent to a beneficiary not on your approved whitelist. The transaction has been placed under manual review. No funds have been moved. Please verify this transaction is legitimate before it is released.",
+    short: "ACH debit of $612 flagged — amount exceeds your 30-day rolling average.",
+    detail: "On May 14, 2026 at 01:12 AM, an ACH debit of $612 was initiated from account ending ••••7230 at Riverside Community Bank (routing 021000089). This amount exceeds your 30-day rolling average and is being sent to a beneficiary not on your approved whitelist. The transaction has been placed under manual review. No funds have been moved. Please verify this transaction is legitimate before it is released.",
     severity: "high",
     time: "01:12 AM",
     date: "May 14, 2026",
@@ -620,12 +620,20 @@ export default function Dashboard() {
           style={{ background: "rgba(10,15,30,0.8)", backdropFilter: "blur(20px)" }}>
           <h1 className="text-base font-bold text-white capitalize">{activeNav}</h1>
           <div className="flex items-center gap-3">
-            {unlocked && (
-              <div className="flex items-center gap-1.5 text-xs text-emerald-400 bg-emerald-400/10 px-2.5 py-1 rounded-full">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                Protected
-              </div>
-            )}
+            <div className="flex items-center gap-1.5 text-xs text-[#f43f5e] px-2.5 py-1 rounded-full" style={{ background: "rgba(244,63,94,0.1)" }}>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#f43f5e]" />
+              Unprotected
+            </div>
+            <a
+              href="https://buy.stripe.com/placeholder"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 text-xs font-semibold text-white px-3 py-1.5 rounded-full transition-all hover:scale-105"
+              style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 14px rgba(93,95,239,0.35)" }}
+            >
+              <ShieldCheck className="w-3.5 h-3.5" />
+              Get Protected
+            </a>
             <div className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
               {profile ? profile.firstName[0].toUpperCase() : "?"}
