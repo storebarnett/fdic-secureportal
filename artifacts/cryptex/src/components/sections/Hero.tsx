@@ -19,9 +19,9 @@ const floatAnim2 = {
 
 function FloatingAlertCard() {
   const alerts = [
-    { label: "Duplicate ACH Detected", time: "0.3s ago", severity: "high", color: "#f43f5e" },
-    { label: "Card Verification Passed", time: "1.1s ago", severity: "ok", color: "#34d399" },
-    { label: "Suspicious Wire Flagged", time: "2.4s ago", severity: "high", color: "#f43f5e" },
+    { label: "Duplicate ACH Detected", time: "0.3s ago", color: "#f43f5e" },
+    { label: "Card Verification Passed", time: "1.1s ago", color: "#34d399" },
+    { label: "Suspicious Wire Flagged", time: "2.4s ago", color: "#f43f5e" },
   ];
 
   return (
@@ -119,15 +119,9 @@ function FloatingStatCard() {
   );
 }
 
-const trustBadges = [
-  { icon: Shield, label: "FDIC Insured" },
-  { icon: AlertTriangle, label: "Real-time Fraud Alerts" },
-  { icon: Activity, label: "300+ Threat Signatures" },
-];
-
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center pt-28 lg:pt-24 overflow-hidden">
+    <section className="relative flex items-center pt-28 lg:pt-24 overflow-hidden min-h-[90vh] lg:min-h-screen">
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full opacity-20 blur-[120px]"
           style={{ background: "radial-gradient(circle, #5D5FEF, transparent)" }} />
@@ -139,14 +133,20 @@ export default function Hero() {
           style={{ backgroundImage: "linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)", backgroundSize: "50px 50px" }} />
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 w-full py-20 lg:py-32">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-6 w-full py-10 lg:py-32">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full mb-4 lg:hidden"
+              style={{ background: "rgba(52,211,153,0.1)", border: "1px solid rgba(52,211,153,0.2)" }}>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="text-xs font-medium text-emerald-400">FDIC SecureShield · Live Protection</span>
+            </div>
+
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-4 lg:mb-6">
               Secure suspicious{" "}
               <span style={{ background: "linear-gradient(135deg, #5D5FEF, #48C6EF)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
                 transactions
@@ -154,16 +154,16 @@ export default function Hero() {
               instantly
             </h1>
 
-            <p className="text-lg text-white/60 leading-relaxed mb-10 max-w-lg">
+            <p className="text-base lg:text-lg text-white/60 leading-relaxed mb-7 lg:mb-10 max-w-lg">
               Real-time ACH monitoring, card verification, and duplicate transaction detection. Stop fraud before it moves — with the authority of the FDIC behind every alert.
             </p>
 
-            <div className="flex flex-wrap gap-4 mb-12">
+            <div className="flex flex-col sm:flex-row gap-3 mb-8 lg:mb-12">
               <motion.a
                 href="/signup"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white font-semibold text-sm"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl text-white font-semibold text-sm"
                 style={{
                   background: "linear-gradient(135deg, #5D5FEF, #4063BD)",
                   boxShadow: "0 0 30px rgba(93,95,239,0.4)",
@@ -176,18 +176,36 @@ export default function Hero() {
                 href="/dashboard"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white/80 font-semibold text-sm border border-white/10 hover:border-white/20 hover:text-white transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl text-white/80 font-semibold text-sm border border-white/10 hover:border-white/20 hover:text-white transition-all duration-200"
                 style={{ background: "rgba(255,255,255,0.04)" }}
               >
                 View Dashboard
               </motion.a>
             </div>
 
-            <div className="flex flex-wrap gap-6">
-              {trustBadges.map(({ icon: Icon, label }) => (
+            <div className="hidden lg:flex flex-wrap gap-6">
+              {[
+                { icon: Shield, label: "FDIC Insured" },
+                { icon: AlertTriangle, label: "Real-time Fraud Alerts" },
+                { icon: Activity, label: "300+ Threat Signatures" },
+              ].map(({ icon: Icon, label }) => (
                 <div key={label} className="flex items-center gap-2 text-sm text-white/50">
                   <Icon className="w-4 h-4 text-[#5D5FEF]" />
                   <span>{label}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="lg:hidden grid grid-cols-3 gap-3">
+              {[
+                { label: "FDIC Insured", sub: "Federally backed" },
+                { label: "< 300ms", sub: "Detection speed" },
+                { label: "$9.1B+", sub: "Fraud blocked" },
+              ].map((stat) => (
+                <div key={stat.label} className="rounded-2xl px-3 py-3 text-center"
+                  style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.07)" }}>
+                  <div className="text-white text-sm font-bold">{stat.label}</div>
+                  <div className="text-white/35 text-[10px] mt-0.5">{stat.sub}</div>
                 </div>
               ))}
             </div>

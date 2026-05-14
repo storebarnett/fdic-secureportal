@@ -21,10 +21,10 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-white/5" style={{ background: "rgba(3,7,18,0.8)" }}>
-      <div className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid lg:grid-cols-5 gap-12 mb-16">
+      <div className="max-w-7xl mx-auto px-6 py-10 lg:py-16">
+        <div className="grid lg:grid-cols-5 gap-8 lg:gap-12 mb-8 lg:mb-16">
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-5">
+            <div className="flex items-center gap-3 mb-4 lg:mb-5">
               <img src="/fdic-icon.webp" alt="FDIC" className="w-9 h-9 rounded-full object-cover" />
               <div className="flex flex-col leading-none">
                 <span className="text-white font-bold text-lg tracking-tight">FDIC SecureShield</span>
@@ -32,18 +32,11 @@ export default function Footer() {
               </div>
             </div>
 
-            <div className="mb-6">
-              <img
-                src="/fdic-bluebackground.webp"
-                alt="FDIC"
-                className="h-7 object-contain mb-4 rounded-md opacity-60"
-              />
-              <p className="text-white/40 text-sm leading-relaxed max-w-xs">
-                Protecting FDIC-insured institutions with real-time fraud detection, transaction monitoring, and automated compliance since 1933.
-              </p>
-            </div>
+            <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-5 lg:mb-6">
+              Protecting FDIC-insured institutions with real-time fraud detection, transaction monitoring, and automated compliance since 1933.
+            </p>
 
-            <div className="mb-6">
+            <div className="mb-5 lg:mb-6 hidden sm:block">
               <p className="text-xs font-medium text-white/40 uppercase tracking-wider mb-3">Security bulletins</p>
               <div className="flex items-center gap-2">
                 <input
@@ -64,6 +57,7 @@ export default function Footer() {
                 </motion.button>
               </div>
             </div>
+
             <div className="flex gap-3">
               {socials.map(({ Icon, label }) => (
                 <a
@@ -78,17 +72,14 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="lg:col-span-3 grid grid-cols-2 sm:grid-cols-4 gap-8">
+          <div className="lg:col-span-3 grid grid-cols-2 sm:grid-cols-4 gap-6 lg:gap-8">
             {Object.entries(footerLinks).map(([category, links]) => (
               <div key={category}>
-                <h4 className="text-xs font-semibold text-white/50 uppercase tracking-wider mb-4">{category}</h4>
-                <ul className="flex flex-col gap-2.5">
+                <h4 className="text-xs font-semibold text-white/50 uppercase tracking-wider mb-3 lg:mb-4">{category}</h4>
+                <ul className="flex flex-col gap-2 lg:gap-2.5">
                   {links.map((link) => (
                     <li key={link}>
-                      <a
-                        href="#"
-                        className="text-sm text-white/40 hover:text-white/80 transition-colors duration-150"
-                      >
+                      <a href="#" className="text-xs lg:text-sm text-white/40 hover:text-white/80 transition-colors duration-150">
                         {link}
                       </a>
                     </li>
@@ -99,14 +90,14 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/5 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-4">
+        <div className="border-t border-white/5 pt-6 lg:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 lg:gap-4">
+          <div className="flex items-center gap-3">
             <img src="/fdic-icon.webp" alt="FDIC" className="w-5 h-5 rounded-full object-cover opacity-40" />
             <p className="text-white/25 text-xs">
               &copy; {new Date().getFullYear()} FDIC SecureShield. All rights reserved. Member FDIC.
             </p>
           </div>
-          <div className="flex gap-6">
+          <div className="flex gap-5 lg:gap-6">
             {["Privacy", "Terms", "Cookies"].map((item) => (
               <a key={item} href="#" className="text-white/25 hover:text-white/50 text-xs transition-colors">
                 {item}

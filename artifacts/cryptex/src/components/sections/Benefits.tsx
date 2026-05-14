@@ -112,7 +112,7 @@ const benefits = [
   {
     tag: "Omni-Channel Coverage",
     heading: "One platform protects every payment channel",
-    body: "Whether threats come through ACH, card networks, wire transfers, or digital payment processors — SecureShield monitors them all from a single unified dashboard with unified reporting.",
+    body: "Whether threats come through ACH, card networks, wire transfers, or digital payment processors — SecureShield monitors them all from a single unified dashboard.",
     bullets: ["Unified cross-channel risk view", "Per-channel policy customization", "Consolidated audit trails for examiners"],
     visual: <ChannelsCard />,
     reversed: false,
@@ -121,8 +121,8 @@ const benefits = [
 
 export default function Benefits() {
   return (
-    <section className="py-24 lg:py-32">
-      <div className="max-w-7xl mx-auto px-6 flex flex-col gap-16 lg:gap-24">
+    <section className="py-12 lg:py-28">
+      <div className="max-w-7xl mx-auto px-6 flex flex-col gap-10 lg:gap-24">
         {benefits.map((b, i) => (
           <motion.div
             key={b.tag}
@@ -130,18 +130,18 @@ export default function Benefits() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.6 }}
-            className={`grid lg:grid-cols-2 gap-12 lg:gap-20 items-center ${b.reversed ? "lg:[&>*:first-child]:order-2" : ""}`}
+            className={`grid lg:grid-cols-2 gap-6 lg:gap-20 items-center ${b.reversed ? "lg:[&>*:first-child]:order-2" : ""}`}
           >
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-6"
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-4 lg:mb-6"
                 style={{ background: "rgba(93,95,239,0.1)", border: "1px solid rgba(93,95,239,0.2)", color: "#8B8EF8" }}>
                 {b.tag}
               </div>
-              <h2 className="text-3xl lg:text-4xl font-bold text-white tracking-tight mb-5 leading-tight">
+              <h2 className="text-2xl lg:text-4xl font-bold text-white tracking-tight mb-3 lg:mb-5 leading-tight">
                 {b.heading}
               </h2>
-              <p className="text-white/55 leading-relaxed mb-8">{b.body}</p>
-              <ul className="flex flex-col gap-3">
+              <p className="text-white/55 leading-relaxed mb-5 lg:mb-8 text-sm lg:text-base">{b.body}</p>
+              <ul className="flex flex-col gap-2 lg:gap-3">
                 {b.bullets.map((bullet) => (
                   <li key={bullet} className="flex items-start gap-3 text-sm text-white/70">
                     <div className="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center mt-0.5"
@@ -153,7 +153,7 @@ export default function Benefits() {
                 ))}
               </ul>
             </div>
-            <div className="flex flex-col gap-4">
+            <div className="hidden lg:flex flex-col gap-4">
               {b.visual}
             </div>
           </motion.div>

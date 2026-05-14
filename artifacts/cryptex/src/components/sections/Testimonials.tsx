@@ -41,7 +41,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-12 lg:py-28">
       <div className="max-w-7xl mx-auto px-6">
 
         <motion.div
@@ -49,16 +49,16 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-16"
-          style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", paddingBottom: "2rem" }}
+          className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 lg:mb-16"
+          style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", paddingBottom: "1.5rem" }}
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-white/30 mb-3">Client Results</p>
-            <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight">
-              Trusted by banking<br />professionals
+            <p className="text-xs font-semibold uppercase tracking-widest text-white/30 mb-2 lg:mb-3">Client Results</p>
+            <h2 className="text-3xl lg:text-5xl font-bold text-white tracking-tight">
+              Trusted by banking<br className="hidden sm:block" /> professionals
             </h2>
           </div>
-          <p className="text-white/40 text-sm max-w-xs sm:text-right leading-relaxed">
+          <p className="text-white/40 text-sm max-w-xs sm:text-right leading-relaxed hidden sm:block">
             Over 4,800 FDIC-insured institutions rely on SecureShield for real-time fraud detection.
           </p>
         </motion.div>
@@ -72,7 +72,7 @@ export default function Testimonials() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.07, duration: 0.5 }}
-              className="group relative p-8 flex flex-col justify-between"
+              className={`group relative p-6 lg:p-8 flex flex-col justify-between ${i >= 3 ? "hidden lg:flex" : ""}`}
               style={{ background: "#030712" }}
             >
               <div
@@ -82,7 +82,7 @@ export default function Testimonials() {
 
               <div className="relative">
                 <div
-                  className="text-5xl font-serif leading-none mb-5 select-none"
+                  className="text-4xl lg:text-5xl font-serif leading-none mb-4 lg:mb-5 select-none"
                   style={{ color: "rgba(93,95,239,0.25)", fontFamily: "Georgia, serif", lineHeight: 1 }}
                 >
                   "
@@ -92,12 +92,16 @@ export default function Testimonials() {
                 </p>
               </div>
 
-              <div className="relative mt-8 pt-6" style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
+              <div className="relative mt-5 lg:mt-8 pt-4 lg:pt-6" style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
                 <p className="text-white text-sm font-semibold">{t.name}</p>
                 <p className="text-white/35 text-xs mt-0.5">{t.role} · {t.institution}</p>
               </div>
             </motion.div>
           ))}
+        </div>
+
+        <div className="lg:hidden mt-5 text-center">
+          <p className="text-white/25 text-xs">+ 3 more from our 4,800+ protected institutions</p>
         </div>
 
       </div>

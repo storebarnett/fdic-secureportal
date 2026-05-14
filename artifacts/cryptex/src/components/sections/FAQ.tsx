@@ -49,10 +49,10 @@ function FAQItem({ q, a, index }: { q: string; a: string; index: number }) {
       className="border-b border-white/5 last:border-0"
     >
       <button
-        className="w-full py-5 flex items-center justify-between text-left gap-4 group"
+        className="w-full py-4 lg:py-5 flex items-center justify-between text-left gap-4 group"
         onClick={() => setOpen(!open)}
       >
-        <span className="text-white font-medium group-hover:text-white/80 transition-colors">{q}</span>
+        <span className="text-white text-sm lg:text-base font-medium group-hover:text-white/80 transition-colors">{q}</span>
         <div
           className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors duration-200"
           style={{ background: open ? "rgba(93,95,239,0.15)" : "rgba(255,255,255,0.05)" }}
@@ -72,7 +72,7 @@ function FAQItem({ q, a, index }: { q: string; a: string; index: number }) {
             transition={{ duration: 0.25, ease: "easeOut" }}
             className="overflow-hidden"
           >
-            <p className="pb-5 text-white/55 text-sm leading-relaxed pr-10">{a}</p>
+            <p className="pb-4 lg:pb-5 text-white/55 text-sm leading-relaxed pr-8 lg:pr-10">{a}</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -82,28 +82,25 @@ function FAQItem({ q, a, index }: { q: string; a: string; index: number }) {
 
 export default function FAQ() {
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-12 lg:py-28">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-16">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-6"
-              style={{ background: "rgba(93,95,239,0.1)", border: "1px solid rgba(93,95,239,0.2)", color: "#8B8EF8" }}>
-              FAQ
-            </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-5 leading-tight">
-              Questions we hear from compliance teams
+            <p className="text-xs font-semibold uppercase tracking-widest text-white/30 mb-3">FAQ</p>
+            <h2 className="text-3xl lg:text-5xl font-bold text-white tracking-tight mb-3 lg:mb-5 leading-tight">
+              Questions from compliance teams
             </h2>
-            <p className="text-white/50 leading-relaxed mb-8">
+            <p className="text-white/50 leading-relaxed mb-5 lg:mb-8 text-sm lg:text-base hidden sm:block">
               If your question isn't covered here, our security specialists are available 24/7 and typically respond within 3 minutes.
             </p>
             <a
               href="/signup"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#5D5FEF] hover:text-[#48C6EF] transition-colors"
+              className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-[#5D5FEF] hover:text-[#48C6EF] transition-colors"
             >
               Contact Security Team
             </a>

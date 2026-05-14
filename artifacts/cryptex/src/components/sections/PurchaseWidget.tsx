@@ -22,14 +22,15 @@ export default function PurchaseWidget() {
   const score = Math.min(Math.round((parsed / 600000) * 95) + 5, 99);
 
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-12 lg:py-28">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
+            className="hidden lg:block"
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-6"
               style={{ background: "rgba(72,198,239,0.1)", border: "1px solid rgba(72,198,239,0.2)", color: "#48C6EF" }}>
@@ -52,13 +53,26 @@ export default function PurchaseWidget() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <div className="rounded-3xl p-8" style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.09)", backdropFilter: "blur(24px)", boxShadow: "0 30px 80px rgba(0,0,0,0.4), 0 0 40px rgba(93,95,239,0.08)" }}>
-              <div className="flex items-center gap-2.5 mb-6">
+            <div className="lg:hidden mb-5">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-4"
+                style={{ background: "rgba(72,198,239,0.1)", border: "1px solid rgba(72,198,239,0.2)", color: "#48C6EF" }}>
+                Secure ACH & Card Activity
+              </div>
+              <h2 className="text-2xl font-bold text-white tracking-tight mb-2 leading-tight">
+                Verify any transaction instantly
+              </h2>
+              <p className="text-white/50 text-sm leading-relaxed">
+                Scored against 300+ fraud signatures. Approve, hold, or cancel with one tap.
+              </p>
+            </div>
+
+            <div className="rounded-3xl p-6 lg:p-8" style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.09)", backdropFilter: "blur(24px)", boxShadow: "0 30px 80px rgba(0,0,0,0.4), 0 0 40px rgba(93,95,239,0.08)" }}>
+              <div className="flex items-center gap-2.5 mb-5 lg:mb-6">
                 <img src="/fdic-icon.webp" alt="FDIC" className="w-6 h-6 rounded-full object-cover" />
                 <span className="text-sm font-semibold text-white">Transaction Security Check</span>
               </div>
@@ -142,10 +156,6 @@ export default function PurchaseWidget() {
                   )}
                 </AnimatePresence>
 
-                <div className="flex items-center justify-between text-xs text-white/40 px-1">
-                  <span>Channel</span>
-                  <span className="text-white/60">{channel}</span>
-                </div>
                 <div className="flex items-center justify-between text-xs text-white/40 px-1">
                   <span>Coverage</span>
                   <span className="text-white/60">FDIC Part 364 compliant</span>
