@@ -7,7 +7,7 @@ import {
   Shield, ShieldCheck, Flag, Ban, Eye, EyeOff,
   Lock, Smartphone, Globe, CreditCard, AlertOctagon,
   CheckCircle, User, MapPin, Phone, X, Zap, Building2, Star,
-  RefreshCcw,
+  RefreshCcw, Menu,
 } from "lucide-react";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -65,7 +65,7 @@ const STATUS_CFG = {
   Cancelled:      { color: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
 };
 
-// ─── Field (defined outside ProfileSetup to prevent remount on each keystroke) ─
+// ─── Field ────────────────────────────────────────────────────────────────────
 function ProfileField({
   label, field, placeholder, type = "text", maxLen, hint,
   icon: Icon, value, error, onChange,
@@ -107,8 +107,7 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState<Partial<Profile>>({});
 
-  const handleChange = (k: keyof Profile, v: string) =>
-    setForm(f => ({ ...f, [k]: v }));
+  const handleChange = (k: keyof Profile, v: string) => setForm(f => ({ ...f, [k]: v }));
 
   const validate = () => {
     const e: Partial<Profile> = {};
@@ -129,27 +128,27 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
   };
 
   return (
-    <div className="flex-1 flex items-start justify-center py-12 px-6 overflow-y-auto">
+    <div className="flex items-start justify-center py-6 px-0 overflow-y-auto">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         className="w-full max-w-xl"
       >
-        <div className="mb-8">
+        <div className="mb-6">
           <div className="flex items-center gap-2 mb-3">
             <div className="w-8 h-8 rounded-xl flex items-center justify-center" style={{ background: "rgba(93,95,239,0.15)" }}>
               <Shield className="w-4 h-4 text-[#5D5FEF]" />
             </div>
             <span className="text-xs font-semibold text-[#5D5FEF] uppercase tracking-widest">Account Setup</span>
           </div>
-          <h1 className="text-2xl font-bold text-white mb-2">Verify your identity</h1>
+          <h1 className="text-xl lg:text-2xl font-bold text-white mb-2">Verify your identity</h1>
           <p className="text-white/45 text-sm leading-relaxed">
-            To activate fraud monitoring on your account, we need a few details to link your profile to your financial records.
+            To activate fraud monitoring, we need a few details to link your profile to your financial records.
           </p>
         </div>
 
-        <form onSubmit={handleSubmit} className="rounded-3xl p-7 space-y-5"
+        <form onSubmit={handleSubmit} className="rounded-3xl p-5 lg:p-7 space-y-4"
           style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.08)" }}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <ProfileField label="First name" field="firstName" placeholder="Jane" icon={User} value={form.firstName} error={errors.firstName} onChange={handleChange} />
@@ -162,7 +161,7 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
             field="last4"
             placeholder="e.g. 4917"
             maxLen={4}
-            hint="Last 4 digits of your debit/credit card or savings/checking account number"
+            hint="Last 4 digits of your debit/credit card or account number"
             icon={CreditCard}
             value={form.last4}
             error={errors.last4}
@@ -198,7 +197,7 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
   );
 }
 
-// ─── Transaction Row ──────────────────────────────────────────────────────────
+// ─── Transaction Card ─────────────────────────────────────────────────────────
 function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: Profile }) {
   const [open, setOpen] = useState(false);
   const sc = STATUS_CFG[tx.status];
@@ -212,30 +211,30 @@ function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: 
     >
       <button
         onClick={() => setOpen(o => !o)}
-        className="w-full flex items-center gap-4 px-5 py-4 hover:bg-white/3 transition-colors text-left"
+        className="w-full flex items-center gap-3 px-4 py-4 hover:bg-white/3 transition-colors text-left"
       >
-        <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+        <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
           style={{ background: `${tx.channelColor}18` }}>
           {tx.channelShort === "CARD"
-            ? <CreditCard className="w-4.5 h-4.5" style={{ color: tx.channelColor }} />
-            : <Activity className="w-4.5 h-4.5" style={{ color: tx.channelColor }} />}
+            ? <CreditCard className="w-4 h-4" style={{ color: tx.channelColor }} />
+            : <Activity className="w-4 h-4" style={{ color: tx.channelColor }} />}
         </div>
         <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 flex-wrap">
             <span className="text-xs font-mono text-white/40">{tx.id}</span>
-            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-lg" style={{ background: `${tx.channelColor}18`, color: tx.channelColor }}>{tx.channelShort}</span>
+            <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-lg" style={{ background: `${tx.channelColor}18`, color: tx.channelColor }}>{tx.channelShort}</span>
           </div>
           <div className="text-sm font-semibold text-white mt-0.5 truncate">{tx.merchant}</div>
-          <div className="text-xs text-white/35">{tx.institution} · ••••{tx.last4}</div>
+          <div className="text-xs text-white/35 truncate">••••{tx.last4}</div>
         </div>
-        <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
-          <span className="text-base font-bold text-white">{fmt(tx.amount)}</span>
-          <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full flex items-center gap-1.5" style={{ background: sc.bg, color: sc.color }}>
-            <span className="w-1 h-1 rounded-full" style={{ background: sc.color }} />
+        <div className="flex flex-col items-end gap-1.5 flex-shrink-0 ml-2">
+          <span className="text-sm font-bold text-white">{fmt(tx.amount)}</span>
+          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full flex items-center gap-1" style={{ background: sc.bg, color: sc.color }}>
+            <span className="w-1 h-1 rounded-full flex-shrink-0" style={{ background: sc.color }} />
             {tx.status}
           </span>
         </div>
-        <div className="ml-2 text-white/25 flex-shrink-0">
+        <div className="ml-1 text-white/25 flex-shrink-0">
           {open ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
         </div>
       </button>
@@ -249,14 +248,14 @@ function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: 
             transition={{ duration: 0.25 }}
             className="overflow-hidden"
           >
-            <div className="px-5 pb-5 pt-0 border-t border-white/5">
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-4 mb-4">
+            <div className="px-4 pb-4 pt-0 border-t border-white/5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mt-4 mb-3">
                 {[
                   { label: "Date & Time", value: `${tx.date}, ${tx.timestamp}` },
-                  { label: "Routing Number", value: tx.routing },
+                  { label: "Routing", value: tx.routing },
                   { label: "Risk Score", value: `${tx.riskScore} / 100` },
                   { label: "Account Holder", value: `${profile.firstName} ${profile.lastName}` },
-                  { label: "Registered Card / Acct", value: `••••${profile.last4}` },
+                  { label: "Acct / Card", value: `••••${profile.last4}` },
                   { label: "Channel", value: tx.channel },
                 ].map(item => (
                   <div key={item.label} className="rounded-xl p-3" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.05)" }}>
@@ -265,8 +264,8 @@ function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: 
                   </div>
                 ))}
               </div>
-              <div className="rounded-xl p-3.5" style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)" }}>
-                <div className="text-[9px] text-white/30 uppercase tracking-widest mb-2">Analysis Note</div>
+              <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)" }}>
+                <div className="text-[9px] text-white/30 uppercase tracking-widest mb-1.5">Analysis Note</div>
                 <p className="text-xs text-white/55 leading-relaxed">{tx.note}</p>
               </div>
             </div>
@@ -280,43 +279,43 @@ function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: 
 // ─── Overview Tab ─────────────────────────────────────────────────────────────
 function OverviewTab({ profile }: { profile: Profile }) {
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h2 className="text-lg font-bold text-white mb-1">Welcome, {profile.firstName}</h2>
-        <p className="text-sm text-white/40">Your account is active and being monitored. Here's a summary of your protected profile.</p>
+        <h2 className="text-base lg:text-lg font-bold text-white mb-1">Welcome, {profile.firstName}</h2>
+        <p className="text-sm text-white/40">Your account is active and being monitored.</p>
       </div>
 
-      <div className="grid grid-cols-2 gap-4">
-        <div className="rounded-2xl p-5" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
-          <div className="flex items-center gap-2 mb-3">
+      <div className="grid grid-cols-2 gap-3">
+        <div className="rounded-2xl p-4" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
+          <div className="flex items-center gap-2 mb-2">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span className="text-xs font-semibold text-emerald-400">Protection Active</span>
+            <span className="text-xs font-semibold text-emerald-400">Protected</span>
           </div>
           <div className="text-2xl font-bold text-white">2</div>
-          <div className="text-xs text-white/40 mt-0.5">Monitored transactions</div>
+          <div className="text-xs text-white/40 mt-0.5">Monitored txns</div>
         </div>
-        <div className="rounded-2xl p-5" style={{ background: "rgba(96,165,250,0.06)", border: "1px solid rgba(96,165,250,0.15)" }}>
-          <div className="flex items-center gap-2 mb-3">
+        <div className="rounded-2xl p-4" style={{ background: "rgba(96,165,250,0.06)", border: "1px solid rgba(96,165,250,0.15)" }}>
+          <div className="flex items-center gap-2 mb-2">
             <AlertOctagon className="w-4 h-4 text-blue-400" />
-            <span className="text-xs font-semibold text-blue-400">Review Required</span>
+            <span className="text-xs font-semibold text-blue-400">Review</span>
           </div>
           <div className="text-2xl font-bold text-white">1</div>
-          <div className="text-xs text-white/40 mt-0.5">Transaction under review</div>
+          <div className="text-xs text-white/40 mt-0.5">Under review</div>
         </div>
       </div>
 
-      <div className="rounded-2xl p-5" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
-        <div className="text-xs font-semibold text-white/50 uppercase tracking-widest mb-4">Your Profile</div>
-        <div className="grid grid-cols-2 gap-y-3 gap-x-6">
+      <div className="rounded-2xl p-4 lg:p-5" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
+        <div className="text-xs font-semibold text-white/50 uppercase tracking-widest mb-3">Your Profile</div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6">
           {[
             { label: "Full Name", value: `${profile.firstName} ${profile.lastName}` },
             { label: "Phone", value: profile.phone },
             { label: "Address", value: profile.address },
-            { label: "Protected Card / Acct", value: `Ending in ••••${profile.last4}` },
+            { label: "Protected Acct", value: `Ending ••••${profile.last4}` },
           ].map(item => (
             <div key={item.label}>
               <div className="text-[10px] text-white/30 uppercase tracking-widest">{item.label}</div>
-              <div className="text-sm text-white font-medium mt-0.5">{item.value}</div>
+              <div className="text-sm text-white font-medium mt-0.5 break-words">{item.value}</div>
             </div>
           ))}
         </div>
@@ -330,8 +329,8 @@ function TransactionsTab({ profile }: { profile: Profile }) {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-lg font-bold text-white">Recent Transactions</h2>
-        <span className="text-xs text-white/30">2 transactions monitored</span>
+        <h2 className="text-base lg:text-lg font-bold text-white">Transactions</h2>
+        <span className="text-xs text-white/30">2 monitored</span>
       </div>
       <TxCard tx={CARD_TX} profile={profile} />
       <TxCard tx={ACH_TX} profile={profile} />
@@ -369,7 +368,7 @@ function AlertsTab() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-lg font-bold text-white">Alerts</h2>
+        <h2 className="text-base lg:text-lg font-bold text-white">Alerts</h2>
         <span className="text-xs text-white/30">2 notifications</span>
       </div>
       {ALERTS.map(a => {
@@ -388,20 +387,20 @@ function AlertsTab() {
           >
             <button
               onClick={() => setExpanded(isOpen ? null : a.id)}
-              className="w-full flex items-start gap-4 px-5 py-4 text-left"
+              className="w-full flex items-start gap-3 px-4 py-4 text-left"
             >
               <div className="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style={{ background: `${sevColor}20` }}>
                 <Bell className="w-4 h-4" style={{ color: sevColor }} />
               </div>
               <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-2 mb-1">
+                <div className="flex items-center gap-2 mb-1 flex-wrap">
                   <span className="text-sm font-semibold text-white">{a.title}</span>
                   <span className="text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wide" style={{ background: `${sevColor}20`, color: sevColor }}>
                     {a.severity === "high" ? "High" : "Medium"}
                   </span>
                 </div>
                 <p className="text-xs text-white/50 leading-relaxed">{a.short}</p>
-                <div className="text-[11px] text-white/30 mt-1.5">{a.date} · {a.time}{a.txId ? ` · ${a.txId}` : ""}</div>
+                <div className="text-[11px] text-white/30 mt-1">{a.date} · {a.time}</div>
               </div>
               <div className="text-white/25 flex-shrink-0 mt-1">
                 {isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
@@ -417,20 +416,20 @@ function AlertsTab() {
                   transition={{ duration: 0.22 }}
                   className="overflow-hidden"
                 >
-                  <div className="px-5 pb-5 border-t border-white/5">
+                  <div className="px-4 pb-4 border-t border-white/5">
                     <p className="text-sm text-white/60 leading-relaxed mt-4">{a.detail}</p>
-                    <div className="flex items-center gap-3 mt-4">
+                    <div className="flex flex-wrap items-center gap-2 mt-4">
                       {a.severity === "high" && (
-                        <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-emerald-400 transition-colors hover:bg-emerald-400/10" style={{ border: "1px solid rgba(52,211,153,0.25)" }}>
+                        <button className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-emerald-400 transition-colors hover:bg-emerald-400/10" style={{ border: "1px solid rgba(52,211,153,0.25)" }}>
                           <ShieldCheck className="w-3.5 h-3.5" />
                           Confirm it was me
                         </button>
                       )}
-                      <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-[#f43f5e] transition-colors hover:bg-red-400/10" style={{ border: "1px solid rgba(244,63,94,0.25)" }}>
+                      <button className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-[#f43f5e] transition-colors hover:bg-red-400/10" style={{ border: "1px solid rgba(244,63,94,0.25)" }}>
                         <Flag className="w-3.5 h-3.5" />
                         This wasn't me
                       </button>
-                      <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-white/40 transition-colors hover:bg-white/5" style={{ border: "1px solid rgba(255,255,255,0.1)" }}>
+                      <button className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-white/40 transition-colors hover:bg-white/5" style={{ border: "1px solid rgba(255,255,255,0.1)" }}>
                         <Ban className="w-3.5 h-3.5" />
                         Dismiss
                       </button>
@@ -449,21 +448,21 @@ function AlertsTab() {
 // ─── Compliance Tab ───────────────────────────────────────────────────────────
 function ComplianceTab({ profile }: { profile: Profile }) {
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h2 className="text-lg font-bold text-white mb-1">Compliance Summary</h2>
+        <h2 className="text-base lg:text-lg font-bold text-white mb-1">Compliance Summary</h2>
         <p className="text-sm text-white/40">Your account's regulatory standing under FDIC guidelines.</p>
       </div>
-      <div className="rounded-2xl p-5 flex items-center gap-4" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
-        <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: "rgba(52,211,153,0.15)" }}>
+      <div className="rounded-2xl p-4 flex items-center gap-3" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
+        <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: "rgba(52,211,153,0.15)" }}>
           <CheckCircle className="w-5 h-5 text-emerald-400" />
         </div>
         <div>
           <div className="text-sm font-bold text-emerald-400">Compliant</div>
-          <div className="text-xs text-white/45 mt-0.5">All monitoring requirements are met under FDIC Regulation E and the Bank Secrecy Act.</div>
+          <div className="text-xs text-white/45 mt-0.5">All FDIC Regulation E and Bank Secrecy Act requirements are met.</div>
         </div>
       </div>
-      <div className="rounded-2xl p-5 space-y-4" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
+      <div className="rounded-2xl p-4 space-y-3" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
         <div className="text-xs font-semibold text-white/50 uppercase tracking-widest">Regulatory Checks</div>
         {[
           { label: "FDIC Regulation E Coverage", status: "Passed" },
@@ -473,17 +472,17 @@ function ComplianceTab({ profile }: { profile: Profile }) {
           { label: "Know Your Customer (KYC) Verification", status: "Verified" },
         ].map(item => (
           <div key={item.label} className="flex items-center justify-between py-2 border-b border-white/5 last:border-0">
-            <span className="text-sm text-white/60">{item.label}</span>
-            <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
+            <span className="text-xs lg:text-sm text-white/60 leading-snug pr-3">{item.label}</span>
+            <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1.5 flex-shrink-0">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
               {item.status}
             </span>
           </div>
         ))}
       </div>
-      <div className="rounded-2xl p-4" style={{ background: "rgba(15,23,42,0.4)", border: "1px solid rgba(255,255,255,0.05)" }}>
+      <div className="rounded-2xl px-4 py-3" style={{ background: "rgba(15,23,42,0.4)", border: "1px solid rgba(255,255,255,0.05)" }}>
         <div className="text-[11px] text-white/25 leading-relaxed">
-          Account holder: <span className="text-white/50">{profile.firstName} {profile.lastName}</span> · Last audit: <span className="text-white/50">May 14, 2026</span> · Next review: <span className="text-white/50">August 14, 2026</span>
+          Account: <span className="text-white/50">{profile.firstName} {profile.lastName}</span> · Last audit: <span className="text-white/50">May 14, 2026</span> · Next: <span className="text-white/50">Aug 14, 2026</span>
         </div>
       </div>
     </div>
@@ -492,14 +491,14 @@ function ComplianceTab({ profile }: { profile: Profile }) {
 
 // ─── Settings Tab ─────────────────────────────────────────────────────────────
 const SECURITY_SETTINGS = [
-  { id: "2fa", icon: Smartphone, label: "Two-Factor Authentication", desc: "Require a code from your phone app on every login.", default: true },
-  { id: "login_alerts", icon: Bell, label: "Login Alerts", desc: "Send an email notification whenever your account is accessed.", default: true },
+  { id: "2fa", icon: Smartphone, label: "Two-Factor Authentication", desc: "Require a code from your phone on every login.", default: true },
+  { id: "login_alerts", icon: Bell, label: "Login Alerts", desc: "Email notification whenever your account is accessed.", default: true },
   { id: "txn_alerts", icon: AlertOctagon, label: "Transaction Alerts", desc: "Notify me for every transaction over $500.", default: true },
-  { id: "geo_lock", icon: Globe, label: "Geographic Lock", desc: "Block logins and transactions from outside the United States.", default: false },
+  { id: "geo_lock", icon: Globe, label: "Geographic Lock", desc: "Block logins from outside the United States.", default: false },
   { id: "card_freeze", icon: CreditCard, label: "Card Freeze", desc: "Temporarily freeze your linked debit/credit card.", default: false },
   { id: "biometric", icon: Lock, label: "Biometric Login", desc: "Use Face ID or fingerprint instead of a password.", default: false },
   { id: "dark_web", icon: Eye, label: "Dark Web Monitoring", desc: "Alert me if my information appears in a data breach.", default: true },
-  { id: "session_timeout", icon: EyeOff, label: "Auto Session Timeout", desc: "Automatically sign out after 15 minutes of inactivity.", default: true },
+  { id: "session_timeout", icon: EyeOff, label: "Auto Session Timeout", desc: "Sign out after 15 minutes of inactivity.", default: true },
 ];
 
 function SettingsTab() {
@@ -508,34 +507,34 @@ function SettingsTab() {
   );
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h2 className="text-lg font-bold text-white mb-1">Security Settings</h2>
-        <p className="text-sm text-white/40">Manage how FDIC SecureShield protects your account.</p>
+        <h2 className="text-base lg:text-lg font-bold text-white mb-1">Security Settings</h2>
+        <p className="text-sm text-white/40">Manage how SecureShield protects your account.</p>
       </div>
       <div className="rounded-2xl overflow-hidden" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
         {SECURITY_SETTINGS.map((s, i) => {
           const Icon = s.icon;
           const on = toggles[s.id];
           return (
-            <div key={s.id} className={`flex items-center gap-4 px-5 py-4 ${i < SECURITY_SETTINGS.length - 1 ? "border-b border-white/5" : ""}`}>
-              <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
+            <div key={s.id} className={`flex items-center gap-3 px-4 py-3.5 ${i < SECURITY_SETTINGS.length - 1 ? "border-b border-white/5" : ""}`}>
+              <div className="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0"
                 style={{ background: on ? "rgba(93,95,239,0.15)" : "rgba(255,255,255,0.04)" }}>
-                <Icon className="w-4 h-4" style={{ color: on ? "#8B8EF8" : "rgba(255,255,255,0.25)" }} />
+                <Icon className="w-3.5 h-3.5" style={{ color: on ? "#8B8EF8" : "rgba(255,255,255,0.25)" }} />
               </div>
               <div className="flex-1 min-w-0">
-                <div className="text-sm font-semibold text-white">{s.label}</div>
-                <div className="text-xs text-white/40 mt-0.5">{s.desc}</div>
+                <div className="text-sm font-semibold text-white leading-snug">{s.label}</div>
+                <div className="text-xs text-white/40 mt-0.5 leading-snug">{s.desc}</div>
               </div>
               <button
                 onClick={() => setToggles(t => ({ ...t, [s.id]: !t[s.id] }))}
-                className="relative w-11 h-6 rounded-full flex-shrink-0 transition-all duration-300"
+                className="relative w-10 h-5 rounded-full flex-shrink-0 transition-all duration-300 ml-2"
                 style={{ background: on ? "#5D5FEF" : "rgba(255,255,255,0.1)" }}
               >
                 <motion.div
-                  animate={{ x: on ? 20 : 2 }}
+                  animate={{ x: on ? 18 : 2 }}
                   transition={{ type: "spring", stiffness: 500, damping: 30 }}
-                  className="absolute top-1 w-4 h-4 rounded-full bg-white shadow-md"
+                  className="absolute top-0.5 w-4 h-4 rounded-full bg-white shadow-md"
                 />
               </button>
             </div>
@@ -615,12 +614,12 @@ const PLANS = [
 ];
 
 const MISSING_WITHOUT_PLAN = [
-  { icon: Shield, text: "Real-time fraud detection on your transactions" },
-  { icon: AlertOctagon, text: "Instant alerts when suspicious activity is detected" },
-  { icon: Eye, text: "Dark web monitoring for your personal data" },
-  { icon: Lock, text: "Dispute protection up to $100,000" },
-  { icon: Globe, text: "ACH, wire, and card network monitoring" },
-  { icon: ShieldCheck, text: "FDIC-compliant coverage and compliance reports" },
+  { icon: Shield, text: "Real-time fraud detection" },
+  { icon: AlertOctagon, text: "Instant suspicious activity alerts" },
+  { icon: Eye, text: "Dark web monitoring" },
+  { icon: Lock, text: "Dispute protection up to $100K" },
+  { icon: Globe, text: "ACH, wire, and card monitoring" },
+  { icon: ShieldCheck, text: "FDIC compliance reports" },
 ];
 
 function ProtectionModal({ onClose }: { onClose: () => void }) {
@@ -641,39 +640,37 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4"
       style={{ background: "rgba(3,7,18,0.85)", backdropFilter: "blur(10px)" }}
       onClick={e => { if (e.target === e.currentTarget) onClose(); }}
     >
       <motion.div
-        initial={{ opacity: 0, y: 30, scale: 0.96 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        exit={{ opacity: 0, y: 20, scale: 0.97 }}
+        initial={{ opacity: 0, y: 60 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0, y: 40 }}
         transition={{ duration: 0.35, ease: "easeOut" }}
-        className="w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl"
-        style={{ background: "rgba(10,15,30,0.98)", border: "1px solid rgba(255,255,255,0.09)", boxShadow: "0 50px 120px rgba(0,0,0,0.7), 0 0 80px rgba(93,95,239,0.1)" }}
+        className="w-full sm:max-w-2xl lg:max-w-4xl max-h-[92vh] sm:max-h-[90vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl"
+        style={{ background: "rgba(10,15,30,0.98)", border: "1px solid rgba(255,255,255,0.09)", boxShadow: "0 50px 120px rgba(0,0,0,0.7)" }}
       >
-        {/* Header */}
-        <div className="flex items-center justify-between px-7 py-5 border-b border-white/5 sticky top-0 z-10"
+        <div className="flex items-center justify-between px-5 lg:px-7 py-4 border-b border-white/5 sticky top-0 z-10"
           style={{ background: "rgba(10,15,30,0.98)", backdropFilter: "blur(20px)" }}>
           <div>
             <div className="flex items-center gap-2 mb-0.5">
               <div className="w-1.5 h-1.5 rounded-full bg-[#f43f5e] animate-pulse" />
               <span className="text-xs font-semibold text-[#f43f5e] uppercase tracking-widest">Currently Unprotected</span>
             </div>
-            <h2 className="text-xl font-bold text-white">Choose your protection plan</h2>
+            <h2 className="text-base lg:text-xl font-bold text-white">Choose your protection plan</h2>
           </div>
           <button onClick={onClose}
-            className="w-9 h-9 rounded-2xl flex items-center justify-center text-white/40 hover:text-white hover:bg-white/5 transition-all">
+            className="w-9 h-9 rounded-2xl flex items-center justify-center text-white/40 hover:text-white hover:bg-white/5 transition-all flex-shrink-0">
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="px-7 py-6 space-y-7">
-          {/* What you're missing */}
-          <div className="rounded-2xl p-5" style={{ background: "rgba(244,63,94,0.05)", border: "1px solid rgba(244,63,94,0.15)" }}>
-            <p className="text-sm font-semibold text-white/70 mb-4">Without a plan, your account is exposed to:</p>
-            <div className="grid grid-cols-2 gap-2.5">
+        <div className="px-5 lg:px-7 py-5 space-y-5">
+          <div className="rounded-2xl p-4" style={{ background: "rgba(244,63,94,0.05)", border: "1px solid rgba(244,63,94,0.15)" }}>
+            <p className="text-sm font-semibold text-white/70 mb-3">Without a plan, your account is exposed to:</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {MISSING_WITHOUT_PLAN.map(({ icon: Icon, text }) => (
                 <div key={text} className="flex items-center gap-2.5">
                   <div className="w-6 h-6 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(244,63,94,0.12)" }}>
@@ -685,8 +682,7 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
             </div>
           </div>
 
-          {/* Plans */}
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {PLANS.map(plan => {
               const Icon = plan.icon;
               const isSelected = selected === plan.id;
@@ -694,7 +690,7 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
                 <motion.div
                   key={plan.id}
                   whileHover={{ y: -2 }}
-                  className="rounded-2xl p-5 flex flex-col relative cursor-pointer transition-all duration-200"
+                  className="rounded-2xl p-4 flex flex-col relative cursor-pointer transition-all duration-200"
                   style={{
                     background: isSelected ? plan.gradient : "rgba(255,255,255,0.03)",
                     border: `1px solid ${isSelected ? plan.border : "rgba(255,255,255,0.07)"}`,
@@ -702,36 +698,37 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
                   }}
                   onClick={() => !redirecting && setSelected(plan.id)}
                 >
-                  {plan.badge && (
+                  {(plan as any).badge && (
                     <div className="absolute -top-3 left-1/2 -translate-x-1/2 text-[10px] font-bold px-3 py-1 rounded-full text-white whitespace-nowrap"
                       style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
-                      {plan.badge}
+                      {(plan as any).badge}
                     </div>
                   )}
 
-                  <div className="flex items-center gap-2 mb-4">
-                    <div className="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0"
-                      style={{ background: `${plan.color}20` }}>
-                      <Icon className="w-4 h-4" style={{ color: plan.color }} />
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="flex items-center gap-2">
+                      <div className="w-7 h-7 rounded-xl flex items-center justify-center flex-shrink-0"
+                        style={{ background: `${plan.color}20` }}>
+                        <Icon className="w-3.5 h-3.5" style={{ color: plan.color }} />
+                      </div>
+                      <span className="text-sm font-bold text-white">{plan.name}</span>
                     </div>
-                    <span className="text-sm font-bold text-white">{plan.name}</span>
+                    <div>
+                      <span className="text-2xl font-bold text-white">{plan.price}</span>
+                      <span className="text-xs text-white/40">{plan.period}</span>
+                    </div>
                   </div>
 
-                  <div className="mb-4">
-                    <span className="text-3xl font-bold text-white">{plan.price}</span>
-                    <span className="text-sm text-white/40">{plan.period}</span>
-                  </div>
-
-                  <div className="flex-1 space-y-2 mb-5">
+                  <div className="flex-1 space-y-1.5 mb-4">
                     {plan.features.map(f => (
                       <div key={f} className="flex items-start gap-2">
-                        <CheckCircle className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" style={{ color: plan.color }} />
+                        <CheckCircle className="w-3 h-3 flex-shrink-0 mt-0.5" style={{ color: plan.color }} />
                         <span className="text-xs text-white/60 leading-relaxed">{f}</span>
                       </div>
                     ))}
                     {plan.missing.map(f => (
                       <div key={f} className="flex items-start gap-2 opacity-35">
-                        <X className="w-3.5 h-3.5 flex-shrink-0 mt-0.5 text-white/40" />
+                        <X className="w-3 h-3 flex-shrink-0 mt-0.5 text-white/40" />
                         <span className="text-xs text-white/40 leading-relaxed line-through">{f}</span>
                       </div>
                     ))}
@@ -742,11 +739,9 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
                     whileTap={{ scale: 0.97 }}
                     onClick={e => { e.stopPropagation(); handleSelect(plan.id); }}
                     disabled={redirecting}
-                    className="w-full py-3 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2 transition-all disabled:opacity-70"
+                    className="w-full py-2.5 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2 transition-all disabled:opacity-70"
                     style={{
-                      background: isSelected
-                        ? `linear-gradient(135deg, ${plan.color}, ${plan.color}cc)`
-                        : "rgba(255,255,255,0.07)",
+                      background: isSelected ? `linear-gradient(135deg, ${plan.color}, ${plan.color}cc)` : "rgba(255,255,255,0.07)",
                       border: isSelected ? "none" : "1px solid rgba(255,255,255,0.1)",
                       boxShadow: isSelected ? `0 0 20px ${plan.glow}` : "none",
                     }}
@@ -771,8 +766,7 @@ function ProtectionModal({ onClose }: { onClose: () => void }) {
             })}
           </div>
 
-          {/* Refund disclaimer */}
-          <div className="rounded-2xl px-5 py-4 flex items-start gap-3"
+          <div className="rounded-2xl px-4 py-3.5 flex items-start gap-3"
             style={{ background: "rgba(72,198,239,0.05)", border: "1px solid rgba(72,198,239,0.15)" }}>
             <RefreshCcw className="w-4 h-4 text-[#48C6EF] flex-shrink-0 mt-0.5" />
             <p className="text-xs text-white/55 leading-relaxed">
@@ -794,6 +788,7 @@ export default function Dashboard() {
   const [profile, setProfile] = useState<Profile | null>(null);
   const [activeNav, setActiveNav] = useState<NavId>("overview");
   const [showPlans, setShowPlans] = useState(false);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const navItems: { id: NavId; icon: React.ElementType; label: string; badge?: number }[] = [
     { id: "overview",      icon: LayoutDashboard, label: "Overview" },
@@ -806,9 +801,10 @@ export default function Dashboard() {
   const unlocked = !!profile;
 
   return (
-    <div className="flex h-screen overflow-hidden" style={{ background: "#030712" }}>
-      {/* Sidebar */}
-      <aside className="w-56 flex-shrink-0 flex flex-col border-r border-white/5 z-10"
+    <div className="flex h-[100dvh] overflow-hidden" style={{ background: "#030712" }}>
+
+      {/* ── Desktop Sidebar ───────────────────────────────────────────────── */}
+      <aside className="hidden lg:flex w-56 flex-shrink-0 flex-col border-r border-white/5 z-10"
         style={{ background: "rgba(10,15,30,0.95)", backdropFilter: "blur(20px)" }}>
         <div className="flex items-center gap-2.5 px-5 py-5 border-b border-white/5">
           <img src="/fdic-icon.webp" alt="FDIC" className="w-7 h-7 rounded-full object-cover flex-shrink-0" />
@@ -827,7 +823,7 @@ export default function Dashboard() {
                 key={id}
                 onClick={() => { if (!disabled) setActiveNav(id); }}
                 disabled={disabled}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-150 ${active ? "text-white font-medium" : disabled ? "text-white/20 cursor-not-allowed" : "text-white/45 hover:text-white/70 hover:bg-white/4"}`}
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-150 ${active ? "text-white font-medium" : disabled ? "text-white/20 cursor-not-allowed" : "text-white/45 hover:text-white/70"}`}
                 style={active ? { background: "rgba(93,95,239,0.15)" } : {}}
               >
                 <Icon className="w-4 h-4 flex-shrink-0" />
@@ -845,26 +841,104 @@ export default function Dashboard() {
 
         <div className="px-3 pb-4 border-t border-white/5 pt-4 space-y-0.5">
           <button onClick={() => navigate("/")}
-            className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 hover:bg-white/4 transition-all">
+            className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 transition-all">
             <ArrowLeft className="w-4 h-4" />
             Back to site
           </button>
-          <button className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 hover:bg-white/4 transition-all">
+          <button className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 transition-all">
             <LogOut className="w-4 h-4" />
             Sign out
           </button>
         </div>
       </aside>
 
-      {/* Main */}
+      {/* ── Mobile Sidebar Drawer ─────────────────────────────────────────── */}
+      <AnimatePresence>
+        {sidebarOpen && (
+          <>
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="fixed inset-0 z-30 lg:hidden"
+              style={{ background: "rgba(3,7,18,0.7)", backdropFilter: "blur(4px)" }}
+              onClick={() => setSidebarOpen(false)}
+            />
+            <motion.aside
+              initial={{ x: -240 }}
+              animate={{ x: 0 }}
+              exit={{ x: -240 }}
+              transition={{ type: "spring", stiffness: 400, damping: 40 }}
+              className="fixed left-0 top-0 bottom-0 w-56 z-40 flex flex-col border-r border-white/5 lg:hidden"
+              style={{ background: "rgba(10,15,30,0.98)", backdropFilter: "blur(20px)" }}
+            >
+              <div className="flex items-center justify-between px-5 py-4 border-b border-white/5">
+                <div className="flex items-center gap-2.5">
+                  <img src="/fdic-icon.webp" alt="FDIC" className="w-7 h-7 rounded-full object-cover" />
+                  <div className="leading-none">
+                    <div className="text-white font-bold text-sm">SecureShield</div>
+                    <div className="text-white/30 text-[9px] uppercase tracking-widest mt-0.5">FDIC Portal</div>
+                  </div>
+                </div>
+                <button onClick={() => setSidebarOpen(false)} className="text-white/40 hover:text-white">
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+              <nav className="flex-1 px-3 py-4 space-y-0.5">
+                {navItems.map(({ id, icon: Icon, label, badge }) => {
+                  const disabled = !unlocked && id !== "overview";
+                  const active = activeNav === id;
+                  return (
+                    <button
+                      key={id}
+                      onClick={() => { if (!disabled) { setActiveNav(id); setSidebarOpen(false); } }}
+                      disabled={disabled}
+                      className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all ${active ? "text-white font-medium" : disabled ? "text-white/20 cursor-not-allowed" : "text-white/45 hover:text-white/70"}`}
+                      style={active ? { background: "rgba(93,95,239,0.15)" } : {}}
+                    >
+                      <Icon className="w-4 h-4 flex-shrink-0" />
+                      <span className="flex-1 text-left">{label}</span>
+                      {badge !== undefined && unlocked && badge > 0 && (
+                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full text-[#f43f5e]" style={{ background: "rgba(244,63,94,0.15)" }}>{badge}</span>
+                      )}
+                      {disabled && <Lock className="w-3 h-3 text-white/15" />}
+                    </button>
+                  );
+                })}
+              </nav>
+              <div className="px-3 pb-4 border-t border-white/5 pt-4 space-y-0.5">
+                <button onClick={() => navigate("/")}
+                  className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 transition-all">
+                  <ArrowLeft className="w-4 h-4" />Back to site
+                </button>
+                <button className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 transition-all">
+                  <LogOut className="w-4 h-4" />Sign out
+                </button>
+              </div>
+            </motion.aside>
+          </>
+        )}
+      </AnimatePresence>
+
+      {/* ── Main Area ─────────────────────────────────────────────────────── */}
       <div className="flex-1 flex flex-col min-w-0 overflow-hidden">
-        <header className="flex items-center justify-between px-7 py-3.5 border-b border-white/5 flex-shrink-0"
+
+        {/* Header */}
+        <header className="flex items-center justify-between px-4 lg:px-7 py-3 border-b border-white/5 flex-shrink-0"
           style={{ background: "rgba(10,15,30,0.8)", backdropFilter: "blur(20px)" }}>
-          <h1 className="text-base font-bold text-white capitalize">{activeNav}</h1>
           <div className="flex items-center gap-3">
-            <div className="flex items-center gap-1.5 text-xs text-[#f43f5e] px-2.5 py-1 rounded-full" style={{ background: "rgba(244,63,94,0.1)" }}>
+            <button
+              onClick={() => setSidebarOpen(true)}
+              className="lg:hidden w-8 h-8 rounded-xl flex items-center justify-center text-white/50 hover:text-white hover:bg-white/5 transition-all"
+            >
+              <Menu className="w-4 h-4" />
+            </button>
+            <h1 className="text-sm lg:text-base font-bold text-white capitalize">{activeNav}</h1>
+          </div>
+          <div className="flex items-center gap-2">
+            <div className="hidden sm:flex items-center gap-1.5 text-xs text-[#f43f5e] px-2.5 py-1 rounded-full" style={{ background: "rgba(244,63,94,0.1)" }}>
               <span className="w-1.5 h-1.5 rounded-full bg-[#f43f5e]" />
-              Unprotected
+              <span className="hidden sm:inline">Unprotected</span>
             </div>
             <button
               onClick={() => setShowPlans(true)}
@@ -872,7 +946,7 @@ export default function Dashboard() {
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 14px rgba(93,95,239,0.35)" }}
             >
               <ShieldCheck className="w-3.5 h-3.5" />
-              Get Protected
+              <span className="hidden xs:inline">Get Protected</span>
             </button>
             <div className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
@@ -881,10 +955,11 @@ export default function Dashboard() {
           </div>
         </header>
 
-        <div className="flex-1 overflow-y-auto px-7 py-7">
+        {/* Content */}
+        <div className="flex-1 overflow-y-auto px-4 lg:px-7 py-5 lg:py-7 pb-24 lg:pb-7">
           <AnimatePresence mode="wait">
             {!unlocked ? (
-              <motion.div key="setup" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="flex-1">
+              <motion.div key="setup" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
                 <ProfileSetup onComplete={(p) => { setProfile(p); setActiveNav("overview"); }} />
               </motion.div>
             ) : (
@@ -898,6 +973,40 @@ export default function Dashboard() {
             )}
           </AnimatePresence>
         </div>
+
+        {/* ── Mobile Bottom Tab Bar ────────────────────────────────────────── */}
+        <nav className="lg:hidden fixed bottom-0 left-0 right-0 z-20 flex border-t border-white/5"
+          style={{ background: "rgba(10,15,30,0.97)", backdropFilter: "blur(20px)", paddingBottom: "env(safe-area-inset-bottom)" }}>
+          {navItems.map(({ id, icon: Icon, label, badge }) => {
+            const disabled = !unlocked && id !== "overview";
+            const active = activeNav === id;
+            return (
+              <button
+                key={id}
+                onClick={() => { if (!disabled) setActiveNav(id); }}
+                disabled={disabled}
+                className={`flex-1 flex flex-col items-center gap-0.5 py-2.5 transition-all duration-150 ${active ? "text-[#8B8EF8]" : disabled ? "text-white/15 cursor-not-allowed" : "text-white/35"}`}
+              >
+                <div className="relative">
+                  <Icon className="w-5 h-5" />
+                  {badge !== undefined && unlocked && badge > 0 && (
+                    <div className="absolute -top-1 -right-1.5 w-3.5 h-3.5 rounded-full flex items-center justify-center" style={{ background: "#f43f5e" }}>
+                      <span className="text-[8px] font-bold text-white">{badge}</span>
+                    </div>
+                  )}
+                </div>
+                <span className="text-[9px] font-medium">{label}</span>
+                {active && (
+                  <motion.div
+                    layoutId="tab-indicator"
+                    className="absolute bottom-0 h-0.5 w-10 rounded-full"
+                    style={{ background: "#5D5FEF" }}
+                  />
+                )}
+              </button>
+            );
+          })}
+        </nav>
       </div>
 
       {/* Protection Plan Modal */}
