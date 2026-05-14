@@ -6,7 +6,8 @@ import {
   ArrowLeft, LogOut, ChevronDown, ChevronRight,
   Shield, ShieldCheck, Flag, Ban, Eye, EyeOff,
   Lock, Smartphone, Globe, CreditCard, AlertOctagon,
-  CheckCircle, User, MapPin, Phone,
+  CheckCircle, User, MapPin, Phone, X, Zap, Building2, Star,
+  RefreshCcw,
 } from "lucide-react";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -545,6 +546,246 @@ function SettingsTab() {
   );
 }
 
+// ─── Protection Plan Modal ────────────────────────────────────────────────────
+const STRIPE_LINK = "https://buy.stripe.com/placeholder";
+
+const PLANS = [
+  {
+    id: "basic",
+    icon: Shield,
+    name: "Basic",
+    price: "$9",
+    period: "/mo",
+    color: "#48C6EF",
+    gradient: "linear-gradient(135deg, rgba(72,198,239,0.15), rgba(72,198,239,0.05))",
+    border: "rgba(72,198,239,0.25)",
+    glow: "rgba(72,198,239,0.2)",
+    features: [
+      "Real-time card transaction monitoring",
+      "Email alerts on suspicious activity",
+      "Basic fraud score on every transaction",
+      "FDIC Regulation E coverage",
+      "Up to $10,000 in dispute protection",
+    ],
+    missing: ["ACH & wire monitoring", "Dark web breach alerts", "24/7 analyst support", "Priority dispute resolution"],
+  },
+  {
+    id: "pro",
+    icon: Star,
+    name: "Pro",
+    price: "$29",
+    period: "/mo",
+    color: "#5D5FEF",
+    gradient: "linear-gradient(135deg, rgba(93,95,239,0.2), rgba(93,95,239,0.07))",
+    border: "rgba(93,95,239,0.4)",
+    glow: "rgba(93,95,239,0.3)",
+    badge: "Most Popular",
+    features: [
+      "Everything in Basic",
+      "ACH & wire transfer monitoring",
+      "Dark web breach monitoring",
+      "SMS + push transaction alerts",
+      "Advanced AI fraud scoring",
+      "Up to $100,000 in dispute protection",
+      "Priority email support (< 4 hr response)",
+    ],
+    missing: ["24/7 dedicated analyst", "Multi-account coverage"],
+  },
+  {
+    id: "enterprise",
+    icon: Building2,
+    name: "Enterprise",
+    price: "$99",
+    period: "/mo",
+    color: "#f59e0b",
+    gradient: "linear-gradient(135deg, rgba(245,158,11,0.15), rgba(245,158,11,0.05))",
+    border: "rgba(245,158,11,0.3)",
+    glow: "rgba(245,158,11,0.2)",
+    features: [
+      "Everything in Pro",
+      "Multi-account & multi-user coverage",
+      "24/7 dedicated SOC analyst",
+      "Compliance reporting (BSA, AML, OFAC)",
+      "Custom transaction whitelists",
+      "Unlimited dispute protection",
+      "Phone + dedicated Slack channel",
+    ],
+    missing: [],
+  },
+];
+
+const MISSING_WITHOUT_PLAN = [
+  { icon: Shield, text: "Real-time fraud detection on your transactions" },
+  { icon: AlertOctagon, text: "Instant alerts when suspicious activity is detected" },
+  { icon: Eye, text: "Dark web monitoring for your personal data" },
+  { icon: Lock, text: "Dispute protection up to $100,000" },
+  { icon: Globe, text: "ACH, wire, and card network monitoring" },
+  { icon: ShieldCheck, text: "FDIC-compliant coverage and compliance reports" },
+];
+
+function ProtectionModal({ onClose }: { onClose: () => void }) {
+  const [selected, setSelected] = useState<string | null>(null);
+  const [redirecting, setRedirecting] = useState(false);
+
+  const handleSelect = (planId: string) => {
+    setSelected(planId);
+    setRedirecting(true);
+    setTimeout(() => {
+      window.open(STRIPE_LINK, "_blank");
+      setRedirecting(false);
+    }, 800);
+  };
+
+  return (
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
+      style={{ background: "rgba(3,7,18,0.85)", backdropFilter: "blur(10px)" }}
+      onClick={e => { if (e.target === e.currentTarget) onClose(); }}
+    >
+      <motion.div
+        initial={{ opacity: 0, y: 30, scale: 0.96 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        exit={{ opacity: 0, y: 20, scale: 0.97 }}
+        transition={{ duration: 0.35, ease: "easeOut" }}
+        className="w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl"
+        style={{ background: "rgba(10,15,30,0.98)", border: "1px solid rgba(255,255,255,0.09)", boxShadow: "0 50px 120px rgba(0,0,0,0.7), 0 0 80px rgba(93,95,239,0.1)" }}
+      >
+        {/* Header */}
+        <div className="flex items-center justify-between px-7 py-5 border-b border-white/5 sticky top-0 z-10"
+          style={{ background: "rgba(10,15,30,0.98)", backdropFilter: "blur(20px)" }}>
+          <div>
+            <div className="flex items-center gap-2 mb-0.5">
+              <div className="w-1.5 h-1.5 rounded-full bg-[#f43f5e] animate-pulse" />
+              <span className="text-xs font-semibold text-[#f43f5e] uppercase tracking-widest">Currently Unprotected</span>
+            </div>
+            <h2 className="text-xl font-bold text-white">Choose your protection plan</h2>
+          </div>
+          <button onClick={onClose}
+            className="w-9 h-9 rounded-2xl flex items-center justify-center text-white/40 hover:text-white hover:bg-white/5 transition-all">
+            <X className="w-5 h-5" />
+          </button>
+        </div>
+
+        <div className="px-7 py-6 space-y-7">
+          {/* What you're missing */}
+          <div className="rounded-2xl p-5" style={{ background: "rgba(244,63,94,0.05)", border: "1px solid rgba(244,63,94,0.15)" }}>
+            <p className="text-sm font-semibold text-white/70 mb-4">Without a plan, your account is exposed to:</p>
+            <div className="grid grid-cols-2 gap-2.5">
+              {MISSING_WITHOUT_PLAN.map(({ icon: Icon, text }) => (
+                <div key={text} className="flex items-center gap-2.5">
+                  <div className="w-6 h-6 rounded-lg flex items-center justify-center flex-shrink-0" style={{ background: "rgba(244,63,94,0.12)" }}>
+                    <Icon className="w-3 h-3 text-[#f43f5e]" />
+                  </div>
+                  <span className="text-xs text-white/50">{text}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Plans */}
+          <div className="grid grid-cols-3 gap-4">
+            {PLANS.map(plan => {
+              const Icon = plan.icon;
+              const isSelected = selected === plan.id;
+              return (
+                <motion.div
+                  key={plan.id}
+                  whileHover={{ y: -2 }}
+                  className="rounded-2xl p-5 flex flex-col relative cursor-pointer transition-all duration-200"
+                  style={{
+                    background: isSelected ? plan.gradient : "rgba(255,255,255,0.03)",
+                    border: `1px solid ${isSelected ? plan.border : "rgba(255,255,255,0.07)"}`,
+                    boxShadow: isSelected ? `0 0 30px ${plan.glow}` : "none",
+                  }}
+                  onClick={() => !redirecting && setSelected(plan.id)}
+                >
+                  {plan.badge && (
+                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 text-[10px] font-bold px-3 py-1 rounded-full text-white whitespace-nowrap"
+                      style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
+                      {plan.badge}
+                    </div>
+                  )}
+
+                  <div className="flex items-center gap-2 mb-4">
+                    <div className="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style={{ background: `${plan.color}20` }}>
+                      <Icon className="w-4 h-4" style={{ color: plan.color }} />
+                    </div>
+                    <span className="text-sm font-bold text-white">{plan.name}</span>
+                  </div>
+
+                  <div className="mb-4">
+                    <span className="text-3xl font-bold text-white">{plan.price}</span>
+                    <span className="text-sm text-white/40">{plan.period}</span>
+                  </div>
+
+                  <div className="flex-1 space-y-2 mb-5">
+                    {plan.features.map(f => (
+                      <div key={f} className="flex items-start gap-2">
+                        <CheckCircle className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" style={{ color: plan.color }} />
+                        <span className="text-xs text-white/60 leading-relaxed">{f}</span>
+                      </div>
+                    ))}
+                    {plan.missing.map(f => (
+                      <div key={f} className="flex items-start gap-2 opacity-35">
+                        <X className="w-3.5 h-3.5 flex-shrink-0 mt-0.5 text-white/40" />
+                        <span className="text-xs text-white/40 leading-relaxed line-through">{f}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <motion.button
+                    whileHover={{ scale: 1.03 }}
+                    whileTap={{ scale: 0.97 }}
+                    onClick={e => { e.stopPropagation(); handleSelect(plan.id); }}
+                    disabled={redirecting}
+                    className="w-full py-3 rounded-xl text-sm font-semibold text-white flex items-center justify-center gap-2 transition-all disabled:opacity-70"
+                    style={{
+                      background: isSelected
+                        ? `linear-gradient(135deg, ${plan.color}, ${plan.color}cc)`
+                        : "rgba(255,255,255,0.07)",
+                      border: isSelected ? "none" : "1px solid rgba(255,255,255,0.1)",
+                      boxShadow: isSelected ? `0 0 20px ${plan.glow}` : "none",
+                    }}
+                  >
+                    {redirecting && selected === plan.id ? (
+                      <>
+                        <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none">
+                          <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+                          <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4l3-3-3-3v4a8 8 0 00-8 8h4z" />
+                        </svg>
+                        Redirecting…
+                      </>
+                    ) : (
+                      <>
+                        <Zap className="w-3.5 h-3.5" />
+                        Select {plan.name}
+                      </>
+                    )}
+                  </motion.button>
+                </motion.div>
+              );
+            })}
+          </div>
+
+          {/* Refund disclaimer */}
+          <div className="rounded-2xl px-5 py-4 flex items-start gap-3"
+            style={{ background: "rgba(72,198,239,0.05)", border: "1px solid rgba(72,198,239,0.15)" }}>
+            <RefreshCcw className="w-4 h-4 text-[#48C6EF] flex-shrink-0 mt-0.5" />
+            <p className="text-xs text-white/55 leading-relaxed">
+              <span className="text-[#48C6EF] font-semibold">100% Refundable · </span>
+              The amount charged is fully refundable. You will not be permanently charged. This payment is solely for the purpose of verifying that you are the actual holder and owner of the financial account you are registering — a standard identity confirmation step required under FDIC guidelines. The hold will be released within 3–5 business days.
+            </p>
+          </div>
+        </div>
+      </motion.div>
+    </motion.div>
+  );
+}
+
 // ─── Main Dashboard ───────────────────────────────────────────────────────────
 type NavId = "overview" | "transactions" | "alerts" | "compliance" | "settings";
 
@@ -552,6 +793,7 @@ export default function Dashboard() {
   const [, navigate] = useLocation();
   const [profile, setProfile] = useState<Profile | null>(null);
   const [activeNav, setActiveNav] = useState<NavId>("overview");
+  const [showPlans, setShowPlans] = useState(false);
 
   const navItems: { id: NavId; icon: React.ElementType; label: string; badge?: number }[] = [
     { id: "overview",      icon: LayoutDashboard, label: "Overview" },
@@ -624,16 +866,14 @@ export default function Dashboard() {
               <span className="w-1.5 h-1.5 rounded-full bg-[#f43f5e]" />
               Unprotected
             </div>
-            <a
-              href="https://buy.stripe.com/placeholder"
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              onClick={() => setShowPlans(true)}
               className="flex items-center gap-1.5 text-xs font-semibold text-white px-3 py-1.5 rounded-full transition-all hover:scale-105"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 14px rgba(93,95,239,0.35)" }}
             >
               <ShieldCheck className="w-3.5 h-3.5" />
               Get Protected
-            </a>
+            </button>
             <div className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
               {profile ? profile.firstName[0].toUpperCase() : "?"}
@@ -659,6 +899,11 @@ export default function Dashboard() {
           </AnimatePresence>
         </div>
       </div>
+
+      {/* Protection Plan Modal */}
+      <AnimatePresence>
+        {showPlans && <ProtectionModal onClose={() => setShowPlans(false)} />}
+      </AnimatePresence>
     </div>
   );
 }
