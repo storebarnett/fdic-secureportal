@@ -1,361 +1,596 @@
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLocation } from "wouter";
 import {
-  Activity, Shield, AlertTriangle, CheckCircle, LayoutDashboard,
-  FileText, Bell, Settings, LogOut, X, ChevronRight, Wifi,
-  TrendingDown, TrendingUp, Clock, Filter, Search, ArrowLeft,
-  Ban, ShieldCheck, Flag, Eye, RefreshCw,
+  LayoutDashboard, Activity, Bell, FileText, Settings,
+  ArrowLeft, LogOut, ChevronDown, ChevronRight,
+  Shield, ShieldCheck, Flag, Ban, Eye, EyeOff,
+  Lock, Smartphone, Globe, CreditCard, AlertOctagon,
+  CheckCircle, User, MapPin, Phone,
 } from "lucide-react";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
-type Status = "Cleared" | "Flagged" | "Pending" | "Under Review" | "Cancelled";
-type Channel = "ACH Debit" | "ACH Credit" | "Wire" | "Card" | "Digital";
-
-interface Tx {
-  id: string;
-  channel: Channel;
-  amount: number;
-  institution: string;
-  routing: string;
-  accountLast4: string;
-  status: Status;
-  timestamp: Date;
-  riskScore: number;
-  note: string;
+interface Profile {
+  firstName: string;
+  lastName: string;
+  address: string;
+  phone: string;
+  last4: string;
 }
 
-// ─── Data generation ──────────────────────────────────────────────────────────
-const institutions = [
-  "Midwest Community Bank", "Heritage National", "Atlantic FCU", "Pacific Trust",
-  "Summit Savings", "Riverside Bank", "Pinnacle Financial", "Liberty Credit Union",
-  "Keystone Bank", "Cascade Federal", "Meridian Trust", "First Republic Savings",
-  "Valley National Bank", "Coastal Federal Credit", "Green Mountain Savings",
-];
-const channels: Channel[] = ["ACH Debit", "ACH Credit", "Wire", "Card", "Digital"];
-const notes = [
-  "Velocity check passed", "Beneficiary not in whitelist", "Amount exceeds daily limit",
-  "New payee — first transaction", "Duplicate reference number", "Unusual hour — off-hours transfer",
-  "Geo mismatch detected", "Passed all checks", "Counterparty under review", "Routine payroll batch",
-];
-
-function randAmount(ch: Channel) {
-  if (ch === "Wire") return Math.floor(Math.random() * 490000 + 10000);
-  if (ch.startsWith("ACH")) return Math.floor(Math.random() * 90000 + 500);
-  return Math.floor(Math.random() * 15000 + 50);
-}
-function randRouting() { return `${Math.floor(Math.random() * 900000000 + 100000000)}`; }
-function randAccount() { return `${Math.floor(Math.random() * 9000 + 1000)}`; }
-
-function generateTx(): Tx {
-  const channel = channels[Math.floor(Math.random() * channels.length)];
-  const amount = randAmount(channel);
-  const risk = Math.floor(Math.random() * 100);
-  const status: Status =
-    risk > 82 ? "Flagged" :
-    risk > 68 ? "Under Review" :
-    risk > 50 ? "Pending" :
-    risk < 4  ? "Cancelled" : "Cleared";
-  return {
-    id: `TXN-${Math.random().toString(36).slice(2, 8).toUpperCase()}`,
-    channel, amount,
-    institution: institutions[Math.floor(Math.random() * institutions.length)],
-    routing: randRouting(),
-    accountLast4: randAccount(),
-    status, riskScore: risk, timestamp: new Date(),
-    note: notes[Math.floor(Math.random() * notes.length)],
-  };
-}
-
-// ─── Config ───────────────────────────────────────────────────────────────────
-const STATUS_CFG: Record<Status, { color: string; bg: string; label: string }> = {
-  Cleared:        { color: "#34d399", bg: "rgba(52,211,153,0.12)",  label: "Cleared" },
-  Flagged:        { color: "#f43f5e", bg: "rgba(244,63,94,0.12)",   label: "Flagged" },
-  Pending:        { color: "#fbbf24", bg: "rgba(251,191,36,0.12)",  label: "Pending" },
-  "Under Review": { color: "#60a5fa", bg: "rgba(96,165,250,0.12)",  label: "Under Review" },
-  Cancelled:      { color: "#a78bfa", bg: "rgba(167,139,250,0.12)", label: "Cancelled" },
+// ─── Static transaction data ──────────────────────────────────────────────────
+const CARD_TX = {
+  id: "TXN-K7R2MX",
+  channel: "Card",
+  channelShort: "CARD",
+  channelColor: "#8b5cf6",
+  amount: 4_782,
+  institution: "Atlantic Federal Credit Union",
+  routing: "—",
+  last4: "4917",
+  status: "Cleared" as const,
+  riskScore: 14,
+  timestamp: "02:47:09",
+  date: "May 14, 2026",
+  note: "Point-of-sale purchase. Card present. Velocity check passed. No anomalies detected.",
+  merchant: "Home Depot #3841 — Baltimore, MD",
 };
-const CHANNEL_CFG: Record<Channel, { color: string; short: string }> = {
-  "ACH Debit":  { color: "#5D5FEF", short: "ACH-D" },
-  "ACH Credit": { color: "#48C6EF", short: "ACH-C" },
-  Wire:         { color: "#f59e0b", short: "WIRE" },
-  Card:         { color: "#8b5cf6", short: "CARD" },
-  Digital:      { color: "#06b6d4", short: "DGTL" },
+
+const ACH_TX = {
+  id: "TXN-A9P4QW",
+  channel: "ACH Transfer",
+  channelShort: "ACH-D",
+  channelColor: "#5D5FEF",
+  amount: 23_500,
+  institution: "Riverside Community Bank",
+  routing: "021000089",
+  last4: "7230",
+  status: "Under Review" as const,
+  riskScore: 71,
+  timestamp: "01:12:44",
+  date: "May 14, 2026",
+  note: "ACH debit initiated. Beneficiary not in approved whitelist. Amount exceeds rolling 30-day average by 340%. Flagged for manual review.",
+  merchant: "Outbound transfer to external account",
 };
 
 const fmt = (n: number) =>
   new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 0 }).format(n);
-const fmtTime = (d: Date) =>
-  d.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false });
 
-const SEED = 18;
-const MAX = 80;
-const INTERVAL = 2000;
+const STATUS_CFG = {
+  Cleared:        { color: "#34d399", bg: "rgba(52,211,153,0.12)"  },
+  Flagged:        { color: "#f43f5e", bg: "rgba(244,63,94,0.12)"   },
+  Pending:        { color: "#fbbf24", bg: "rgba(251,191,36,0.12)"  },
+  "Under Review": { color: "#60a5fa", bg: "rgba(96,165,250,0.12)"  },
+  Cancelled:      { color: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
+};
 
-// ─── Mini Sparkline ───────────────────────────────────────────────────────────
-function Sparkline({ values, color }: { values: number[]; color: string }) {
-  if (values.length < 2) return null;
-  const max = Math.max(...values, 1);
-  const w = 120; const h = 36;
-  const pts = values.map((v, i) => {
-    const x = (i / (values.length - 1)) * w;
-    const y = h - (v / max) * h;
-    return `${x},${y}`;
-  });
-  const d = `M ${pts.join(" L ")}`;
-  const fill = `M 0,${h} L ${pts.join(" L ")} L ${w},${h} Z`;
+// ─── Onboarding Form ──────────────────────────────────────────────────────────
+function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
+  const [form, setForm] = useState<Profile>({ firstName: "", lastName: "", address: "", phone: "", last4: "" });
+  const [loading, setLoading] = useState(false);
+  const [errors, setErrors] = useState<Partial<Profile>>({});
+
+  const set = (k: keyof Profile) => (e: React.ChangeEvent<HTMLInputElement>) =>
+    setForm(f => ({ ...f, [k]: e.target.value }));
+
+  const validate = () => {
+    const e: Partial<Profile> = {};
+    if (!form.firstName.trim()) e.firstName = "Required";
+    if (!form.lastName.trim()) e.lastName = "Required";
+    if (!form.address.trim()) e.address = "Required";
+    if (!form.phone.trim()) e.phone = "Required";
+    if (form.last4.length !== 4 || !/^\d{4}$/.test(form.last4)) e.last4 = "Must be exactly 4 digits";
+    return e;
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const e2 = validate();
+    if (Object.keys(e2).length) { setErrors(e2); return; }
+    setLoading(true);
+    setTimeout(() => { setLoading(false); onComplete(form); }, 1100);
+  };
+
+  const Field = ({
+    label, field, placeholder, type = "text", maxLen, hint,
+    icon: Icon,
+  }: {
+    label: string; field: keyof Profile; placeholder: string;
+    type?: string; maxLen?: number; hint?: string; icon: React.ElementType;
+  }) => (
+    <div>
+      <label className="text-[11px] font-semibold text-white/40 uppercase tracking-wider mb-2 block">{label}</label>
+      <div className="relative">
+        <Icon className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-white/25 pointer-events-none" />
+        <input
+          type={type}
+          value={form[field]}
+          onChange={set(field)}
+          placeholder={placeholder}
+          maxLength={maxLen}
+          className="w-full rounded-2xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-white/20 outline-none transition-all duration-200"
+          style={{
+            background: "rgba(255,255,255,0.05)",
+            border: `1px solid ${errors[field] ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)"}`,
+          }}
+          onFocus={e => (e.currentTarget.style.borderColor = "rgba(93,95,239,0.5)")}
+          onBlur={e => (e.currentTarget.style.borderColor = errors[field] ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)")}
+        />
+      </div>
+      {errors[field] && <p className="text-[11px] text-[#f43f5e] mt-1.5 pl-1">{errors[field]}</p>}
+      {hint && !errors[field] && <p className="text-[11px] text-white/25 mt-1.5 pl-1">{hint}</p>}
+    </div>
+  );
+
   return (
-    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} fill="none">
-      <defs>
-        <linearGradient id={`sg-${color.replace("#","")}`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor={color} stopOpacity="0.3" />
-          <stop offset="100%" stopColor={color} stopOpacity="0" />
-        </linearGradient>
-      </defs>
-      <path d={fill} fill={`url(#sg-${color.replace("#","")})`} />
-      <path d={d} stroke={color} strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
+    <div className="flex-1 flex items-start justify-center py-12 px-6 overflow-y-auto">
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}
+        className="w-full max-w-xl"
+      >
+        <div className="mb-8">
+          <div className="flex items-center gap-2 mb-3">
+            <div className="w-8 h-8 rounded-xl flex items-center justify-center" style={{ background: "rgba(93,95,239,0.15)" }}>
+              <Shield className="w-4 h-4 text-[#5D5FEF]" />
+            </div>
+            <span className="text-xs font-semibold text-[#5D5FEF] uppercase tracking-widest">Account Setup</span>
+          </div>
+          <h1 className="text-2xl font-bold text-white mb-2">Verify your identity</h1>
+          <p className="text-white/45 text-sm leading-relaxed">
+            To activate fraud monitoring on your account, we need a few details to link your profile to your financial records.
+          </p>
+        </div>
+
+        <form onSubmit={handleSubmit} className="rounded-3xl p-7 space-y-5"
+          style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.08)" }}>
+          <div className="grid grid-cols-2 gap-4">
+            <Field label="First name" field="firstName" placeholder="Jane" icon={User} />
+            <Field label="Last name" field="lastName" placeholder="Smith" icon={User} />
+          </div>
+          <Field label="Home address" field="address" placeholder="123 Main St, Baltimore, MD 21201" icon={MapPin} />
+          <Field label="Phone number" field="phone" placeholder="+1 (555) 000-0000" type="tel" icon={Phone} />
+          <Field
+            label="Last 4 digits"
+            field="last4"
+            placeholder="e.g. 4917"
+            maxLen={4}
+            hint="Last 4 digits of your debit/credit card or savings/checking account number"
+            icon={CreditCard}
+          />
+
+          <motion.button
+            type="submit"
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.97 }}
+            disabled={loading}
+            className="w-full py-4 rounded-2xl text-white font-semibold text-sm flex items-center justify-center gap-2 mt-2 disabled:opacity-70"
+            style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 30px rgba(93,95,239,0.3)" }}
+          >
+            {loading ? (
+              <>
+                <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none">
+                  <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+                  <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4l3-3-3-3v4a8 8 0 00-8 8h4z" />
+                </svg>
+                Verifying…
+              </>
+            ) : (
+              <>
+                <ShieldCheck className="w-4 h-4" />
+                Activate Protection
+              </>
+            )}
+          </motion.button>
+        </form>
+      </motion.div>
+    </div>
   );
 }
 
-// ─── Channel Bar Chart ────────────────────────────────────────────────────────
-function ChannelChart({ txs }: { txs: Tx[] }) {
-  const totals = channels.map(ch => ({
-    ch, vol: txs.filter(t => t.channel === ch).reduce((s, t) => s + t.amount, 0),
-    count: txs.filter(t => t.channel === ch).length,
-  }));
-  const maxVol = Math.max(...totals.map(t => t.vol), 1);
+// ─── Transaction Row ──────────────────────────────────────────────────────────
+function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: Profile }) {
+  const [open, setOpen] = useState(false);
+  const sc = STATUS_CFG[tx.status];
+
   return (
-    <div className="flex flex-col gap-3">
-      {totals.map(({ ch, vol, count }) => {
-        const cfg = CHANNEL_CFG[ch];
-        const pct = (vol / maxVol) * 100;
-        return (
-          <div key={ch} className="flex items-center gap-3">
-            <span className="text-xs font-mono text-white/40 w-12 flex-shrink-0">{cfg.short}</span>
-            <div className="flex-1 h-2 rounded-full" style={{ background: "rgba(255,255,255,0.06)" }}>
-              <motion.div
-                className="h-full rounded-full"
-                style={{ background: cfg.color }}
-                initial={{ width: 0 }}
-                animate={{ width: `${pct}%` }}
-                transition={{ duration: 0.4 }}
-              />
-            </div>
-            <div className="text-right flex-shrink-0">
-              <div className="text-xs font-semibold text-white">{fmt(vol)}</div>
-              <div className="text-[10px] text-white/30">{count} txns</div>
-            </div>
+    <motion.div
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      className="rounded-2xl overflow-hidden"
+      style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.07)" }}
+    >
+      <button
+        onClick={() => setOpen(o => !o)}
+        className="w-full flex items-center gap-4 px-5 py-4 hover:bg-white/3 transition-colors text-left"
+      >
+        <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+          style={{ background: `${tx.channelColor}18` }}>
+          {tx.channelShort === "CARD"
+            ? <CreditCard className="w-4.5 h-4.5" style={{ color: tx.channelColor }} />
+            : <Activity className="w-4.5 h-4.5" style={{ color: tx.channelColor }} />}
+        </div>
+        <div className="flex-1 min-w-0">
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-mono text-white/40">{tx.id}</span>
+            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-lg" style={{ background: `${tx.channelColor}18`, color: tx.channelColor }}>{tx.channelShort}</span>
           </div>
+          <div className="text-sm font-semibold text-white mt-0.5 truncate">{tx.merchant}</div>
+          <div className="text-xs text-white/35">{tx.institution} · ••••{tx.last4}</div>
+        </div>
+        <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
+          <span className="text-base font-bold text-white">{fmt(tx.amount)}</span>
+          <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full flex items-center gap-1.5" style={{ background: sc.bg, color: sc.color }}>
+            <span className="w-1 h-1 rounded-full" style={{ background: sc.color }} />
+            {tx.status}
+          </span>
+        </div>
+        <div className="ml-2 text-white/25 flex-shrink-0">
+          {open ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+        </div>
+      </button>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.25 }}
+            className="overflow-hidden"
+          >
+            <div className="px-5 pb-5 pt-0 border-t border-white/5">
+              <div className="grid grid-cols-3 gap-3 mt-4 mb-4">
+                {[
+                  { label: "Date & Time", value: `${tx.date}, ${tx.timestamp}` },
+                  { label: "Routing Number", value: tx.routing },
+                  { label: "Risk Score", value: `${tx.riskScore} / 100` },
+                  { label: "Account Holder", value: `${profile.firstName} ${profile.lastName}` },
+                  { label: "Registered Card / Acct", value: `••••${profile.last4}` },
+                  { label: "Channel", value: tx.channel },
+                ].map(item => (
+                  <div key={item.label} className="rounded-xl p-3" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.05)" }}>
+                    <div className="text-[9px] text-white/30 uppercase tracking-widest mb-1">{item.label}</div>
+                    <div className="text-xs font-semibold text-white">{item.value}</div>
+                  </div>
+                ))}
+              </div>
+              <div className="rounded-xl p-3.5" style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)" }}>
+                <div className="text-[9px] text-white/30 uppercase tracking-widest mb-2">Analysis Note</div>
+                <p className="text-xs text-white/55 leading-relaxed">{tx.note}</p>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.div>
+  );
+}
+
+// ─── Overview Tab ─────────────────────────────────────────────────────────────
+function OverviewTab({ profile }: { profile: Profile }) {
+  return (
+    <div className="space-y-6">
+      <div>
+        <h2 className="text-lg font-bold text-white mb-1">Welcome, {profile.firstName}</h2>
+        <p className="text-sm text-white/40">Your account is active and being monitored. Here's a summary of your protected profile.</p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-4">
+        <div className="rounded-2xl p-5" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
+          <div className="flex items-center gap-2 mb-3">
+            <ShieldCheck className="w-4 h-4 text-emerald-400" />
+            <span className="text-xs font-semibold text-emerald-400">Protection Active</span>
+          </div>
+          <div className="text-2xl font-bold text-white">2</div>
+          <div className="text-xs text-white/40 mt-0.5">Monitored transactions</div>
+        </div>
+        <div className="rounded-2xl p-5" style={{ background: "rgba(96,165,250,0.06)", border: "1px solid rgba(96,165,250,0.15)" }}>
+          <div className="flex items-center gap-2 mb-3">
+            <AlertOctagon className="w-4 h-4 text-blue-400" />
+            <span className="text-xs font-semibold text-blue-400">Review Required</span>
+          </div>
+          <div className="text-2xl font-bold text-white">1</div>
+          <div className="text-xs text-white/40 mt-0.5">Transaction under review</div>
+        </div>
+      </div>
+
+      <div className="rounded-2xl p-5" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
+        <div className="text-xs font-semibold text-white/50 uppercase tracking-widest mb-4">Your Profile</div>
+        <div className="grid grid-cols-2 gap-y-3 gap-x-6">
+          {[
+            { label: "Full Name", value: `${profile.firstName} ${profile.lastName}` },
+            { label: "Phone", value: profile.phone },
+            { label: "Address", value: profile.address },
+            { label: "Protected Card / Acct", value: `Ending in ••••${profile.last4}` },
+          ].map(item => (
+            <div key={item.label}>
+              <div className="text-[10px] text-white/30 uppercase tracking-widest">{item.label}</div>
+              <div className="text-sm text-white font-medium mt-0.5">{item.value}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ─── Transactions Tab ─────────────────────────────────────────────────────────
+function TransactionsTab({ profile }: { profile: Profile }) {
+  return (
+    <div className="space-y-4">
+      <div className="flex items-center justify-between">
+        <h2 className="text-lg font-bold text-white">Recent Transactions</h2>
+        <span className="text-xs text-white/30">2 transactions monitored</span>
+      </div>
+      <TxCard tx={CARD_TX} profile={profile} />
+      <TxCard tx={ACH_TX} profile={profile} />
+    </div>
+  );
+}
+
+// ─── Alerts Tab ───────────────────────────────────────────────────────────────
+const ALERTS = [
+  {
+    id: "ALT-001",
+    title: "Unusual ACH Transfer Detected",
+    short: "ACH debit of $23,500 flagged — amount exceeds your 30-day rolling average.",
+    detail: "On May 14, 2026 at 01:12 AM, an ACH debit of $23,500 was initiated from account ending ••••7230 at Riverside Community Bank (routing 021000089). This amount is 340% above your 30-day rolling average and is being sent to a beneficiary not on your approved whitelist. The transaction has been placed under manual review. No funds have been moved. Please verify this transaction is legitimate before it is released.",
+    severity: "high",
+    time: "01:12 AM",
+    date: "May 14, 2026",
+    txId: "TXN-A9P4QW",
+  },
+  {
+    id: "ALT-002",
+    title: "Login from Unrecognized Location",
+    short: "Your account was accessed from a new IP address in Baltimore, MD.",
+    detail: "A sign-in to your FDIC SecureShield account was detected from IP 104.21.45.72 (Baltimore, MD, United States) at 11:47 PM on May 13, 2026. This is the first time your account has been accessed from this location. If this was you, no action is required. If you did not initiate this login, we recommend resetting your password immediately and reviewing your active sessions.",
+    severity: "medium",
+    time: "11:47 PM",
+    date: "May 13, 2026",
+    txId: null,
+  },
+];
+
+function AlertsTab() {
+  const [expanded, setExpanded] = useState<string | null>(null);
+
+  return (
+    <div className="space-y-4">
+      <div className="flex items-center justify-between">
+        <h2 className="text-lg font-bold text-white">Alerts</h2>
+        <span className="text-xs text-white/30">2 notifications</span>
+      </div>
+      {ALERTS.map(a => {
+        const isOpen = expanded === a.id;
+        const sevColor = a.severity === "high" ? "#f43f5e" : "#fbbf24";
+        const sevBg = a.severity === "high" ? "rgba(244,63,94,0.08)" : "rgba(251,191,36,0.08)";
+        const sevBorder = a.severity === "high" ? "rgba(244,63,94,0.2)" : "rgba(251,191,36,0.2)";
+
+        return (
+          <motion.div
+            key={a.id}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="rounded-2xl overflow-hidden"
+            style={{ background: sevBg, border: `1px solid ${sevBorder}` }}
+          >
+            <button
+              onClick={() => setExpanded(isOpen ? null : a.id)}
+              className="w-full flex items-start gap-4 px-5 py-4 text-left"
+            >
+              <div className="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5" style={{ background: `${sevColor}20` }}>
+                <Bell className="w-4 h-4" style={{ color: sevColor }} />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="text-sm font-semibold text-white">{a.title}</span>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wide" style={{ background: `${sevColor}20`, color: sevColor }}>
+                    {a.severity === "high" ? "High" : "Medium"}
+                  </span>
+                </div>
+                <p className="text-xs text-white/50 leading-relaxed">{a.short}</p>
+                <div className="text-[11px] text-white/30 mt-1.5">{a.date} · {a.time}{a.txId ? ` · ${a.txId}` : ""}</div>
+              </div>
+              <div className="text-white/25 flex-shrink-0 mt-1">
+                {isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+              </div>
+            </button>
+
+            <AnimatePresence>
+              {isOpen && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.22 }}
+                  className="overflow-hidden"
+                >
+                  <div className="px-5 pb-5 border-t border-white/5">
+                    <p className="text-sm text-white/60 leading-relaxed mt-4">{a.detail}</p>
+                    <div className="flex items-center gap-3 mt-4">
+                      {a.severity === "high" && (
+                        <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-emerald-400 transition-colors hover:bg-emerald-400/10" style={{ border: "1px solid rgba(52,211,153,0.25)" }}>
+                          <ShieldCheck className="w-3.5 h-3.5" />
+                          Confirm it was me
+                        </button>
+                      )}
+                      <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-[#f43f5e] transition-colors hover:bg-red-400/10" style={{ border: "1px solid rgba(244,63,94,0.25)" }}>
+                        <Flag className="w-3.5 h-3.5" />
+                        This wasn't me
+                      </button>
+                      <button className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-white/40 transition-colors hover:bg-white/5" style={{ border: "1px solid rgba(255,255,255,0.1)" }}>
+                        <Ban className="w-3.5 h-3.5" />
+                        Dismiss
+                      </button>
+                    </div>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </motion.div>
         );
       })}
     </div>
   );
 }
 
-// ─── Detail Panel ─────────────────────────────────────────────────────────────
-function DetailPanel({ tx, onClose, onAction }: {
-  tx: Tx;
-  onClose: () => void;
-  onAction: (id: string, s: Status) => void;
-}) {
-  const sc = STATUS_CFG[tx.status];
-  const cc = CHANNEL_CFG[tx.channel];
-  const [acting, setActing] = useState<string | null>(null);
-
-  const act = (next: Status, label: string) => {
-    setActing(label);
-    setTimeout(() => { onAction(tx.id, next); setActing(null); }, 700);
-  };
-
+// ─── Compliance Tab ───────────────────────────────────────────────────────────
+function ComplianceTab({ profile }: { profile: Profile }) {
   return (
-    <motion.div
-      initial={{ x: "100%", opacity: 0 }}
-      animate={{ x: 0, opacity: 1 }}
-      exit={{ x: "100%", opacity: 0 }}
-      transition={{ duration: 0.3, ease: "easeOut" }}
-      className="fixed top-0 right-0 bottom-0 w-full max-w-md z-50 flex flex-col"
-      style={{ background: "rgba(10,15,30,0.98)", backdropFilter: "blur(24px)", borderLeft: "1px solid rgba(255,255,255,0.08)", boxShadow: "-30px 0 80px rgba(0,0,0,0.5)" }}
-    >
-      <div className="flex items-center justify-between px-6 py-4 border-b border-white/5">
-        <div>
-          <div className="text-xs text-white/40 font-mono mb-0.5">Transaction Details</div>
-          <div className="text-sm font-bold text-white font-mono">{tx.id}</div>
-        </div>
-        <button onClick={onClose} className="w-8 h-8 rounded-xl flex items-center justify-center text-white/40 hover:text-white hover:bg-white/5 transition-all">
-          <X className="w-4 h-4" />
-        </button>
+    <div className="space-y-6">
+      <div>
+        <h2 className="text-lg font-bold text-white mb-1">Compliance Summary</h2>
+        <p className="text-sm text-white/40">Your account's regulatory standing under FDIC guidelines.</p>
       </div>
-
-      <div className="flex-1 overflow-y-auto px-6 py-5 space-y-5">
-        <div className="rounded-2xl p-4" style={{ background: sc.bg, border: `1px solid ${sc.color}25` }}>
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-xs text-white/50 uppercase tracking-wider">Status</span>
-            <span className="text-xs font-bold px-2.5 py-1 rounded-full flex items-center gap-1.5" style={{ background: sc.bg, color: sc.color }}>
-              <span className="w-1.5 h-1.5 rounded-full" style={{ background: sc.color }} />
-              {tx.status}
+      <div className="rounded-2xl p-5 flex items-center gap-4" style={{ background: "rgba(52,211,153,0.06)", border: "1px solid rgba(52,211,153,0.15)" }}>
+        <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: "rgba(52,211,153,0.15)" }}>
+          <CheckCircle className="w-5 h-5 text-emerald-400" />
+        </div>
+        <div>
+          <div className="text-sm font-bold text-emerald-400">Compliant</div>
+          <div className="text-xs text-white/45 mt-0.5">All monitoring requirements are met under FDIC Regulation E and the Bank Secrecy Act.</div>
+        </div>
+      </div>
+      <div className="rounded-2xl p-5 space-y-4" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
+        <div className="text-xs font-semibold text-white/50 uppercase tracking-widest">Regulatory Checks</div>
+        {[
+          { label: "FDIC Regulation E Coverage", status: "Passed" },
+          { label: "Bank Secrecy Act (BSA) Monitoring", status: "Active" },
+          { label: "Anti-Money Laundering (AML) Screen", status: "Passed" },
+          { label: "OFAC Sanctions List Check", status: "Clear" },
+          { label: "Know Your Customer (KYC) Verification", status: "Verified" },
+        ].map(item => (
+          <div key={item.label} className="flex items-center justify-between py-2 border-b border-white/5 last:border-0">
+            <span className="text-sm text-white/60">{item.label}</span>
+            <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+              {item.status}
             </span>
           </div>
-          <div className="text-3xl font-bold text-white">{fmt(tx.amount)}</div>
-          <div className="text-xs text-white/40 mt-1">{tx.channel} · {fmtTime(tx.timestamp)}</div>
-        </div>
-
-        <div className="grid grid-cols-2 gap-3">
-          {[
-            { label: "Institution", value: tx.institution },
-            { label: "Routing #", value: tx.routing },
-            { label: "Account", value: `••••${tx.accountLast4}` },
-            { label: "Channel", value: tx.channel },
-          ].map(item => (
-            <div key={item.label} className="rounded-2xl p-3.5" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.06)" }}>
-              <div className="text-[10px] text-white/35 uppercase tracking-widest mb-1">{item.label}</div>
-              <div className="text-sm font-semibold text-white">{item.value}</div>
-            </div>
-          ))}
-        </div>
-
-        <div className="rounded-2xl p-4" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
-          <div className="text-[10px] text-white/35 uppercase tracking-widest mb-3">Risk Assessment</div>
-          <div className="flex items-center gap-3 mb-2">
-            <div className="flex-1 h-2 rounded-full" style={{ background: "rgba(255,255,255,0.08)" }}>
-              <div className="h-full rounded-full transition-all duration-500"
-                style={{ width: `${tx.riskScore}%`, background: tx.riskScore > 65 ? "#f43f5e" : tx.riskScore > 45 ? "#fbbf24" : "#34d399" }} />
-            </div>
-            <span className="text-sm font-bold" style={{ color: tx.riskScore > 65 ? "#f43f5e" : tx.riskScore > 45 ? "#fbbf24" : "#34d399" }}>{tx.riskScore}</span>
-          </div>
-          <p className="text-xs text-white/45 mt-3 leading-relaxed">{tx.note}</p>
-        </div>
-
-        {tx.status !== "Cleared" && tx.status !== "Cancelled" && (
-          <div>
-            <div className="text-[10px] text-white/35 uppercase tracking-widest mb-3">Actions</div>
-            <div className="flex flex-col gap-2">
-              {tx.status !== "Cleared" && (
-                <motion.button whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.97 }}
-                  onClick={() => act("Cleared", "approve")}
-                  disabled={!!acting}
-                  className="flex items-center gap-3 px-4 py-3.5 rounded-2xl text-sm font-semibold text-white disabled:opacity-60 transition-opacity"
-                  style={{ background: "rgba(52,211,153,0.15)", border: "1px solid rgba(52,211,153,0.25)" }}>
-                  {acting === "approve"
-                    ? <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4l3-3-3-3v4a8 8 0 00-8 8h4z"/></svg>
-                    : <ShieldCheck className="w-4 h-4 text-emerald-400" />}
-                  <span className="text-emerald-400">Approve & Clear Transaction</span>
-                </motion.button>
-              )}
-              {tx.status !== "Flagged" && (
-                <motion.button whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.97 }}
-                  onClick={() => act("Flagged", "flag")}
-                  disabled={!!acting}
-                  className="flex items-center gap-3 px-4 py-3.5 rounded-2xl text-sm font-semibold disabled:opacity-60 transition-opacity"
-                  style={{ background: "rgba(244,63,94,0.12)", border: "1px solid rgba(244,63,94,0.25)" }}>
-                  {acting === "flag"
-                    ? <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4l3-3-3-3v4a8 8 0 00-8 8h4z"/></svg>
-                    : <Flag className="w-4 h-4 text-[#f43f5e]" />}
-                  <span className="text-[#f43f5e]">Flag for Investigation</span>
-                </motion.button>
-              )}
-              <motion.button whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.97 }}
-                onClick={() => act("Cancelled", "cancel")}
-                disabled={!!acting}
-                className="flex items-center gap-3 px-4 py-3.5 rounded-2xl text-sm font-semibold disabled:opacity-60 transition-opacity"
-                style={{ background: "rgba(167,139,250,0.1)", border: "1px solid rgba(167,139,250,0.2)" }}>
-                {acting === "cancel"
-                  ? <svg className="animate-spin w-4 h-4" viewBox="0 0 24 24" fill="none"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4l3-3-3-3v4a8 8 0 00-8 8h4z"/></svg>
-                  : <Ban className="w-4 h-4 text-[#a78bfa]" />}
-                <span className="text-[#a78bfa]">Cancel & Return Transaction</span>
-              </motion.button>
-            </div>
-          </div>
-        )}
+        ))}
       </div>
-    </motion.div>
+      <div className="rounded-2xl p-4" style={{ background: "rgba(15,23,42,0.4)", border: "1px solid rgba(255,255,255,0.05)" }}>
+        <div className="text-[11px] text-white/25 leading-relaxed">
+          Account holder: <span className="text-white/50">{profile.firstName} {profile.lastName}</span> · Last audit: <span className="text-white/50">May 14, 2026</span> · Next review: <span className="text-white/50">August 14, 2026</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ─── Settings Tab ─────────────────────────────────────────────────────────────
+const SECURITY_SETTINGS = [
+  { id: "2fa", icon: Smartphone, label: "Two-Factor Authentication", desc: "Require a code from your phone app on every login.", default: true },
+  { id: "login_alerts", icon: Bell, label: "Login Alerts", desc: "Send an email notification whenever your account is accessed.", default: true },
+  { id: "txn_alerts", icon: AlertOctagon, label: "Transaction Alerts", desc: "Notify me for every transaction over $500.", default: true },
+  { id: "geo_lock", icon: Globe, label: "Geographic Lock", desc: "Block logins and transactions from outside the United States.", default: false },
+  { id: "card_freeze", icon: CreditCard, label: "Card Freeze", desc: "Temporarily freeze your linked debit/credit card.", default: false },
+  { id: "biometric", icon: Lock, label: "Biometric Login", desc: "Use Face ID or fingerprint instead of a password.", default: false },
+  { id: "dark_web", icon: Eye, label: "Dark Web Monitoring", desc: "Alert me if my information appears in a data breach.", default: true },
+  { id: "session_timeout", icon: EyeOff, label: "Auto Session Timeout", desc: "Automatically sign out after 15 minutes of inactivity.", default: true },
+];
+
+function SettingsTab() {
+  const [toggles, setToggles] = useState<Record<string, boolean>>(
+    Object.fromEntries(SECURITY_SETTINGS.map(s => [s.id, s.default]))
+  );
+
+  return (
+    <div className="space-y-6">
+      <div>
+        <h2 className="text-lg font-bold text-white mb-1">Security Settings</h2>
+        <p className="text-sm text-white/40">Manage how FDIC SecureShield protects your account.</p>
+      </div>
+      <div className="rounded-2xl overflow-hidden" style={{ background: "rgba(15,23,42,0.6)", border: "1px solid rgba(255,255,255,0.07)" }}>
+        {SECURITY_SETTINGS.map((s, i) => {
+          const Icon = s.icon;
+          const on = toggles[s.id];
+          return (
+            <div key={s.id} className={`flex items-center gap-4 px-5 py-4 ${i < SECURITY_SETTINGS.length - 1 ? "border-b border-white/5" : ""}`}>
+              <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
+                style={{ background: on ? "rgba(93,95,239,0.15)" : "rgba(255,255,255,0.04)" }}>
+                <Icon className="w-4 h-4" style={{ color: on ? "#8B8EF8" : "rgba(255,255,255,0.25)" }} />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="text-sm font-semibold text-white">{s.label}</div>
+                <div className="text-xs text-white/40 mt-0.5">{s.desc}</div>
+              </div>
+              <button
+                onClick={() => setToggles(t => ({ ...t, [s.id]: !t[s.id] }))}
+                className="relative w-11 h-6 rounded-full flex-shrink-0 transition-all duration-300"
+                style={{ background: on ? "#5D5FEF" : "rgba(255,255,255,0.1)" }}
+              >
+                <motion.div
+                  animate={{ x: on ? 20 : 2 }}
+                  transition={{ type: "spring", stiffness: 500, damping: 30 }}
+                  className="absolute top-1 w-4 h-4 rounded-full bg-white shadow-md"
+                />
+              </button>
+            </div>
+          );
+        })}
+      </div>
+    </div>
   );
 }
 
 // ─── Main Dashboard ───────────────────────────────────────────────────────────
+type NavId = "overview" | "transactions" | "alerts" | "compliance" | "settings";
+
 export default function Dashboard() {
   const [, navigate] = useLocation();
-  const [txs, setTxs] = useState<Tx[]>(() =>
-    Array.from({ length: SEED }, () => ({
-      ...generateTx(),
-      timestamp: new Date(Date.now() - Math.random() * 120000),
-    })).sort((a, b) => b.timestamp.getTime() - a.timestamp.getTime())
-  );
-  const [newIds, setNewIds] = useState<Set<string>>(new Set());
-  const [selected, setSelected] = useState<Tx | null>(null);
-  const [filter, setFilter] = useState<Status | "All">("All");
-  const [search, setSearch] = useState("");
-  const [paused, setPaused] = useState(false);
-  const [activeNav, setActiveNav] = useState("transactions");
-  const [sparkData, setSparkData] = useState<number[]>([2, 5, 3, 8, 6, 9, 7, 12, 10, 14]);
-  const pausedRef = useRef(paused);
-  pausedRef.current = paused;
+  const [profile, setProfile] = useState<Profile | null>(null);
+  const [activeNav, setActiveNav] = useState<NavId>("overview");
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      if (pausedRef.current) return;
-      const tx = generateTx();
-      setTxs(prev => [tx, ...prev].slice(0, MAX));
-      setNewIds(prev => new Set([...prev, tx.id]));
-      setTimeout(() => setNewIds(prev => { const n = new Set(prev); n.delete(tx.id); return n; }), 4000);
-      setSparkData(prev => [...prev.slice(-9), Math.floor(Math.random() * 15) + 5]);
-    }, INTERVAL);
-    return () => clearInterval(interval);
-  }, []);
-
-  const updateStatus = useCallback((id: string, status: Status) => {
-    setTxs(prev => prev.map(t => t.id === id ? { ...t, status } : t));
-    setSelected(prev => prev?.id === id ? { ...prev, status } : prev);
-  }, []);
-
-  const filtered = txs.filter(t => {
-    if (filter !== "All" && t.status !== filter) return false;
-    if (search && !t.institution.toLowerCase().includes(search.toLowerCase()) && !t.id.toLowerCase().includes(search.toLowerCase())) return false;
-    return true;
-  });
-
-  const stats = {
-    total: txs.length,
-    flagged: txs.filter(t => t.status === "Flagged").length,
-    cleared: txs.filter(t => t.status === "Cleared").length,
-    volume: txs.reduce((s, t) => s + t.amount, 0),
-  };
-
-  const navItems = [
-    { id: "overview", icon: LayoutDashboard, label: "Overview" },
-    { id: "transactions", icon: Activity, label: "Transactions" },
-    { id: "alerts", icon: AlertTriangle, label: "Alerts", badge: stats.flagged },
-    { id: "compliance", icon: FileText, label: "Compliance" },
-    { id: "settings", icon: Settings, label: "Settings" },
+  const navItems: { id: NavId; icon: React.ElementType; label: string; badge?: number }[] = [
+    { id: "overview",      icon: LayoutDashboard, label: "Overview" },
+    { id: "transactions",  icon: Activity,        label: "Transactions" },
+    { id: "alerts",        icon: Bell,            label: "Alerts", badge: 2 },
+    { id: "compliance",    icon: FileText,        label: "Compliance" },
+    { id: "settings",      icon: Settings,        label: "Settings" },
   ];
+
+  const unlocked = !!profile;
 
   return (
     <div className="flex h-screen overflow-hidden" style={{ background: "#030712" }}>
       {/* Sidebar */}
       <aside className="w-56 flex-shrink-0 flex flex-col border-r border-white/5 z-10"
-        style={{ background: "rgba(10,15,30,0.9)", backdropFilter: "blur(20px)" }}>
+        style={{ background: "rgba(10,15,30,0.95)", backdropFilter: "blur(20px)" }}>
         <div className="flex items-center gap-2.5 px-5 py-5 border-b border-white/5">
           <img src="/fdic-icon.webp" alt="FDIC" className="w-7 h-7 rounded-full object-cover flex-shrink-0" />
           <div className="leading-none">
             <div className="text-white font-bold text-sm">SecureShield</div>
-            <div className="text-white/30 text-[9px] uppercase tracking-widest mt-0.5">SOC Portal</div>
+            <div className="text-white/30 text-[9px] uppercase tracking-widest mt-0.5">FDIC Portal</div>
           </div>
         </div>
 
         <nav className="flex-1 px-3 py-4 space-y-0.5">
-          {navItems.map(({ id, icon: Icon, label, badge }) => (
-            <button key={id} onClick={() => setActiveNav(id)}
-              className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-150 ${activeNav === id ? "text-white font-medium" : "text-white/45 hover:text-white/70 hover:bg-white/4"}`}
-              style={activeNav === id ? { background: "rgba(93,95,239,0.15)", color: "white" } : {}}>
-              <Icon className="w-4 h-4 flex-shrink-0" />
-              <span className="flex-1 text-left">{label}</span>
-              {badge !== undefined && badge > 0 && (
-                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full text-[#f43f5e]" style={{ background: "rgba(244,63,94,0.15)" }}>
-                  {badge}
-                </span>
-              )}
-            </button>
-          ))}
+          {navItems.map(({ id, icon: Icon, label, badge }) => {
+            const disabled = !unlocked && id !== "overview";
+            const active = activeNav === id;
+            return (
+              <button
+                key={id}
+                onClick={() => { if (!disabled) setActiveNav(id); }}
+                disabled={disabled}
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm transition-all duration-150 ${active ? "text-white font-medium" : disabled ? "text-white/20 cursor-not-allowed" : "text-white/45 hover:text-white/70 hover:bg-white/4"}`}
+                style={active ? { background: "rgba(93,95,239,0.15)" } : {}}
+              >
+                <Icon className="w-4 h-4 flex-shrink-0" />
+                <span className="flex-1 text-left">{label}</span>
+                {badge !== undefined && unlocked && badge > 0 && (
+                  <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full text-[#f43f5e]" style={{ background: "rgba(244,63,94,0.15)" }}>
+                    {badge}
+                  </span>
+                )}
+                {disabled && <Lock className="w-3 h-3 text-white/15" />}
+              </button>
+            );
+          })}
         </nav>
 
         <div className="px-3 pb-4 border-t border-white/5 pt-4 space-y-0.5">
@@ -364,8 +599,7 @@ export default function Dashboard() {
             <ArrowLeft className="w-4 h-4" />
             Back to site
           </button>
-          <button
-            className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 hover:bg-white/4 transition-all">
+          <button className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-white/40 hover:text-white/70 hover:bg-white/4 transition-all">
             <LogOut className="w-4 h-4" />
             Sign out
           </button>
@@ -374,239 +608,41 @@ export default function Dashboard() {
 
       {/* Main */}
       <div className="flex-1 flex flex-col min-w-0 overflow-hidden">
-        {/* Topbar */}
-        <header className="flex items-center justify-between px-6 py-3 border-b border-white/5 flex-shrink-0"
+        <header className="flex items-center justify-between px-7 py-3.5 border-b border-white/5 flex-shrink-0"
           style={{ background: "rgba(10,15,30,0.8)", backdropFilter: "blur(20px)" }}>
-          <div className="flex items-center gap-4">
-            <h1 className="text-base font-bold text-white capitalize">{activeNav}</h1>
-            <div className="flex items-center gap-1.5 text-xs text-emerald-400 bg-emerald-400/10 px-2.5 py-1 rounded-full">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              <Wifi className="w-3 h-3" />
-              Live
-            </div>
-          </div>
+          <h1 className="text-base font-bold text-white capitalize">{activeNav}</h1>
           <div className="flex items-center gap-3">
-            <div className="relative">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-white/25" />
-              <input
-                value={search}
-                onChange={e => setSearch(e.target.value)}
-                placeholder="Search transactions…"
-                className="bg-white/5 border border-white/8 rounded-xl pl-9 pr-4 py-2 text-xs text-white placeholder-white/25 outline-none w-52 transition-all"
-                style={{ border: "1px solid rgba(255,255,255,0.07)" }}
-                onFocus={e => (e.currentTarget.style.borderColor = "rgba(93,95,239,0.4)")}
-                onBlur={e => (e.currentTarget.style.borderColor = "rgba(255,255,255,0.07)")}
-              />
-            </div>
-            <button
-              onClick={() => setPaused(p => !p)}
-              className={`flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-all ${paused ? "text-[#fbbf24]" : "text-white/50 hover:text-white/80"}`}
-              style={paused ? { background: "rgba(251,191,36,0.1)", border: "1px solid rgba(251,191,36,0.2)" } : { background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.07)" }}>
-              {paused ? <><Eye className="w-3.5 h-3.5" /> Paused</> : <><RefreshCw className="w-3.5 h-3.5" /> Live</>}
-            </button>
+            {unlocked && (
+              <div className="flex items-center gap-1.5 text-xs text-emerald-400 bg-emerald-400/10 px-2.5 py-1 rounded-full">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                Protected
+              </div>
+            )}
             <div className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
-              J
+              {profile ? profile.firstName[0].toUpperCase() : "?"}
             </div>
           </div>
         </header>
 
-        <div className="flex-1 overflow-y-auto p-6 space-y-5">
-          {/* Stats */}
-          <div className="grid grid-cols-4 gap-4">
-            {[
-              { label: "Transactions", value: stats.total.toLocaleString(), sub: "Last 80 events", icon: Activity, color: "#5D5FEF", spark: sparkData },
-              { label: "Volume Processed", value: `$${(stats.volume / 1e6).toFixed(1)}M`, sub: "Cumulative session", icon: TrendingUp, color: "#48C6EF", spark: sparkData.map(v => v * 12000) },
-              { label: "Threats Flagged", value: stats.flagged.toString(), sub: `${((stats.flagged / Math.max(stats.total, 1)) * 100).toFixed(1)}% of total`, icon: AlertTriangle, color: "#f43f5e", spark: sparkData.map(v => Math.max(0, v - 10)) },
-              { label: "Cleared", value: stats.cleared.toString(), sub: "Auto-approved", icon: CheckCircle, color: "#34d399", spark: sparkData.map(v => v + 3) },
-            ].map((s) => {
-              const Icon = s.icon;
-              return (
-                <div key={s.label} className="rounded-2xl p-4 flex flex-col gap-3"
-                  style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.07)" }}>
-                  <div className="flex items-center justify-between">
-                    <div className="w-8 h-8 rounded-xl flex items-center justify-center" style={{ background: `${s.color}18` }}>
-                      <Icon className="w-4 h-4" style={{ color: s.color }} />
-                    </div>
-                    <Sparkline values={s.spark} color={s.color} />
-                  </div>
-                  <div>
-                    <motion.div key={s.value} initial={{ opacity: 0.5 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}
-                      className="text-2xl font-bold text-white tabular-nums">{s.value}</motion.div>
-                    <div className="text-[11px] text-white/35 mt-0.5">{s.label} · {s.sub}</div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-
-          <div className="grid grid-cols-3 gap-5">
-            {/* Transaction Table */}
-            <div className="col-span-2 rounded-3xl overflow-hidden"
-              style={{ background: "rgba(10,15,30,0.8)", border: "1px solid rgba(255,255,255,0.07)" }}>
-              <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/5">
-                <div className="flex items-center gap-2">
-                  <Activity className="w-3.5 h-3.5 text-[#5D5FEF]" />
-                  <span className="text-xs font-semibold text-white/70">Live Transaction Feed</span>
-                  <span className="text-[10px] text-white/30">· {filtered.length} shown</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <Filter className="w-3 h-3 text-white/30" />
-                  {(["All", "Cleared", "Flagged", "Pending", "Under Review", "Cancelled"] as const).map(f => (
-                    <button key={f} onClick={() => setFilter(f)}
-                      className={`text-[10px] font-medium px-2 py-1 rounded-lg transition-all ${filter === f ? "text-white" : "text-white/30 hover:text-white/60"}`}
-                      style={filter === f ? { background: "rgba(93,95,239,0.2)", color: "#8B8EF8" } : {}}>
-                      {f}
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              <div className="grid px-4 py-2 gap-2 border-b border-white/5"
-                style={{ gridTemplateColumns: "1.4fr 90px 100px 70px 70px 95px 24px" }}>
-                {["Transaction / Institution", "Channel", "Amount", "Risk", "Time", "Status", ""].map(h => (
-                  <span key={h} className="text-[10px] font-semibold text-white/25 uppercase tracking-widest">{h}</span>
-                ))}
-              </div>
-
-              <div className="overflow-y-auto" style={{ height: "380px", scrollbarWidth: "none" }}>
-                <div className="px-3 py-1">
-                  <AnimatePresence initial={false} mode="popLayout">
-                    {filtered.map(tx => {
-                      const sc = STATUS_CFG[tx.status];
-                      const cc = CHANNEL_CFG[tx.channel];
-                      const isNew = newIds.has(tx.id);
-                      const isSelected = selected?.id === tx.id;
-                      return (
-                        <motion.div
-                          key={tx.id}
-                          layout
-                          initial={isNew ? { opacity: 0, y: -20 } : false}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ duration: 0.3 }}
-                          onClick={() => setSelected(isSelected ? null : tx)}
-                          className="grid items-center gap-2 px-2 py-2.5 rounded-xl cursor-pointer transition-all duration-150 group"
-                          style={{
-                            gridTemplateColumns: "1.4fr 90px 100px 70px 70px 95px 24px",
-                            background: isSelected ? "rgba(93,95,239,0.1)" : undefined,
-                            border: isSelected ? "1px solid rgba(93,95,239,0.25)" : "1px solid transparent",
-                          }}
-                          onMouseEnter={e => { if (!isSelected) (e.currentTarget as HTMLDivElement).style.background = "rgba(255,255,255,0.03)"; }}
-                          onMouseLeave={e => { if (!isSelected) (e.currentTarget as HTMLDivElement).style.background = "transparent"; }}
-                        >
-                          <div className="min-w-0">
-                            <div className="flex items-center gap-1.5">
-                              <span className="text-[11px] font-mono font-semibold text-white/50">{tx.id}</span>
-                              {isNew && (
-                                <motion.span initial={{ opacity: 1 }} animate={{ opacity: 0 }} transition={{ delay: 3, duration: 1 }}
-                                  className="text-[8px] font-bold text-[#48C6EF] px-1 py-0.5 rounded" style={{ background: "rgba(72,198,239,0.1)" }}>
-                                  NEW
-                                </motion.span>
-                              )}
-                            </div>
-                            <div className="text-[11px] text-white/60 truncate">{tx.institution}</div>
-                          </div>
-                          <span className="text-[11px] font-semibold px-2 py-0.5 rounded-lg text-center" style={{ background: `${cc.color}18`, color: cc.color }}>
-                            {cc.short}
-                          </span>
-                          <span className="text-xs font-bold text-white tabular-nums text-right">{fmt(tx.amount)}</span>
-                          <div className="flex items-center gap-1">
-                            <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: tx.riskScore > 65 ? "#f43f5e" : tx.riskScore > 45 ? "#fbbf24" : "#34d399" }} />
-                            <span className="text-[11px] font-mono text-white/45">{tx.riskScore}</span>
-                          </div>
-                          <span className="text-[11px] font-mono text-white/30">{fmtTime(tx.timestamp)}</span>
-                          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full flex items-center gap-1" style={{ background: sc.bg, color: sc.color }}>
-                            <span className="w-1 h-1 rounded-full flex-shrink-0" style={{ background: sc.color }} />
-                            {sc.label}
-                          </span>
-                          <ChevronRight className="w-3.5 h-3.5 text-white/20 group-hover:text-white/50 transition-colors" />
-                        </motion.div>
-                      );
-                    })}
-                  </AnimatePresence>
-                </div>
-              </div>
-            </div>
-
-            {/* Right panel */}
-            <div className="flex flex-col gap-4">
-              <div className="rounded-3xl p-5" style={{ background: "rgba(10,15,30,0.8)", border: "1px solid rgba(255,255,255,0.07)" }}>
-                <div className="flex items-center gap-2 mb-4">
-                  <TrendingDown className="w-3.5 h-3.5 text-[#48C6EF]" />
-                  <span className="text-xs font-semibold text-white/70">Volume by Channel</span>
-                </div>
-                <ChannelChart txs={txs} />
-              </div>
-
-              <div className="rounded-3xl p-5 flex-1" style={{ background: "rgba(10,15,30,0.8)", border: "1px solid rgba(255,255,255,0.07)" }}>
-                <div className="flex items-center gap-2 mb-4">
-                  <AlertTriangle className="w-3.5 h-3.5 text-[#f43f5e]" />
-                  <span className="text-xs font-semibold text-white/70">Active Alerts</span>
-                </div>
-                <div className="flex flex-col gap-2 overflow-y-auto" style={{ maxHeight: "220px", scrollbarWidth: "none" }}>
-                  <AnimatePresence>
-                    {txs.filter(t => t.status === "Flagged").slice(0, 8).map((tx) => (
-                      <motion.button
-                        key={tx.id}
-                        initial={{ opacity: 0, x: 10 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        onClick={() => setSelected(tx)}
-                        className="flex items-start gap-2.5 p-2.5 rounded-xl text-left hover:bg-white/4 transition-colors"
-                        style={{ background: "rgba(244,63,94,0.06)", border: "1px solid rgba(244,63,94,0.15)" }}
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#f43f5e] flex-shrink-0 mt-1.5 animate-pulse" />
-                        <div className="min-w-0">
-                          <div className="text-[11px] font-semibold text-[#f43f5e]">{fmt(tx.amount)}</div>
-                          <div className="text-[10px] text-white/40 truncate">{tx.institution}</div>
-                          <div className="text-[10px] text-white/25 font-mono">{tx.id}</div>
-                        </div>
-                        <ChevronRight className="w-3 h-3 text-white/20 flex-shrink-0 mt-1" />
-                      </motion.button>
-                    ))}
-                    {txs.filter(t => t.status === "Flagged").length === 0 && (
-                      <div className="flex flex-col items-center justify-center py-6 gap-2">
-                        <CheckCircle className="w-6 h-6 text-emerald-400/50" />
-                        <span className="text-xs text-white/30">No active threats</span>
-                      </div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              </div>
-
-              <div className="rounded-3xl p-4" style={{ background: "rgba(10,15,30,0.8)", border: "1px solid rgba(255,255,255,0.07)" }}>
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-[10px] text-white/35 uppercase tracking-widest">Shield Status</span>
-                  <span className="text-[10px] text-emerald-400 font-semibold">All Systems Nominal</span>
-                </div>
-                {[{ label: "ACH Monitor", ok: true }, { label: "Wire Guard", ok: true }, { label: "Card Verify", ok: true }, { label: "Anomaly Engine", ok: true }].map(s => (
-                  <div key={s.label} className="flex items-center justify-between py-1.5 border-b border-white/4 last:border-0">
-                    <span className="text-xs text-white/40">{s.label}</span>
-                    <div className="flex items-center gap-1.5">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                      <span className="text-[10px] text-emerald-400 font-medium">Online</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
+        <div className="flex-1 overflow-y-auto px-7 py-7">
+          <AnimatePresence mode="wait">
+            {!unlocked ? (
+              <motion.div key="setup" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="flex-1">
+                <ProfileSetup onComplete={(p) => { setProfile(p); setActiveNav("overview"); }} />
+              </motion.div>
+            ) : (
+              <motion.div key={activeNav} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+                {activeNav === "overview"     && <OverviewTab profile={profile!} />}
+                {activeNav === "transactions" && <TransactionsTab profile={profile!} />}
+                {activeNav === "alerts"       && <AlertsTab />}
+                {activeNav === "compliance"   && <ComplianceTab profile={profile!} />}
+                {activeNav === "settings"     && <SettingsTab />}
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       </div>
-
-      {/* Detail Panel */}
-      <AnimatePresence>
-        {selected && (
-          <>
-            <motion.div
-              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-              className="fixed inset-0 z-40"
-              style={{ background: "rgba(0,0,0,0.4)", backdropFilter: "blur(2px)" }}
-              onClick={() => setSelected(null)}
-            />
-            <DetailPanel tx={selected} onClose={() => setSelected(null)} onAction={updateStatus} />
-          </>
-        )}
-      </AnimatePresence>
     </div>
   );
 }
