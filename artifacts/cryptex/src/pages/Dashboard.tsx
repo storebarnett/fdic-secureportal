@@ -64,14 +64,50 @@ const STATUS_CFG = {
   Cancelled:      { color: "#a78bfa", bg: "rgba(167,139,250,0.12)" },
 };
 
+// ─── Field (defined outside ProfileSetup to prevent remount on each keystroke) ─
+function ProfileField({
+  label, field, placeholder, type = "text", maxLen, hint,
+  icon: Icon, value, error, onChange,
+}: {
+  label: string; field: keyof Profile; placeholder: string;
+  type?: string; maxLen?: number; hint?: string; icon: React.ElementType;
+  value: string; error?: string;
+  onChange: (k: keyof Profile, v: string) => void;
+}) {
+  return (
+    <div>
+      <label className="text-[11px] font-semibold text-white/40 uppercase tracking-wider mb-2 block">{label}</label>
+      <div className="relative">
+        <Icon className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-white/25 pointer-events-none" />
+        <input
+          type={type}
+          value={value}
+          onChange={e => onChange(field, e.target.value)}
+          placeholder={placeholder}
+          maxLength={maxLen}
+          className="w-full rounded-2xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-white/20 outline-none transition-all duration-200"
+          style={{
+            background: "rgba(255,255,255,0.05)",
+            border: `1px solid ${error ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)"}`,
+          }}
+          onFocus={e => (e.currentTarget.style.borderColor = "rgba(93,95,239,0.5)")}
+          onBlur={e => (e.currentTarget.style.borderColor = error ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)")}
+        />
+      </div>
+      {error && <p className="text-[11px] text-[#f43f5e] mt-1.5 pl-1">{error}</p>}
+      {hint && !error && <p className="text-[11px] text-white/25 mt-1.5 pl-1">{hint}</p>}
+    </div>
+  );
+}
+
 // ─── Onboarding Form ──────────────────────────────────────────────────────────
 function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
   const [form, setForm] = useState<Profile>({ firstName: "", lastName: "", address: "", phone: "", last4: "" });
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState<Partial<Profile>>({});
 
-  const set = (k: keyof Profile) => (e: React.ChangeEvent<HTMLInputElement>) =>
-    setForm(f => ({ ...f, [k]: e.target.value }));
+  const handleChange = (k: keyof Profile, v: string) =>
+    setForm(f => ({ ...f, [k]: v }));
 
   const validate = () => {
     const e: Partial<Profile> = {};
@@ -90,37 +126,6 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
     setLoading(true);
     setTimeout(() => { setLoading(false); onComplete(form); }, 1100);
   };
-
-  const Field = ({
-    label, field, placeholder, type = "text", maxLen, hint,
-    icon: Icon,
-  }: {
-    label: string; field: keyof Profile; placeholder: string;
-    type?: string; maxLen?: number; hint?: string; icon: React.ElementType;
-  }) => (
-    <div>
-      <label className="text-[11px] font-semibold text-white/40 uppercase tracking-wider mb-2 block">{label}</label>
-      <div className="relative">
-        <Icon className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-white/25 pointer-events-none" />
-        <input
-          type={type}
-          value={form[field]}
-          onChange={set(field)}
-          placeholder={placeholder}
-          maxLength={maxLen}
-          className="w-full rounded-2xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-white/20 outline-none transition-all duration-200"
-          style={{
-            background: "rgba(255,255,255,0.05)",
-            border: `1px solid ${errors[field] ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)"}`,
-          }}
-          onFocus={e => (e.currentTarget.style.borderColor = "rgba(93,95,239,0.5)")}
-          onBlur={e => (e.currentTarget.style.borderColor = errors[field] ? "rgba(244,63,94,0.5)" : "rgba(255,255,255,0.08)")}
-        />
-      </div>
-      {errors[field] && <p className="text-[11px] text-[#f43f5e] mt-1.5 pl-1">{errors[field]}</p>}
-      {hint && !errors[field] && <p className="text-[11px] text-white/25 mt-1.5 pl-1">{hint}</p>}
-    </div>
-  );
 
   return (
     <div className="flex-1 flex items-start justify-center py-12 px-6 overflow-y-auto">
@@ -146,18 +151,21 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
         <form onSubmit={handleSubmit} className="rounded-3xl p-7 space-y-5"
           style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.08)" }}>
           <div className="grid grid-cols-2 gap-4">
-            <Field label="First name" field="firstName" placeholder="Jane" icon={User} />
-            <Field label="Last name" field="lastName" placeholder="Smith" icon={User} />
+            <ProfileField label="First name" field="firstName" placeholder="Jane" icon={User} value={form.firstName} error={errors.firstName} onChange={handleChange} />
+            <ProfileField label="Last name" field="lastName" placeholder="Smith" icon={User} value={form.lastName} error={errors.lastName} onChange={handleChange} />
           </div>
-          <Field label="Home address" field="address" placeholder="123 Main St, Baltimore, MD 21201" icon={MapPin} />
-          <Field label="Phone number" field="phone" placeholder="+1 (555) 000-0000" type="tel" icon={Phone} />
-          <Field
+          <ProfileField label="Home address" field="address" placeholder="123 Main St, Baltimore, MD 21201" icon={MapPin} value={form.address} error={errors.address} onChange={handleChange} />
+          <ProfileField label="Phone number" field="phone" placeholder="+1 (555) 000-0000" type="tel" icon={Phone} value={form.phone} error={errors.phone} onChange={handleChange} />
+          <ProfileField
             label="Last 4 digits"
             field="last4"
             placeholder="e.g. 4917"
             maxLen={4}
             hint="Last 4 digits of your debit/credit card or savings/checking account number"
             icon={CreditCard}
+            value={form.last4}
+            error={errors.last4}
+            onChange={handleChange}
           />
 
           <motion.button
