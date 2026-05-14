@@ -32,10 +32,10 @@ function useCountUp(target: number, duration = 1800) {
 }
 
 const stats = [
-  { value: 4.2, suffix: "B+", prefix: "$", label: "Total Volume Traded", sublabel: "Across all assets since 2019" },
-  { value: 2, suffix: "M+", prefix: "", label: "Active Traders", sublabel: "Growing every month" },
-  { value: 300, suffix: "+", prefix: "", label: "Digital Assets", sublabel: "Crypto, stablecoins, and tokens" },
-  { value: 99.97, suffix: "%", prefix: "", label: "Uptime", sublabel: "Over the last 12 months" },
+  { value: 9.1, suffix: "B+", prefix: "$", label: "Fraud Losses Prevented", sublabel: "Across monitored institutions" },
+  { value: 4800, suffix: "+", prefix: "", label: "Banks Protected", sublabel: "Across all 50 states" },
+  { value: 300, suffix: "+", prefix: "", label: "Threat Signatures", sublabel: "Updated continuously" },
+  { value: 99.98, suffix: "%", prefix: "", label: "Detection Accuracy", sublabel: "Over the last 12 months" },
 ];
 
 function StatItem({ value, suffix, prefix, label, sublabel, index }: typeof stats[0] & { index: number }) {
@@ -45,7 +45,7 @@ function StatItem({ value, suffix, prefix, label, sublabel, index }: typeof stat
 
   return (
     <motion.div
-      ref={ref}
+      ref={ref as React.RefObject<HTMLDivElement>}
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -54,7 +54,7 @@ function StatItem({ value, suffix, prefix, label, sublabel, index }: typeof stat
     >
       <div className="text-5xl lg:text-6xl font-bold tracking-tight mb-2"
         style={{ background: "linear-gradient(135deg, #fff 60%, rgba(255,255,255,0.5))", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
-        {prefix}{isDecimal ? `${count}.${String(value).split(".")[1]}` : count}{suffix}
+        {prefix}{isDecimal ? `${count}.${String(value).split(".")[1]}` : count.toLocaleString()}{suffix}
       </div>
       <div className="text-white font-medium mb-1">{label}</div>
       <div className="text-white/40 text-sm">{sublabel}</div>
@@ -79,10 +79,10 @@ export default function Statistics() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-4">
-            Numbers that speak for themselves
+            Numbers the FDIC stands behind
           </h2>
           <p className="text-white/50 text-lg max-w-xl mx-auto">
-            Behind every metric is a real person who trusted us with their money. We take that seriously.
+            Every metric is backed by federal oversight and independently audited. This is what institutional-grade fraud protection looks like.
           </p>
         </motion.div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-6">

@@ -1,6 +1,5 @@
-import { motion, useAnimation } from "framer-motion";
-import { useEffect } from "react";
-import { ArrowRight, Shield, Zap, TrendingUp, ChevronUp, ChevronDown } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowRight, Shield, AlertTriangle, Activity, ChevronUp } from "lucide-react";
 
 const floatAnim = {
   initial: { y: 0 },
@@ -18,50 +17,19 @@ const floatAnim2 = {
   },
 };
 
-function MiniChart() {
-  const points = [30, 55, 40, 70, 58, 85, 72, 92];
-  const max = Math.max(...points);
-  const min = Math.min(...points);
-  const normalize = (v: number) => ((v - min) / (max - min)) * 60;
-  const path = points
-    .map((p, i) => `${(i / (points.length - 1)) * 200},${60 - normalize(p)}`)
-    .join(" L ");
+function FloatingAlertCard() {
+  const alerts = [
+    { label: "Duplicate ACH Detected", time: "0.3s ago", severity: "high", color: "#f43f5e" },
+    { label: "Card Verification Passed", time: "1.1s ago", severity: "ok", color: "#34d399" },
+    { label: "Suspicious Wire Flagged", time: "2.4s ago", severity: "high", color: "#f43f5e" },
+  ];
 
-  return (
-    <svg width="200" height="64" viewBox="0 0 200 64" fill="none">
-      <defs>
-        <linearGradient id="chartGrad" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#5D5FEF" />
-          <stop offset="100%" stopColor="#48C6EF" />
-        </linearGradient>
-        <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#5D5FEF" stopOpacity="0.25" />
-          <stop offset="100%" stopColor="#5D5FEF" stopOpacity="0" />
-        </linearGradient>
-      </defs>
-      <path
-        d={`M ${path} L 200,64 L 0,64 Z`}
-        fill="url(#chartFill)"
-      />
-      <path
-        d={`M ${path}`}
-        stroke="url(#chartGrad)"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-      />
-    </svg>
-  );
-}
-
-function FloatingBuyCard() {
   return (
     <motion.div
       variants={floatAnim}
       initial="initial"
       animate="animate"
-      className="rounded-3xl p-5 w-72"
+      className="rounded-3xl p-5 w-[300px]"
       style={{
         background: "rgba(15, 23, 42, 0.85)",
         backdropFilter: "blur(24px)",
@@ -69,34 +37,34 @@ function FloatingBuyCard() {
         boxShadow: "0 25px 60px rgba(0,0,0,0.5), 0 0 40px rgba(93,95,239,0.12)",
       }}
     >
-      <div className="text-xs font-medium text-white/40 mb-3 uppercase tracking-wider">Quick Buy</div>
       <div className="flex items-center justify-between mb-4">
-        <div>
-          <div className="text-2xl font-bold text-white">$2,400.00</div>
-          <div className="text-xs text-white/50 mt-0.5">≈ 0.0612 BTC</div>
-        </div>
-        <div className="flex flex-col gap-1 items-end">
-          <div className="flex items-center gap-1 text-emerald-400 text-sm font-medium">
-            <ChevronUp className="w-3.5 h-3.5" />
-            <span>+4.21%</span>
-          </div>
-          <div className="text-xs text-white/40">24h</div>
-        </div>
+        <div className="text-xs font-medium text-white/40 uppercase tracking-wider">Live Alerts</div>
+        <span className="flex items-center gap-1.5 text-xs text-emerald-400">
+          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+          Active
+        </span>
       </div>
-      <MiniChart />
-      <div className="mt-4 rounded-2xl py-3 text-center text-sm font-semibold text-white cursor-pointer transition-all duration-200 hover:scale-[1.02]"
-        style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
-        Buy Now
+      <div className="flex flex-col gap-3">
+        {alerts.map((a, i) => (
+          <div key={i} className="flex items-center justify-between p-3 rounded-2xl" style={{ background: "rgba(255,255,255,0.04)" }}>
+            <div className="flex items-center gap-2.5">
+              <div className="w-2 h-2 rounded-full flex-shrink-0" style={{ background: a.color }} />
+              <span className="text-xs font-medium text-white/80">{a.label}</span>
+            </div>
+            <span className="text-[10px] text-white/30 flex-shrink-0">{a.time}</span>
+          </div>
+        ))}
       </div>
     </motion.div>
   );
 }
 
-function FloatingTokenCard() {
-  const tokens = [
-    { symbol: "BTC", name: "Bitcoin", price: "$39,241", change: "+2.4%", up: true },
-    { symbol: "ETH", name: "Ethereum", price: "$2,681", change: "+1.8%", up: true },
-    { symbol: "SOL", name: "Solana", price: "$98.40", change: "-0.9%", up: false },
+function FloatingStatusCard() {
+  const items = [
+    { label: "ACH Monitoring", status: "Protected" },
+    { label: "Card Networks", status: "Verified" },
+    { label: "Wire Transfers", status: "Secured" },
+    { label: "Fraud Score", status: "0 Threats" },
   ];
 
   return (
@@ -104,7 +72,7 @@ function FloatingTokenCard() {
       variants={floatAnim2}
       initial="initial"
       animate="animate"
-      className="rounded-3xl p-4 w-64"
+      className="rounded-3xl p-5 w-64"
       style={{
         background: "rgba(15, 23, 42, 0.85)",
         backdropFilter: "blur(24px)",
@@ -112,24 +80,15 @@ function FloatingTokenCard() {
         boxShadow: "0 25px 60px rgba(0,0,0,0.5)",
       }}
     >
-      <div className="text-xs font-medium text-white/40 mb-3 uppercase tracking-wider">Live Prices</div>
-      <div className="flex flex-col gap-3">
-        {tokens.map((t) => (
-          <div key={t.symbol} className="flex items-center justify-between">
-            <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold text-white"
-                style={{ background: "linear-gradient(135deg, rgba(93,95,239,0.5), rgba(72,198,239,0.5))" }}>
-                {t.symbol[0]}
-              </div>
-              <div>
-                <div className="text-sm font-medium text-white">{t.symbol}</div>
-                <div className="text-xs text-white/40">{t.name}</div>
-              </div>
-            </div>
-            <div className="text-right">
-              <div className="text-sm font-semibold text-white">{t.price}</div>
-              <div className={`text-xs font-medium ${t.up ? "text-emerald-400" : "text-rose-400"}`}>{t.change}</div>
-            </div>
+      <div className="flex items-center gap-2.5 mb-4">
+        <img src="/fdic-icon.webp" alt="FDIC" className="w-6 h-6 rounded-full object-cover" />
+        <div className="text-xs font-medium text-white/60">FDIC SecureShield</div>
+      </div>
+      <div className="flex flex-col gap-2.5">
+        {items.map((item) => (
+          <div key={item.label} className="flex items-center justify-between">
+            <span className="text-xs text-white/50">{item.label}</span>
+            <span className="text-xs font-semibold text-emerald-400">{item.status}</span>
           </div>
         ))}
       </div>
@@ -150,20 +109,20 @@ function FloatingStatCard() {
       }}
     >
       <div className="w-8 h-8 rounded-xl flex items-center justify-center" style={{ background: "rgba(72,198,239,0.15)" }}>
-        <TrendingUp className="w-4 h-4 text-[#48C6EF]" />
+        <ChevronUp className="w-4 h-4 text-[#48C6EF]" />
       </div>
       <div>
-        <div className="text-xs text-white/40">Volume 24h</div>
-        <div className="text-sm font-bold text-white">$4.2B+</div>
+        <div className="text-xs text-white/40">Threats Blocked</div>
+        <div className="text-sm font-bold text-white">$9.1B+</div>
       </div>
     </motion.div>
   );
 }
 
 const trustBadges = [
-  { icon: Shield, label: "Bank-grade Security" },
-  { icon: Zap, label: "Instant Settlement" },
-  { icon: TrendingUp, label: "300+ Assets" },
+  { icon: Shield, label: "FDIC Insured" },
+  { icon: AlertTriangle, label: "Real-time Fraud Alerts" },
+  { icon: Activity, label: "300+ Threat Signatures" },
 ];
 
 export default function Hero() {
@@ -191,32 +150,32 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-8"
+              className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-xs font-semibold mb-8"
               style={{
                 background: "rgba(93,95,239,0.1)",
                 border: "1px solid rgba(93,95,239,0.25)",
                 color: "#8B8EF8",
               }}
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#48C6EF] animate-pulse" />
-              Trusted by 2M+ traders worldwide
+              <img src="/fdic-icon.webp" alt="FDIC" className="w-4 h-4 rounded-full object-cover" />
+              Federally insured fraud protection since 1933
             </motion.div>
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6">
-              The fastest way to{" "}
+              Secure suspicious{" "}
               <span style={{ background: "linear-gradient(135deg, #5D5FEF, #48C6EF)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
-                buy crypto
-              </span>
+                transactions
+              </span>{" "}
+              instantly
             </h1>
 
             <p className="text-lg text-white/60 leading-relaxed mb-10 max-w-lg">
-              Instant purchases, transparent fees, and bank-grade security. Trade 300+ digital assets with confidence — from your first dollar to your millionth.
+              Real-time ACH monitoring, card verification, and duplicate transaction detection. Stop fraud before it moves — with the authority of the FDIC behind every alert.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-12">
               <motion.a
                 href="#"
-                data-testid="hero-cta-primary"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white font-semibold text-sm"
@@ -225,18 +184,17 @@ export default function Hero() {
                   boxShadow: "0 0 30px rgba(93,95,239,0.4)",
                 }}
               >
-                Start Trading
+                Start Protecting
                 <ArrowRight className="w-4 h-4" />
               </motion.a>
               <motion.a
                 href="#"
-                data-testid="hero-cta-secondary"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white/80 font-semibold text-sm border border-white/10 hover:border-white/20 hover:text-white transition-all duration-200"
                 style={{ background: "rgba(255,255,255,0.04)" }}
               >
-                View Markets
+                View Dashboard
               </motion.a>
             </div>
 
@@ -258,10 +216,10 @@ export default function Hero() {
           >
             <div className="relative w-full h-[520px]">
               <div className="absolute top-8 right-0">
-                <FloatingBuyCard />
+                <FloatingAlertCard />
               </div>
               <div className="absolute bottom-16 left-0">
-                <FloatingTokenCard />
+                <FloatingStatusCard />
               </div>
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
                 <FloatingStatCard />

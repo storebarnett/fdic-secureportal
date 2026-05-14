@@ -1,0 +1,112 @@
+Keep the current premium fintech UI, layout system, animations, and overall visual design language.
+
+DO NOT redesign the site structure.
+
+The goal is now a complete contextual rebrand.
+
+Replace all crypto-related language, terminology, and messaging with FDIC-branded fraud protection and transaction security messaging.
+
+Use these uploaded assets:
+
+* fdic_bluebackground
+* fdic_nobg
+* fdic_icon
+
+Apply them consistently across:
+
+* navbar
+* hero section
+* footer
+* floating cards
+* mobile navigation
+* favicon/app icons
+
+IMPORTANT:
+The uploaded logo assets must be intelligently acknowledged and used according to context, size, visibility, and background compatibility.
+
+The AI has full design control to:
+
+* choose the most suitable logo variation for each section
+* dynamically scale logo sizes for responsiveness
+* maintain clean spacing and alignment
+* ensure seamless blending with dark/glassmorphism backgrounds
+* optimize contrast and readability
+* preserve premium visual consistency
+
+Example guidance:
+
+* use fdic_nobg on transparent/glass surfaces
+* use fdic_bluebackground where stronger visual emphasis is needed
+* use fdic_icon for compact UI elements, floating cards, mobile navigation, favicon, badges, and small components
+
+Logo implementation should feel:
+
+* polished
+* premium
+* seamless
+* modern
+* visually integrated into the fintech aesthetic
+
+IMPORTANT:
+Maintain the SAME:
+
+* glassmorphism
+* gradients
+* spacing
+* motion system
+* premium fintech feel
+* floating UI architecture
+* section composition
+
+Only change:
+
+* branding
+* wording
+* context
+* CTA language
+* iconography
+* trust messaging
+
+Replace crypto-related messaging with themes like:
+
+* transaction protection
+* suspicious payment monitoring
+* secure ACH/card verification
+* duplicate transaction generation
+* fraud prevention workflows
+* secure payment cancellation requests
+* transaction anomaly detection
+* banking security intelligence
+
+Examples:
+
+Instead of:
+"Buy crypto instantly"
+
+Use:
+"Secure suspicious transactions instantly"
+
+Instead of:
+"Fast crypto exchange"
+
+Use:
+"Protected transaction verification"
+
+Instead of:
+"Buy Bitcoin with card"
+
+Use:
+"Secure ACH & card activity"
+
+Keep the visual sophistication nearly identical to the current implementation.
+
+DO NOT:
+
+* add crypto references
+* mention blockchain
+* mention tokens
+* mention exchanges
+* mention wallets
+
+The website should now feel like:
+a premium modern banking-security platform with elite fintech UI.

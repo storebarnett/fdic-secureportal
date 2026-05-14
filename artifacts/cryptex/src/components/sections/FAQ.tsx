@@ -4,36 +4,36 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
-    q: "How long does it take for my crypto to arrive?",
-    a: "Most transactions confirm within 30–90 seconds. Bitcoin can occasionally take up to 10 minutes depending on network congestion. We show you a live status tracker from the moment you confirm.",
+    q: "How quickly does SecureShield detect a suspicious transaction?",
+    a: "Our engine scores every transaction in under 300 milliseconds. For high-severity flags — like large outbound wires matching known fraud patterns — a human analyst reviews the alert within 90 seconds and can initiate a cancellation request on your behalf.",
   },
   {
-    q: "What payment methods do you accept?",
-    a: "We accept Visa and Mastercard credit and debit cards, bank transfers, Apple Pay, Google Pay, PayPal, and several other regional payment methods. Available options may vary by country.",
+    q: "What payment channels does the platform monitor?",
+    a: "SecureShield monitors ACH (same-day and standard), wire transfers, debit and credit card networks, Zelle, and digital payment processors. All channels are visible from a single unified dashboard with per-channel risk policies.",
   },
   {
-    q: "Is my money safe on Cryptex?",
-    a: "Yes. 98% of customer funds are held in cold storage, completely offline. We use multi-signature authorization for all withdrawals over $10,000. Our infrastructure is SOC 2 Type II certified and audited quarterly.",
+    q: "How does SecureShield handle FDIC compliance requirements?",
+    a: "The platform is built around FDIC Part 364, the Bank Secrecy Act, Regulation E, and FFIEC fraud guidance. Automated SAR and CTR filing, examination-ready documentation, and continuous compliance monitoring are all included with every plan.",
   },
   {
-    q: "What fees do you charge?",
-    a: "Our fee structure is simple and fully disclosed before any transaction. We charge a flat platform fee of 1.5% per order, plus any applicable network fees. There are no hidden spreads, no subscription costs, and no withdrawal fees.",
+    q: "Can I cancel a transaction directly from SecureShield?",
+    a: "Yes. For ACH transactions before cutoff, you can initiate a cancellation or return directly through the platform or our API. For wires, we send a cancellation request to the correspondent bank immediately. Card holds can be placed in real time via your issuer integration.",
   },
   {
-    q: "Do I need to verify my identity?",
-    a: "Basic verification is required to comply with financial regulations. Most verifications complete in under 2 minutes. For smaller purchase amounts, a simplified check is available with just your email.",
+    q: "How does the duplicate transaction detection work?",
+    a: "Our duplicate detection engine compares every incoming transaction against a rolling 72-hour window using amount, account number, routing number, and transaction type. It catches same-day, next-day, and cross-channel duplicates that rules-based systems typically miss.",
   },
   {
-    q: "Can I use Cryptex from anywhere in the world?",
-    a: "Cryptex is available in 130+ countries. Some features and payment methods may be restricted based on local regulations. We clearly indicate which services are available in your region during signup.",
+    q: "What does integration with our core banking system look like?",
+    a: "We have pre-built connectors for Jack Henry, Fiserv, FIS, and Temenos. For other cores, our REST API integrates in days. Most institutions are fully live within a week of signing.",
   },
   {
-    q: "What happens if I send crypto to the wrong address?",
-    a: "Blockchain transactions are irreversible, so it's important to double-check wallet addresses before confirming. We validate address formats in real-time and will warn you if an address looks suspicious.",
+    q: "Is customer data stored on the SecureShield platform?",
+    a: "Transaction metadata is processed and retained for the compliance period required by federal regulation. All data is encrypted at rest (AES-256) and in transit (TLS 1.3), stored in US-based SSAE 18 certified data centers, and never shared with third parties.",
   },
   {
-    q: "Does Cryptex have a mobile app?",
-    a: "Yes — our mobile app is available on iOS and Android. It includes everything from the web platform: trading, multi-wallet management, price alerts, and biometric login. Download links are on our homepage.",
+    q: "What happens during a false positive — a legitimate transaction flagged as suspicious?",
+    a: "You receive an alert with a full explanation of the risk factors. You can approve the transaction with a single click, which also feeds the model to reduce similar false positives in the future. Our false positive rate is below 0.02% across all monitored institutions.",
   },
 ];
 
@@ -49,7 +49,6 @@ function FAQItem({ q, a, index }: { q: string; a: string; index: number }) {
       className="border-b border-white/5 last:border-0"
     >
       <button
-        data-testid={`faq-item-${index}`}
         className="w-full py-5 flex items-center justify-between text-left gap-4 group"
         onClick={() => setOpen(!open)}
       >
@@ -97,17 +96,16 @@ export default function FAQ() {
               FAQ
             </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-5 leading-tight">
-              Questions we get every day
+              Questions we hear from compliance teams
             </h2>
             <p className="text-white/50 leading-relaxed mb-8">
-              If your question isn't here, our support team is online 24/7 and typically responds within 3 minutes.
+              If your question isn't covered here, our security specialists are available 24/7 and typically respond within 3 minutes.
             </p>
             <a
               href="#"
-              data-testid="faq-contact-link"
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#5D5FEF] hover:text-[#48C6EF] transition-colors"
             >
-              Contact Support
+              Contact Security Team
             </a>
           </motion.div>
 

@@ -20,36 +20,42 @@ export default function CTABanner() {
               style={{ background: "radial-gradient(circle, #48C6EF, transparent)" }} />
           </div>
           <div className="relative z-10">
+            <div className="flex justify-center mb-8">
+              <img
+                src="/fdic-nobg.png"
+                alt="FDIC"
+                className="h-16 object-contain"
+                style={{ filter: "brightness(0) invert(1) opacity(0.85)" }}
+              />
+            </div>
             <h2 className="text-4xl lg:text-6xl font-bold text-white tracking-tight mb-5">
-              Start trading in minutes
+              Start protecting your institution today
             </h2>
             <p className="text-xl text-white/60 max-w-2xl mx-auto mb-10">
-              Join over 2 million traders who chose Cryptex for speed, security, and simplicity. Your first trade is waiting.
+              Join over 4,800 FDIC-insured institutions that trust SecureShield for real-time fraud detection, compliance automation, and transaction security.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <motion.a
                 href="#"
-                data-testid="cta-create-account"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white font-semibold text-sm"
                 style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 40px rgba(93,95,239,0.4)" }}
               >
-                Create Free Account
+                Request a Demo
                 <ArrowRight className="w-4 h-4" />
               </motion.a>
               <motion.a
                 href="#"
-                data-testid="cta-view-demo"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white/80 font-semibold text-sm"
                 style={{ background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.12)" }}
               >
-                See a Demo
+                View Security Docs
               </motion.a>
             </div>
-            <p className="text-white/30 text-sm mt-6">No credit card required. Free to start.</p>
+            <p className="text-white/30 text-sm mt-6">No commitment required. FDIC-compliant setup in under a week.</p>
           </div>
         </motion.div>
       </div>

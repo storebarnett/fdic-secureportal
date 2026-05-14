@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import { Smartphone, Star, Download } from "lucide-react";
+import { Star, Download, ShieldCheck } from "lucide-react";
 
 function PhoneMockup() {
-  const prices = [
-    { sym: "BTC", val: "$39,241", chg: "+2.4%", up: true },
-    { sym: "ETH", val: "$2,681", chg: "+1.8%", up: true },
-    { sym: "SOL", val: "$98.40", chg: "-0.9%", up: false },
-    { sym: "BNB", val: "$412", chg: "+0.6%", up: true },
+  const events = [
+    { label: "ACH — $12,400", status: "Cleared", color: "#34d399" },
+    { label: "Wire — $340K", status: "Flagged", color: "#f43f5e" },
+    { label: "Card — $5,200", status: "Verified", color: "#34d399" },
+    { label: "ACH — $8,100", status: "Pending", color: "#fbbf24" },
   ];
 
   return (
@@ -25,38 +25,25 @@ function PhoneMockup() {
           <div className="px-5 pb-5">
             <div className="flex items-center justify-between mb-5">
               <div>
-                <div className="text-xs text-white/40 mb-0.5">Total Balance</div>
-                <div className="text-2xl font-bold text-white">$65,531</div>
-                <div className="text-xs text-emerald-400 mt-0.5">+$842 today</div>
+                <div className="text-xs text-white/40 mb-0.5">Protection Status</div>
+                <div className="text-xl font-bold text-white">Active Shield</div>
+                <div className="text-xs text-emerald-400 mt-0.5">0 threats detected today</div>
               </div>
-              <div className="w-10 h-10 rounded-2xl flex items-center justify-center" style={{ background: "linear-gradient(135deg, #5D5FEF, #48C6EF)" }}>
-                <Smartphone className="w-5 h-5 text-white" />
-              </div>
+              <img src="/fdic-icon.webp" alt="FDIC" className="w-10 h-10 rounded-full object-cover" />
             </div>
             <div className="h-[1px] bg-white/5 mb-4" />
-            <div className="text-xs font-medium text-white/40 mb-3 uppercase tracking-wider">Markets</div>
-            <div className="flex flex-col gap-3">
-              {prices.map((p) => (
-                <div key={p.sym} className="flex items-center justify-between">
-                  <div className="flex items-center gap-2.5">
-                    <div className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold text-white"
-                      style={{ background: "rgba(93,95,239,0.2)" }}>
-                      {p.sym[0]}
-                    </div>
-                    <div>
-                      <div className="text-xs font-semibold text-white">{p.sym}</div>
-                    </div>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-xs font-semibold text-white">{p.val}</div>
-                    <div className={`text-xs ${p.up ? "text-emerald-400" : "text-rose-400"}`}>{p.chg}</div>
-                  </div>
+            <div className="text-xs font-medium text-white/40 mb-3 uppercase tracking-wider">Recent Activity</div>
+            <div className="flex flex-col gap-2.5">
+              {events.map((e) => (
+                <div key={e.label} className="flex items-center justify-between">
+                  <span className="text-xs text-white/60">{e.label}</span>
+                  <span className="text-xs font-semibold" style={{ color: e.color }}>{e.status}</span>
                 </div>
               ))}
             </div>
             <div className="mt-5 rounded-2xl py-3 text-center text-xs font-semibold text-white"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
-              Trade Now
+              Review All Transactions
             </div>
           </div>
         </div>
@@ -85,23 +72,22 @@ export default function MobileApp() {
             >
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-6"
                 style={{ background: "rgba(93,95,239,0.1)", border: "1px solid rgba(93,95,239,0.2)", color: "#8B8EF8" }}>
-                Mobile App
+                Mobile Security App
               </div>
               <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-5 leading-tight">
-                Your entire portfolio in your pocket
+                Your institution's security command in your pocket
               </h2>
               <p className="text-white/55 leading-relaxed mb-8">
-                Track markets, execute trades, and manage wallets from anywhere. The Cryptex mobile app gives you everything the web platform has — plus biometric login and push alerts.
+                Monitor transactions, respond to fraud alerts, and authorize or cancel payments from anywhere. The SecureShield mobile app puts your full protection dashboard one tap away — with biometric authentication.
               </p>
               <div className="flex items-center gap-3 mb-8">
                 {[1, 2, 3, 4, 5].map((s) => (
                   <Star key={s} className="w-4 h-4 text-yellow-400 fill-yellow-400" />
                 ))}
-                <span className="text-sm text-white/60 ml-1">4.9 · 50,000+ reviews</span>
+                <span className="text-sm text-white/60 ml-1">4.9 · 12,000+ reviews</span>
               </div>
               <div className="flex flex-wrap gap-4">
                 <motion.a
-                  data-testid="app-store-button"
                   href="#"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
@@ -115,7 +101,6 @@ export default function MobileApp() {
                   </div>
                 </motion.a>
                 <motion.a
-                  data-testid="play-store-button"
                   href="#"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}

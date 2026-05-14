@@ -1,19 +1,20 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Menu, X, Zap } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Buy", href: "#" },
-  { label: "Sell", href: "#" },
-  { label: "Swap", href: "#" },
+  { label: "Protect", href: "#" },
+  { label: "Monitor", href: "#" },
+  { label: "Verify", href: "#" },
 ];
 
-const paymentMethods = [
-  "Credit Card", "Apple Pay", "Google Pay", "Bank Transfer", "Debit Card", "PayPal",
+const securityServices = [
+  "ACH Fraud Detection", "Card Verification", "Wire Protection",
+  "Duplicate Transaction Guard", "Suspicious Payment Alerts", "Real-time Monitoring",
 ];
 
 const resources = [
-  "Documentation", "Blog", "API Reference", "Security", "Status Page",
+  "Documentation", "Security Blog", "API Reference", "Compliance", "Status Page",
 ];
 
 function DropdownMenu({ label, items }: { label: string; items: string[] }) {
@@ -31,7 +32,6 @@ function DropdownMenu({ label, items }: { label: string; items: string[] }) {
   return (
     <div ref={ref} className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
       <button
-        data-testid={`nav-dropdown-${label.toLowerCase().replace(/\s/g, "-")}`}
         className="flex items-center gap-1 text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium py-2"
         onClick={() => setOpen(!open)}
       >
@@ -45,7 +45,7 @@ function DropdownMenu({ label, items }: { label: string; items: string[] }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.96 }}
             transition={{ duration: 0.15, ease: "easeOut" }}
-            className="absolute top-full left-0 mt-2 w-48 rounded-[18px] overflow-hidden z-50"
+            className="absolute top-full left-0 mt-2 w-56 rounded-[18px] overflow-hidden z-50"
             style={{
               background: "rgba(15, 23, 42, 0.95)",
               backdropFilter: "blur(20px)",
@@ -58,7 +58,6 @@ function DropdownMenu({ label, items }: { label: string; items: string[] }) {
                 <a
                   key={item}
                   href="#"
-                  data-testid={`nav-item-${item.toLowerCase().replace(/\s/g, "-")}`}
                   className="block px-4 py-2.5 text-sm text-white/70 hover:text-white hover:bg-white/5 transition-all duration-150"
                 >
                   {item}
@@ -97,11 +96,17 @@ export default function Navbar() {
         }}
       >
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <a href="#" data-testid="nav-logo" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-xl flex items-center justify-center" style={{ background: "linear-gradient(135deg, #5D5FEF, #48C6EF)" }}>
-              <Zap className="w-4 h-4 text-white" fill="white" />
+          <a href="#" className="flex items-center gap-3">
+            <img
+              src="/fdic-icon.webp"
+              alt="FDIC"
+              className="w-9 h-9 rounded-full object-cover"
+              style={{ filter: "brightness(1.1)" }}
+            />
+            <div className="flex flex-col leading-none">
+              <span className="text-white font-bold text-base tracking-tight">FDIC</span>
+              <span className="text-white/40 text-[10px] font-medium tracking-widest uppercase">SecureShield</span>
             </div>
-            <span className="text-white font-bold text-xl tracking-tight">Cryptex</span>
           </a>
 
           <nav className="hidden lg:flex items-center gap-8">
@@ -109,39 +114,29 @@ export default function Navbar() {
               <a
                 key={link.label}
                 href={link.href}
-                data-testid={`nav-link-${link.label.toLowerCase()}`}
                 className="text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium"
               >
                 {link.label}
               </a>
             ))}
-            <DropdownMenu label="Payment Methods" items={paymentMethods} />
+            <DropdownMenu label="Security Services" items={securityServices} />
             <DropdownMenu label="Resources" items={resources} />
           </nav>
 
           <div className="hidden lg:flex items-center gap-3">
-            <a
-              href="#"
-              data-testid="nav-login"
-              className="text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium px-4 py-2"
-            >
+            <a href="#" className="text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium px-4 py-2">
               Log in
             </a>
             <a
               href="#"
-              data-testid="nav-get-started"
               className="text-sm font-semibold px-5 py-2.5 rounded-2xl text-white transition-all duration-200 hover:scale-105"
-              style={{
-                background: "linear-gradient(135deg, #5D5FEF, #4063BD)",
-                boxShadow: "0 0 20px rgba(93,95,239,0.3)",
-              }}
+              style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 20px rgba(93,95,239,0.3)" }}
             >
-              Get Started
+              Get Protected
             </a>
           </div>
 
           <button
-            data-testid="nav-mobile-toggle"
             className="lg:hidden text-white/70 hover:text-white transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
@@ -161,21 +156,26 @@ export default function Navbar() {
             style={{ background: "rgba(3,7,18,0.98)", backdropFilter: "blur(20px)" }}
           >
             <div className="flex flex-col h-full pt-20 px-6 pb-8 overflow-y-auto">
+              <div className="flex items-center gap-3 mb-8 pb-6 border-b border-white/5">
+                <img src="/fdic-icon.webp" alt="FDIC" className="w-10 h-10 rounded-full object-cover" />
+                <div>
+                  <div className="text-white font-bold text-lg">FDIC SecureShield</div>
+                  <div className="text-white/40 text-xs">Federal Deposit Insurance Corporation</div>
+                </div>
+              </div>
               {navLinks.map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
-                  data-testid={`mobile-nav-${link.label.toLowerCase()}`}
                   className="py-4 text-lg font-medium text-white/80 border-b border-white/5"
                   onClick={() => setMobileOpen(false)}
                 >
                   {link.label}
                 </a>
               ))}
-              {[{ label: "Payment Methods", items: paymentMethods }, { label: "Resources", items: resources }].map(({ label, items }) => (
+              {[{ label: "Security Services", items: securityServices }, { label: "Resources", items: resources }].map(({ label, items }) => (
                 <div key={label} className="border-b border-white/5">
                   <button
-                    data-testid={`mobile-dropdown-${label.toLowerCase().replace(/\s/g, "-")}`}
                     className="w-full py-4 text-lg font-medium text-white/80 flex items-center justify-between"
                     onClick={() => setMobileDropdown(mobileDropdown === label ? null : label)}
                   >
@@ -204,20 +204,12 @@ export default function Navbar() {
                 </div>
               ))}
               <div className="mt-auto pt-8 flex flex-col gap-3">
-                <a
-                  href="#"
-                  data-testid="mobile-nav-login"
-                  className="text-center py-3 rounded-2xl border border-white/10 text-white/80 text-sm font-medium"
-                >
+                <a href="#" className="text-center py-3 rounded-2xl border border-white/10 text-white/80 text-sm font-medium">
                   Log in
                 </a>
-                <a
-                  href="#"
-                  data-testid="mobile-nav-get-started"
-                  className="text-center py-3 rounded-2xl text-white text-sm font-semibold"
-                  style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}
-                >
-                  Get Started
+                <a href="#" className="text-center py-3 rounded-2xl text-white text-sm font-semibold"
+                  style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
+                  Get Protected
                 </a>
               </div>
             </div>

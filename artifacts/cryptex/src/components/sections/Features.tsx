@@ -1,41 +1,41 @@
 import { motion } from "framer-motion";
-import { Zap, Shield, Globe, DollarSign, Clock, Wallet } from "lucide-react";
+import { Shield, AlertTriangle, Eye, Ban, Activity, Clock } from "lucide-react";
 
 const features = [
   {
-    icon: Zap,
-    title: "Instant Transactions",
-    description: "Trades settle in seconds. Your crypto arrives before you finish your coffee — no delays, no waiting periods.",
+    icon: AlertTriangle,
+    title: "Real-time Fraud Alerts",
+    description: "Suspicious payment activity is flagged the moment it occurs. Our models analyze every transaction in under 300 milliseconds with no false positives.",
     color: "#5D5FEF",
   },
   {
-    icon: Globe,
-    title: "300+ Digital Assets",
-    description: "From Bitcoin and Ethereum to emerging altcoins. Access the full spectrum of the crypto market in one place.",
+    icon: Eye,
+    title: "Transaction Monitoring",
+    description: "Continuous surveillance across ACH, wire, card, and digital payment channels. No transfer moves without passing through our 300+ threat signature library.",
     color: "#48C6EF",
   },
   {
     icon: Shield,
-    title: "Bank-Grade Security",
-    description: "Multi-layer encryption, cold storage, and 24/7 monitoring. Your assets are protected by institutional-grade infrastructure.",
+    title: "FDIC-Grade Security",
+    description: "Every protection layer meets or exceeds FDIC examination standards. Your institution remains compliant without lifting a finger.",
     color: "#4063BD",
   },
   {
-    icon: DollarSign,
-    title: "Zero Hidden Fees",
-    description: "The price you see is the price you pay. Transparent fee structure with no surprise deductions or fine print.",
+    icon: Ban,
+    title: "Instant Payment Cancellation",
+    description: "Flag a suspicious transaction and cancel it before it clears. Our API integrates directly with your core banking system for zero-latency intervention.",
     color: "#5D5FEF",
   },
   {
     icon: Clock,
-    title: "24/7 Support",
-    description: "Our team never sleeps — because the market doesn't either. Real humans, real answers, around the clock.",
+    title: "24/7 Security Operations",
+    description: "Our fraud analysts work around the clock. When a high-severity threat is detected, a human reviews it within 90 seconds — not the next business day.",
     color: "#48C6EF",
   },
   {
-    icon: Wallet,
-    title: "Multi-Currency Wallets",
-    description: "Manage all your digital assets from a single unified wallet. Organize, track, and move funds effortlessly.",
+    icon: Activity,
+    title: "Anomaly Detection Engine",
+    description: "Machine learning models trained on decades of FDIC fraud data identify behavioral anomalies that rule-based systems routinely miss.",
     color: "#4063BD",
   },
 ];
@@ -53,13 +53,13 @@ export default function Features() {
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-6"
             style={{ background: "rgba(93,95,239,0.1)", border: "1px solid rgba(93,95,239,0.2)", color: "#8B8EF8" }}>
-            Why Cryptex
+            Why FDIC SecureShield
           </div>
           <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-5">
-            Built for the way you trade
+            Built for the way fraud actually works
           </h2>
           <p className="text-white/50 text-lg max-w-2xl mx-auto">
-            Every feature is designed to eliminate friction and give you an edge — whether you are buying your first coin or managing a portfolio.
+            Every feature is designed around real attack vectors — not hypothetical threats. Protection that adapts as fast as the criminals do.
           </p>
         </motion.div>
 
