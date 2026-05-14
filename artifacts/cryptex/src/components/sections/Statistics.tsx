@@ -1,0 +1,94 @@
+import { motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+
+function useCountUp(target: number, duration = 1800) {
+  const [count, setCount] = useState(0);
+  const [started, setStarted] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => { if (entry.isIntersecting && !started) setStarted(true); },
+      { threshold: 0.3 }
+    );
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, [started]);
+
+  useEffect(() => {
+    if (!started) return;
+    let start: number | null = null;
+    const step = (ts: number) => {
+      if (!start) start = ts;
+      const progress = Math.min((ts - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      setCount(Math.floor(ease * target));
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }, [started, target, duration]);
+
+  return { count, ref };
+}
+
+const stats = [
+  { value: 4.2, suffix: "B+", prefix: "$", label: "Total Volume Traded", sublabel: "Across all assets since 2019" },
+  { value: 2, suffix: "M+", prefix: "", label: "Active Traders", sublabel: "Growing every month" },
+  { value: 300, suffix: "+", prefix: "", label: "Digital Assets", sublabel: "Crypto, stablecoins, and tokens" },
+  { value: 99.97, suffix: "%", prefix: "", label: "Uptime", sublabel: "Over the last 12 months" },
+];
+
+function StatItem({ value, suffix, prefix, label, sublabel, index }: typeof stats[0] & { index: number }) {
+  const isDecimal = !Number.isInteger(value);
+  const intPart = Math.floor(value);
+  const { count, ref } = useCountUp(intPart);
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ delay: index * 0.1, duration: 0.5 }}
+      className="text-center"
+    >
+      <div className="text-5xl lg:text-6xl font-bold tracking-tight mb-2"
+        style={{ background: "linear-gradient(135deg, #fff 60%, rgba(255,255,255,0.5))", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+        {prefix}{isDecimal ? `${count}.${String(value).split(".")[1]}` : count}{suffix}
+      </div>
+      <div className="text-white font-medium mb-1">{label}</div>
+      <div className="text-white/40 text-sm">{sublabel}</div>
+    </motion.div>
+  );
+}
+
+export default function Statistics() {
+  return (
+    <section className="py-24 lg:py-32 relative overflow-hidden">
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute inset-0" style={{ background: "rgba(15,23,42,0.5)" }} />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] blur-[100px] opacity-20"
+          style={{ background: "radial-gradient(ellipse, #5D5FEF, transparent)" }} />
+      </div>
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <h2 className="text-4xl lg:text-5xl font-bold text-white tracking-tight mb-4">
+            Numbers that speak for themselves
+          </h2>
+          <p className="text-white/50 text-lg max-w-xl mx-auto">
+            Behind every metric is a real person who trusted us with their money. We take that seriously.
+          </p>
+        </motion.div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-6">
+          {stats.map((s, i) => <StatItem key={s.label} {...s} index={i} />)}
+        </div>
+      </div>
+    </section>
+  );
+}

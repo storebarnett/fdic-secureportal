@@ -1,0 +1,3585 @@
+<html lang="en" class="html" prefix="og: http://ogp.me/ns#"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="apple-itunes-app" content="app-id=1550289857">
+
+
+            <title>Buy Crypto with a Credit Card Instantly | Switchere</title>
+
+        
+<link rel="alternate" hreflang="x-default" href="https://switchere.com">
+<link rel="alternate" hreflang="en" href="https://switchere.com">
+
+    <link rel="alternate" hreflang="es" href="https://switchere.com/es">
+    <link rel="alternate" hreflang="ko" href="https://switchere.com/ko">
+    <link rel="alternate" hreflang="de" href="https://switchere.com/de">
+    <link rel="alternate" hreflang="uk" href="https://switchere.com/uk">
+    <link rel="alternate" hreflang="tr" href="https://switchere.com/tr">
+    <link rel="alternate" hreflang="da" href="https://switchere.com/da">
+    <link rel="alternate" hreflang="nl" href="https://switchere.com/nl">
+    <link rel="alternate" hreflang="pl" href="https://switchere.com/pl">
+    <link rel="alternate" hreflang="pt-br" href="https://switchere.com/pt-br">
+    <link rel="alternate" hreflang="it" href="https://switchere.com/it">
+    <link rel="alternate" hreflang="fr" href="https://switchere.com/fr">
+
+
+
+            <link rel="preload" href="/dist_v2/GeneralSans-Medium-DvEF04Ne.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="/dist_v2/GeneralSans-Regular-BeAhF2WT.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+            <link rel="preload" as="image" href="/i/v2/page-bg-xl.jpg" type="image/jpeg" media="(min-width: 1024px)" fetchpriority="high">
+<link rel="preload" as="image" href="/i/v2/page-bg-lg.webp" type="image/webp" media="(min-width: 768px) and (max-width: 1023.98px)" fetchpriority="high">
+<link rel="preload" as="image" href="/i/v2/page-bg-sm.jpg" type="image/jpeg" media="(max-width: 767.98px)" fetchpriority="high">
+
+
+
+
+            <meta name="description" content="Buy crypto with your VISA or Mastercard credit card. Higher per-order limits, 3D Secure on every transaction, transparent fees, and the coins on the way to your wallet as soon as the authorization clears.">
+
+            <meta property="og:title" content="Buy Crypto with a Credit Card, Instantly">
+            <meta name="twitter:title" content="Buy Crypto with a Credit Card, Instantly">
+
+            <meta property="og:description" content="A credit card pays the order in seconds, ships the coins to your wallet, and gives you the limit headroom that debit and bank rails do not. Live rates, transparent fees, no surprise deductions.">
+            <meta name="twitter:description" content="A credit card pays the order in seconds, ships the coins to your wallet, and gives you the limit headroom that debit and bank rails do not. Live rates, transparent fees, no surprise deductions.">
+
+        <meta property="og:site_name" content="Switchere">
+        <meta property="og:url" content="https://switchere.com/">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="https://switchere.com/i/og-logo.png?v1">
+        <meta property="og:image" content="https://switchere.com/i/og-facebook.jpg?v1">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:site" content="@Switchere_com">
+        <meta name="twitter:image" content="https://switchere.com/i/og-logo.png">
+
+        <meta property="vk:image" content="https://switchere.com/i/og-logo.png">
+
+
+            <link rel="canonical" href="https://switchere.com">
+
+
+        <link rel="icon" href="/i/favicon/favicon.ico" sizes="32x32">
+<link rel="icon" href="/i/favicon/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/i/favicon/icon-180.png">
+
+
+
+            <link href="/dist_v2/global-XsLueyWK.css" rel="stylesheet">
+            <link rel="stylesheet" href="/dist/all_v2.0243f6fa8022.css" as="style" onload="this.rel='stylesheet'">
+
+
+
+        
+
+
+
+            
+
+        <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-82NH58T7G0&amp;cx=c&amp;gtm=4e65c0"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-N5V7B9W"></script><script>
+        (function(w, d, s, l, i) {
+            var iframeMode = false;
+
+            if (iframeMode && w.parent !== w) {
+                try {
+                    if (w.parent.location.origin === w.location.origin) {
+                        w[l] = w.parent[l] || (w.parent[l] = []);
+                        w[l].push();
+                        return;
+                    }
+                } catch (e) {/* cross-origin: проваливаемся в общий бутстрап */ }
+            }
+
+            w[l] = w[l] || [];
+            w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+            w[l].push();
+        })(window, document, 'script', 'dataLayer', 'GTM-N5V7B9W');
+        </script>
+
+
+
+
+        
+
+
+        <meta name="msvalidate.01" content="CCB2AF1592519EE70735C7A579BD7449">
+    <script async="" src="https://call.chatra.io/chatra.js"></script><style>@-webkit-keyframes chatra-chat-appear-from-bottom {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(20px) scale(.97);
+    transform: translateY(20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes chatra-chat-appear-from-bottom {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(20px) scale(.97);
+    transform: translateY(20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@-webkit-keyframes chatra-chat-appear-from-top {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-20px) scale(.97);
+    transform: translateY(-20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes chatra-chat-appear-from-top {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-20px) scale(.97);
+    transform: translateY(-20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@-webkit-keyframes chatra-chat-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.95);
+    transform: scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-chat-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.95);
+    transform: scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-round-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.5);
+    transform: scale(.5);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-round-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.5);
+    transform: scale(.5);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-tab-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.9);
+    transform: scale(.9);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-tab-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.9);
+    transform: scale(.9);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-transparent-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+@keyframes chatra-transparent-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+html.chatra-mobile-widget-expanded,
+body.chatra-mobile-widget-expanded {
+  overflow: hidden !important;
+  height: 100% !important;
+  width: 100% !important;
+  position: fixed !important;
+  margin: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+#chatra {
+  visibility: hidden;
+  opacity: 0;
+  position: fixed;
+  max-height: calc(100% - 40px);
+  max-width: calc(100% - 40px);
+  -webkit-transition: .2s linear;
+  transition: .2s linear;
+  -webkit-transition-property: visibility,opacity;
+  transition-property: visibility,opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+  display: block;
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+  padding: 0;
+  margin: 0;
+}
+@media print {
+  #chatra {
+    display: none;
+  }
+}
+#chatra__iframe {
+  color-scheme: light;
+}
+#chatra__iframe-wrapper,
+#chatra__iframe {
+  left: 0 !important;
+  top: 0 !important;
+  height: 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100% !important;
+  max-height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  background: transparent !important;
+  opacity: 1;
+  -webkit-transform: none;
+  transform: none;
+}
+#chatra__iframe-wrapper {
+  position: absolute;
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 10px rgba(0,0,0,0.3);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 10px rgba(0,0,0,0.3);
+  overflow: hidden !important;
+}
+#chatra #chatra__iframe-wrapper,
+#chatra.chatra--safari #chatra__iframe,
+#chatra.chatra--webkit.chatra--expanded #chatra__iframe {
+  border-radius: 12px;
+}
+#chatra.chatra--mobile-widget:not(.chatra--expanded),
+#chatra.chatra--mobile-widget:not(.chatra--expanded) * {
+  cursor: pointer;
+}
+#chatra.chatra--safari #chatra__iframe {
+  -webkit-mask-image: -webkit-gradient(linear,left top, left bottom,from(#000),to(#000));
+  -webkit-mask-image: linear-gradient(#000,#000);
+  mask-image: -webkit-gradient(linear,left top, left bottom,from(#000),to(#000));
+  mask-image: linear-gradient(#000,#000);
+  -webkit-mask-position: 50% 50%;
+  mask-position: 50% 50%;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+#chatra:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-transition: .2s linear;
+  transition: .2s linear;
+  -webkit-transition-property: -webkit-box-shadow;
+  transition-property: -webkit-box-shadow;
+  transition-property: box-shadow;
+  transition-property: box-shadow, -webkit-box-shadow;
+}
+#chatra:not(.chatra--expanded):hover #chatra__iframe-wrapper {
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 15px rgba(0,0,0,0.4);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 15px rgba(0,0,0,0.4);
+}
+#chatra.chatra--visible {
+  visibility: visible;
+  opacity: 1;
+}
+#chatra.chatra--animating {
+  -webkit-transition: 350ms cubic-bezier(.25,.1,0,1);
+  transition: 350ms cubic-bezier(.25,.1,0,1);
+  -webkit-transition-property: height,width,max-width,max-height,top,bottom,left,right,-webkit-transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,-webkit-transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,transform,-webkit-transform;
+}
+#chatra.chatra--style-round:not(.chatra--expanded) #chatra__iframe-wrapper,
+#chatra.chatra--style-round.chatra--safari:not(.chatra--expanded) #chatra__iframe {
+  border-radius: 50%;
+}
+#chatra.chatra--custom-button:not(.chatra--expanded) {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none;
+  -webkit-transition: none;
+  transition: none;
+}
+#chatra.chatra--fast-toggle.chatra--style-round:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-animation: chatra-round-button-appear 150ms ease-out 50ms both;
+  animation: chatra-round-button-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--style-tab:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-animation: chatra-tab-button-appear 150ms ease-out 50ms both;
+  animation: chatra-tab-button-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-animation: chatra-chat-appear 150ms ease-out 50ms both;
+  animation: chatra-chat-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--transparent #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-transparent-appear;
+  animation-name: chatra-transparent-appear;
+}
+#chatra.chatra--fast-toggle.chatra--expanded:not(.chatra--mobile-widget):not(.chatra--transparent) #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-chat-appear-from-bottom;
+  animation-name: chatra-chat-appear-from-bottom;
+}
+#chatra.chatra--fast-toggle.chatra--pos-top.chatra--expanded:not(.chatra--mobile-widget):not(.chatra--transparent) #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-chat-appear-from-top;
+  animation-name: chatra-chat-appear-from-top;
+}
+#chatra.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 5px 50px rgba(0,0,0,0.2);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 5px 50px rgba(0,0,0,0.2);
+}
+#chatra.chatra--side-bottom {
+  bottom: 20px;
+}
+#chatra.chatra--side-left {
+  left: 20px;
+}
+#chatra.chatra--side-left.chatra--style-tab:not(.chatra--expanded) {
+  left: 10px;
+}
+#chatra.chatra--side-right {
+  right: 20px;
+}
+#chatra.chatra--side-right.chatra--style-tab:not(.chatra--expanded) {
+  right: 10px;
+}
+#chatra.chatra--side-left.chatra--expanded {
+  bottom: 20px;
+  left: 20px;
+}
+#chatra.chatra--side-right.chatra--expanded {
+  bottom: 20px;
+  right: 20px;
+}
+#chatra.chatra--pos-right {
+  right: 20px;
+}
+#chatra.chatra--pos-left {
+  left: 20px;
+}
+#chatra.chatra--pos-center {
+  left: 50%;
+}
+#chatra.chatra--pos-top.chatra--style-tab:not(.chatra--expanded) {
+  bottom: 100%;
+  margin-bottom: -20px;
+}
+#chatra.chatra--pos-top.chatra--style-round:not(.chatra--expanded) {
+  top: 20px;
+}
+#chatra.chatra--pos-bottom:not(.chatra--expanded) {
+  bottom: 20px;
+}
+#chatra.chatra--pos-middle:not(.chatra--expanded) {
+  bottom: 50%;
+}
+#chatra.chatra--mobile-widget.chatra--expanded:not(.chatra--transparent) {
+  max-width: none;
+  max-height: none;
+  top: 0 !important;
+  bottom: 0 !important;
+}
+#chatra.chatra--mobile-widget.chatra--expanded #chatra__iframe-wrapper,
+#chatra.chatra--safari.chatra--mobile-widget.chatra--expanded #chatra__iframe,
+#chatra.chatra--webkit.chatra--mobile-widget.chatra--expanded #chatra__iframe {
+  border-radius: .1px;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-right:not(.chatra--transparent) {
+  right: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-left:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-center:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--side-right:not(.chatra--transparent) {
+  right: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--side-left:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--transparent.chatra--expanded {
+  bottom: 10px;
+}
+#chatra.chatra--transparent.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+#chatra.chatra--side-left.chatra--transparent,
+#chatra.chatra--pos-left.chatra--transparent {
+  left: 10px;
+}
+#chatra.chatra--side-right.chatra--transparent,
+#chatra.chatra--pos-right.chatra--transparent {
+  right: 10px;
+}
+#chatra.chatra--mobile-widget.chatra--transparent {
+  max-height: 300px;
+}
+#chatra.chatra--bg-white {
+  background: #fff;
+}
+</style></head>
+
+
+
+    <body style="position: relative;" class="body index">
+
+            
+            <script>
+                (function() {
+                    const overlay = document.getElementById('v2-overlay');
+                    overlay.style.opacity = '1';
+
+                    setTimeout(() => {
+                        overlay.style.opacity = '0';
+                    }, 500);
+
+
+                    setTimeout(() => {
+                        overlay.remove();
+                    }, 2000);
+                })();
+            </script>
+
+        
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5V7B9W"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+        <div class="page js-page ">
+
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/page-bg-xl.jpg" type="image/jpeg">
+                    <source media="(min-width: 768px)" srcset="/i/v2/page-bg-lg.webp" type="image/webp">
+                    <img src="/i/v2/page-bg-sm.jpg" fetchpriority="high" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434">
+                </picture>
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header id="header" class="fixed top-0 left-0 w-full transition duration-500 text-white z-50">
+  <nav class="sw-container flex items-center justify-between h-14 sm:h-19" aria-label="Main navigation">
+      <ul class="flex items-center w-full gap-8 font-medium">
+        <li class="mr-12">
+          <a href="/" class="flex items-center min-w-36" aria-label="Main page">
+            <img src="/i/v2/logo.svg" alt="Switchere" width="146" height="22">
+          </a>
+        </li>
+
+          <li class="hidden lg:block">
+              <a href="/exchange" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Buy</a>
+          </li>
+          <li class="hidden lg:block">
+              <a href="/sell" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Sell</a>
+          </li>
+          <li class="hidden lg:block">
+              <a href="/swap" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Swap</a>
+          </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="payment-methods-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="payment-methods-menu">
+              Payment Methods
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="payment-methods-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/apple-pay" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Apple Pay
+                </a>
+                <a href="/google-pay" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Google Pay
+                </a>
+                <a href="/bank-account" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Bank Account
+                </a>
+                <a href="/debit-card" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Debit Card
+                </a>
+                <a href="/neteller" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Neteller
+                </a>
+                <a href="/paypal" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  PayPal
+                </a>
+                <a href="/revolut" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Revolut
+                </a>
+                <a href="/skrill" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Skrill
+                </a>
+                <a href="/" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Credit Card
+                </a>
+            </div>
+          </div>
+        </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="resources-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="resources-menu">
+              Resources
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="resources-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/guides" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Guides
+                </a>
+                <a href="/converter" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Converter
+                </a>
+                <a href="/trading" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Trading
+                </a>
+            </div>
+          </div>
+        </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="nft-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="nft-menu">
+              NFT
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="nft-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/nft" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Main
+                </a>
+                <a href="/nft/market" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Explore
+                </a>
+                <a href="/nft/listing" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  List
+                </a>
+            </div>
+          </div>
+        </li>
+
+          <li class="grow hidden lg:flex justify-end">
+              
+  <div class="relative inline-block group cursor-pointer">
+    <button id="lang-btn" type="button" class="px-4 py-2 flex items-center cursor-pointer" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">
+        <div class="border border-[#FFFFFF33] rounded-full">
+          <img src="/i/v2/langs/eng.png" alt="eng" class="min-w-5" width="20" height="20" loading="lazy">
+        </div>
+
+        <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </button>
+
+    <div id="lang-menu" class="absolute left-0 w-40 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+            transition-all duration-200 ease-out
+            group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+        <a href="/" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/eng.png" src="" class="w-5 h-5 mr-4" alt="eng" width="20" height="20" loading="lazy">
+          English
+        </a>
+        <a href="/es" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/spa.png" src="" class="w-5 h-5 mr-4" alt="spa" width="20" height="20" loading="lazy">
+          Español
+        </a>
+        <a href="/ko" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/kor.png" src="" class="w-5 h-5 mr-4" alt="kor" width="20" height="20" loading="lazy">
+          한국어
+        </a>
+        <a href="/de" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/deu.png" src="" class="w-5 h-5 mr-4" alt="deu" width="20" height="20" loading="lazy">
+          Deutsch
+        </a>
+        <a href="/uk" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/ukr.png" src="" class="w-5 h-5 mr-4" alt="ukr" width="20" height="20" loading="lazy">
+          Українська
+        </a>
+        <a href="/tr" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/tur.png" src="" class="w-5 h-5 mr-4" alt="tur" width="20" height="20" loading="lazy">
+          Türkçe
+        </a>
+        <a href="/da" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/dan.png" src="" class="w-5 h-5 mr-4" alt="dan" width="20" height="20" loading="lazy">
+          Dansk
+        </a>
+        <a href="/nl" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/nld.png" src="" class="w-5 h-5 mr-4" alt="nld" width="20" height="20" loading="lazy">
+          Nederlands
+        </a>
+        <a href="/pl" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/pol.png" src="" class="w-5 h-5 mr-4" alt="pol" width="20" height="20" loading="lazy">
+          Polski
+        </a>
+        <a href="/pt-br" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/pbr.png" src="" class="w-5 h-5 mr-4" alt="pbr" width="20" height="20" loading="lazy">
+          Português (Brasil)
+        </a>
+        <a href="/it" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/ita.png" src="" class="w-5 h-5 mr-4" alt="ita" width="20" height="20" loading="lazy">
+          Italiano
+        </a>
+        <a href="/fr" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/fra.png" src="" class="w-5 h-5 mr-4" alt="fra" width="20" height="20" loading="lazy">
+          Français
+        </a>
+    </div>
+  </div>
+
+          </li>
+
+        <li class="hidden lg:block">
+          <a href="/sign-up" class="js-header-auth-cta block ml-4 px-5 py-3 text-sm rounded-lg border border-white/15 bg-white/10 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" data-auth-text="My Account" data-guest-text="Get Started">
+            Get Started
+          </a>
+        </li>
+      </ul>
+
+
+    <button id="header-menu-btn" type="button" class="group lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all duration-300" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open mobile menu">
+      <svg id="burger-icon" class="h-6 w-6 transition-all duration-300 group-aria-[expanded=true]:opacity-0 group-aria-[expanded=true]:rotate-90" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+      <svg id="close-icon" class="h-6 w-6 transition-all duration-300 opacity-0 absolute -rotate-90 group-aria-[expanded=true]:opacity-100 group-aria-[expanded=true]:rotate-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </nav>
+</header>
+
+<div id="header-mobile-menu" class="mob-menu-bg fixed left-1/2 transform -translate-x-1/2 w-[calc(100vw-8px)] bg-gradient-to-b from-blue-900 to-purple-900 rounded-2xl shadow-2xl opacity-0 invisible scale-95 transition-all duration-300 ease-in-out lg:hidden z-50 overflow-hidden" aria-label="Mobile menu">
+  <div class="px-3 pt-12 pb-12 overflow-y-auto scroll-smooth scrollbar-thin scrollbar-thumb-white/20 scrollbar-track-transparent">
+
+      <ul class="flex flex-col items-center gap-6">
+          <li>
+            <a href="/exchange" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Buy</a>
+          </li>
+          <li>
+            <a href="/sell" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Sell</a>
+          </li>
+          <li>
+            <a href="/swap" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Swap</a>
+          </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-payment-methods-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-payment-methods-menu">
+            Payment Methods
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-payment-methods-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/apple-pay" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Apple Pay</a>
+              <a href="/google-pay" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Google Pay</a>
+              <a href="/bank-account" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Bank Account</a>
+              <a href="/debit-card" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Debit Card</a>
+              <a href="/neteller" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Neteller</a>
+              <a href="/paypal" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">PayPal</a>
+              <a href="/revolut" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Revolut</a>
+              <a href="/skrill" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Skrill</a>
+              <a href="/" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Credit Card</a>
+          </div>
+        </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-resources-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-resources-menu">
+            Resources
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-resources-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/guides" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Guides</a>
+              <a href="/converter" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Converter</a>
+              <a href="/trading" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Trading</a>
+          </div>
+        </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-nft-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-nft-menu">
+            NFT
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-nft-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/nft" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Main</a>
+              <a href="/nft/market" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Explore</a>
+              <a href="/nft/listing" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">List</a>
+          </div>
+        </li>
+
+        <li class="w-full">
+          <a href="/sign-up" class="js-header-auth-cta block w-full px-5 py-3 rounded-lg border border-white/20 bg-white/10 hover:bg-white/20 text-white text-center font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" data-auth-text="My Account" data-guest-text="Get Started">
+            Get Started
+          </a>
+        </li>
+
+        <li class="mt-4">
+            
+  <div class="mobile-header-dropdown">
+    <button id="mobile-lang-btn" type="button" class="group flex gap-2 justify-center items-center hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg px-2 py-2 w-full" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-lang-menu">
+      <img src="/i/v2/langs/eng.png" alt="eng" class="min-w-5" width="20" height="20" loading="lazy">
+      <span class="text-sm text-slate-400">English</span>
+      <svg class="w-5 h-5 text-white transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+
+    <div id="mobile-lang-menu" role="menu" class="space-y-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+      <div class="flex flex-wrap gap-2">
+          <a href="/" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/eng.png" src="" class="w-12 h-12" alt="eng" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/es" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/spa.png" src="" class="w-12 h-12" alt="spa" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/ko" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/kor.png" src="" class="w-12 h-12" alt="kor" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/de" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/deu.png" src="" class="w-12 h-12" alt="deu" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/uk" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/ukr.png" src="" class="w-12 h-12" alt="ukr" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/tr" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/tur.png" src="" class="w-12 h-12" alt="tur" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/da" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/dan.png" src="" class="w-12 h-12" alt="dan" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/nl" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/nld.png" src="" class="w-12 h-12" alt="nld" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/pl" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/pol.png" src="" class="w-12 h-12" alt="pol" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/pt-br" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/pbr.png" src="" class="w-12 h-12" alt="pbr" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/it" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/ita.png" src="" class="w-12 h-12" alt="ita" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/fr" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/fra.png" src="" class="w-12 h-12" alt="fra" width="48" height="48" loading="lazy">
+          </a>
+      </div>
+    </div>
+  </div>
+
+        </li>
+      </ul>
+  </div>
+</div>
+
+
+            <main>
+                
+
+
+                
+
+
+
+
+
+<section class="sw-container pt-6">
+  <div class="pb-12 lg:pb-24 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-y-0 lg:gap-x-12 xl:gap-x-32 relative">
+
+    <div class="lg:mt-8 xl:mt-20">
+        <h1 class="text-5xl lg:text-7xl font-medium mt-0 lg:mt-12 mb-4 sm:mb-6 text-white [&amp;&gt;span]:opacity-60 leading-[1.2]">Buy Crypto<br><span>with a Credit Card</span></h1>
+    </div>
+
+    <div class="w-full lg:w-auto flex justify-center lg:block max-[639px]:w-[calc(100%+24px)] max-[639px]:-mx-[12px] mb-8 lg:mb-0 lg:col-start-2 lg:row-span-2">
+      <div class="p-2 border-[#FFFFFF1F] border rounded-2xl backdrop-blur-2xl bg-[#FFFFFF14] inline-block w-full max-w-[450px] sm:max-w-none sm:w-auto">
+          
+    <script>
+        window._ab_hw = 1;
+    </script>
+
+
+
+<div class="js-ramp-wrapper rounded-xl min-h-[400px] sm:min-w-[450px] bg-white loading">
+    <iframe class="w-full rounded-xl overflow-hidden" src="https://switchere.com/ramp" title="Switchere Widget" style="height: 493px;"></iframe>
+</div>
+
+      </div>
+    </div>
+
+    <div>
+      <p class="text-lg md:text-xl mb-8 xl:mb-16 max-w-xl text-white/60 leading-[1.4]">Pay with the VISA or Mastercard credit card you already use, pass 3D Secure on your phone, and the coins ship to the wallet address you provide. Higher per-order ceilings than debit, the cleanest checkout on a card-funded buy.</p>
+
+      <div class="mb-8 xl:mb-24 ">
+        
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--light.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52">
+    </a>
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--light.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52">
+    </a>
+</div>
+
+      </div>
+
+        <div class="flex mb-6 pb-2 overflow-auto">
+          <img src="/i/v2/index/hero/method_google-pay.png" alt="Google Pay" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_pay-pal.png" alt="Pay Pal" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_motional.png" alt="Motional" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_visa.png" alt="VISA" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_mastercard.png" alt="Mastercard" class="m-auto" width="92" height="34" loading="lazy">
+        </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="mb-18 lg:mt-32">
+    
+<section class="sw-container">
+    <h2 class="text-white text-center text-4xl md:text-5xl font-medium mb-6 [&amp;&gt;span]:opacity-60 leading-[1.2]">How to buy crypto with a credit<br><span>card on Switchere</span></h2>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-8 lg:mb-12 text-gray-300">
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/swipe.svg" alt="swipe" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">Step-by-step guidance</span>
+        </div>
+
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/card.svg" alt="card" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">Easy credit card payments</span>
+        </div>
+
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/btn.svg" alt="btn" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">3D Secure on every order</span>
+        </div>
+
+    </div>
+
+    <ol id="sw-how-to-by-slider" class="hide-scroll flex overflow-auto justify-around gap-8 pb-4 lg:pb-0">
+
+
+        <li class="text-center min-w-full lg:min-w-auto">
+            <div class="mb-6">
+                <picture>
+                    <source srcset="/i/v2/index/steps/step-1--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-1--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-1--desk.png" alt="Step 1 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+            </div>
+            <div class="font-light text-slate-400 mb-4">01</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Choose the cryptocurrency pair</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Select the coin you want to buy, the fiat currency, and the amount. The platform shows the exchange rate, the service fee, and the final crypto amount before you confirm.</p>
+        </li>
+        <li class="text-center min-w-full lg:min-w-auto j-lazy-slide" data-step-number="2">
+            <div class="mb-6">
+                <picture class="hidden lg:block">
+                    <source srcset="/i/v2/index/steps/step-2--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-2--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-2--desk.png" alt="Step 2 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+                <div class="j-lazy-slide-image block lg:hidden m-auto w-64 min-w-64" data-step-number="2" style="height: 327px; background: transparent;"></div>
+            </div>
+            <div class="font-light text-slate-400 mb-4">02</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Enter your crypto wallet address</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Paste the receiving address for the coin you are buying and continue to the card payment step.</p>
+        </li>
+        <li class="text-center min-w-full lg:min-w-auto j-lazy-slide" data-step-number="3">
+            <div class="mb-6">
+                <picture class="hidden lg:block">
+                    <source srcset="/i/v2/index/steps/step-3--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-3--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-3--desk.png" alt="Step 3 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+                <div class="j-lazy-slide-image block lg:hidden m-auto w-64 min-w-64" data-step-number="3" style="height: 327px; background: transparent;"></div>
+            </div>
+            <div class="font-light text-slate-400 mb-4">03</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Confirm the payment and receive your crypto</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Submit your card details, pass the 3D Secure check from your bank, and the coins arrive in your wallet as soon as the destination network confirms the transfer.</p>
+        </li>
+    </ol>
+
+    <div class="flex lg:hidden justify-center gap-2">
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-gradient-to-r from-[#5D5FEF] to-[#48C6EF]"></div>
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-slate-100/40"></div>
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-slate-100/40"></div>
+    </div>
+</section>
+
+</div>
+
+<div class="sw-container-wrapper bg-white py-12 lg:py-28 mb-2">
+    
+
+<section class="sw-container">
+    <h2 class="text-4xl md:text-5xl font-medium text-center leading-[1.2] mb-10 [&amp;&gt;span]:text-[#4063BD]">Benefits of buying cryptocurrency<br><span>with a credit card</span></h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-6">
+        <div class="flex flex-col gap-2 md:gap-6">
+            <div class="rounded-2xl bg-gray-100/80 max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/1--mob.webp" type="image/webp" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/1--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/1.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/1.png" type="image/png">
+
+                    <img src="/i/v2/sections/benefits/1.png" alt="Payment methods" class="m-auto" width="620" height="372" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">Higher per-order ceilings</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">Credit cards typically allow larger per-transaction values than debit cards, which is the practical difference between buying a small position and building a serious one. Verified accounts unlock further headroom.</p>
+            </div>
+
+            <div class="rounded-2xl bg-gray-100/80 grow max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/2--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/2.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/2.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/2.png" alt="Dialog with client" class="m-auto" width="620" height="202" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">24/7 customer care</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">A frontline and professional customer care team is available round the clock, including for first-time card-funded orders.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-2 md:gap-6">
+            <div class="rounded-2xl bg-gray-100/80 max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/3--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/3.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/3.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/3.png" alt="Currency pair" class="m-auto" width="620" height="211" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">3D Secure on every transaction</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">Each order passes through your bank's authentication flow - one-time SMS code, banking-app push, or in-app biometric - before the platform releases the crypto. Strong protection against unauthorized card use.</p>
+            </div>
+
+            <div class="rounded-2xl bg-[linear-gradient(108.26deg,#5D5FEF_13.74%,#48C6EF_97.27%)] md:p-8 grow max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/4--mob.webp" type="image/webp" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/4--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/4.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/4.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/4.png" alt="Low Fees" class="m-auto" width="555" height="315" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-white mb-2 text-center">Transparent, market-competitive pricing</h3>
+                <p class="text-lg text-white leading-relaxed text-center max-w-md m-auto mb-14">The exchange rate, the service fee, and the final crypto amount are shown on the confirmation screen before you submit the card. No hidden spreads, no surprise deductions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+
+<section class="sw-container py-12 lg:py-28">
+    <div class="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-30 items-center">
+        <div class="">
+            <div class="relative max-w-xl mx-auto">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.webp?v=2" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.png?v=2" type="image/png">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.webp?v=2" type="image/webp">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.png?v=2" type="image/png">
+                    <img src="/i/v2/sections/mobile/img.png?v=2" alt="Switchere Mobile Interface" class="m-auto max-w-64 sm:max-w-none" width="388" height="756" loading="lazy">
+                </picture>
+            </div>
+        </div>
+
+        <div class="">
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-6 [&amp;&gt;span]:text-[#4063BD]">Switchere mobile app<br><span>credit card crypto purchases on the go</span></h2>
+            <p class="text-slate-700 max-w-xl mb-8">Buy crypto with your credit card right from your phone. The Switchere mobile app handles 3D Secure pushes from your bank on the same device, so the whole order finishes without bouncing between apps.</p>
+
+            <div class="mb-10">
+                
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--dark.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(0,0,0,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--dark.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(0,0,0,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+</div>
+
+            </div>
+
+            <div>
+                <div class="flex mb-3">
+                    <img src="/i/v2/icons/btn--black.svg" alt="Button icon" class="mr-2" width="20" height="20" loading="lazy">
+                    <div class="font-medium">All-in-one functionality</div>
+                </div>
+                <p class="text-slate-700 mb-10">Save a card for repeat orders, place new buys in a few taps, and pass 3D Secure with a single push from your banking app.</p>
+
+                <div class="flex mb-3">
+                    <img src="/i/v2/icons/swipe--black.svg" alt="Swipe icon" class="mr-2" width="20" height="20" loading="lazy">
+                    <div class="font-medium">User-friendly and fast</div>
+                </div>
+                <p class="text-slate-700">Optimized for first-time buyers and experienced holders. Smooth navigation, instant card authorization.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+
+
+
+<div id="currency-table" class="sw-container-wrapper relative">
+    <picture>
+        <source media="(min-width: 768px)" srcset="/i/v2/sections/top_currrencies/bg.jpg" type="image/jpeg">
+        <img src="/i/v2/sections/top_currrencies/bg-mob.jpg" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434" loading="lazy">
+    </picture>
+
+    <section class="sw-container py-12 lg:py-28">
+        <div class="md:flex justify-between items-end mb-4 md:mb-10">
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight text-white [&amp;&gt;span]:opacity-60 mb-8 md:mb-0 mt-6 md:mt-0 pr-10 md:pr-0">Cryptocurrencies you can buy</h2>
+
+            <a href="/exchange" class="flex gap-2 py-3 md:py-0 transition-all hover:scale-102">
+                <span class="text-white font-medium">All cryptocurrencies</span>
+                <img src="/i/v2/icons/arrow-up-right.svg" alt="away" width="18" height="18" loading="lazy">
+            </a>
+        </div>
+
+        
+
+
+<ul class="divide-y divide-white/10">
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="NOT" src="/i/currencies/NOT.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">NOT</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Notcoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+
+                <a href="https://switchere.com/exchange/buy-notcoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Notcoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="TONCOIN" src="/i/currencies/TONCOIN.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">TON</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Toncoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+
+                <a href="https://switchere.com/exchange/buy-toncoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Toncoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="BTC" src="/i/currencies/BTC.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">BTC</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Bitcoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.68%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-bitcoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Bitcoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="USDT20" src="/i/currencies/USDT20.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">USDT</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Tether
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -0.02%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-usdt20" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Tether">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="XLM" src="/i/currencies/XLM.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">XLM</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Stellar
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -2.43%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-stellar" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Stellar">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="ETH" src="/i/currencies/ETH.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">ETH</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Ethereum
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-ethereum" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Ethereum">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="SOL" src="/i/currencies/SOL.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">SOL</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Solana
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -4.08%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-sol" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Solana">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="LTC" src="/i/currencies/LTC.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">LTC</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Litecoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.8%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-litecoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Litecoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="TRX" src="/i/currencies/TRX.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">TRX</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        TRON
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-emerald-400">
+                        +0.15%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-trx" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now TRON">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="XRP" src="/i/currencies/XRP.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">XRP</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Ripple
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.01%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-ripple" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Ripple">
+                    Buy now
+                </a>
+            </div>
+        </li>
+</ul>
+
+    </section>
+</div>
+
+
+
+<div class="sw-container-wrapper bg-white mb-2 py-12 lg:py-20">
+    
+<section class="sw-container mb-16 lg:mb-28">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div>
+            <div class="mb-4">
+                
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-slate-200 rounded-full bg-slate-100">
+                <img src="/i/v2/icons/card--dark.svg" alt="card" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm">Step-by-step guidance</span>
+        </div>
+
+            </div>
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-6 [&amp;&gt;span]:text-[#4063BD]">Safe, secure, and instant<br><span>way to buy crypto with a card</span></h2>
+            <p class="lg:pr-16">Are you ready to enter the crypto market with the simplicity of a card payment? Convert your fiat into top-performing digital currencies in turbo mode using Switchere - the cleanest credit card on-ramp for first-time buyers and seasoned holders alike. Live rates, 3D Secure on every order, and a fee structure that does not surprise you at checkout.</p>
+        </div>
+
+        <div>
+            <picture>
+                <source srcset="/i/v2/index/safe/img.webp" type="image/webp">
+                <source srcset="/i/v2/index/safe/img.png" type="image/png">
+                <img src="/i/desktop/step1-crypto-selection.png" alt="Cryptocurrency selection interface" class="m-auto" width="636" height="520" loading="lazy">
+            </picture>
+        </div>
+    </div>
+</section>
+
+
+    
+
+<section class="sw-container max-w-3xl" itemscope="" itemtype="https://schema.org/FAQPage">
+    <div class="max-w-3xl m-auto">
+        <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-10 text-center">Frequently asked questions</h2>
+
+        <ul class="mb-6 md:mb-10 flex flex-col items-center">
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Can I buy crypto with a credit card?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Yes. VISA and Mastercard credit cards are supported as the primary payment method for crypto purchases on the platform. The card needs to be active, issued in a supported region, and able to authenticate via 3D Secure. No cash advance, voucher redemption, or gift card workaround required.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                How do I buy crypto with a credit card on Switchere?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Open the converter, choose the coin and the amount, paste your wallet address, and submit your card details at checkout. Pass the 3D Secure check from your bank, and the coins are released to your wallet as soon as the destination network confirms the transfer. First-time users complete a quick identity check that takes a few minutes.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                What cryptocurrencies do you support for credit card purchases?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                The supported list covers BTC, ETH, USDT, XRP, USDC, MATIC, STND, TRX, ELK, DOGE, BCH, ADA, LTC, SOL and many more. The full live list is shown directly in the converter, with a per-coin minimum and maximum tied to your verification tier.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Where can I buy Bitcoin with a credit card?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Right here. Switchere supports Bitcoin and 30+ other cryptocurrencies for direct credit card purchases. Pick BTC in the converter, enter the amount, and the platform shows the rate, the fee, and the final delivery before you submit the card.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Will my card issuer treat the purchase as a cash advance?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Some issuers code crypto purchases as cash advances, which adds a flat fee plus daily interest from day one. Other issuers treat them as regular purchases with no extra cost. Check your card issuer's policy before the order so you know which category applies. If your card charges cash advance fees on crypto, a debit card or bank transfer is typically the cheaper end-to-end option.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                How long does it take to receive my crypto?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Card authorization clears in seconds. After that, the platform broadcasts the crypto transfer to the network - delivery to your wallet depends on the destination chain. Bitcoin typically takes 10-30 minutes during normal load, while networks like Tron or Polygon settle in under a minute.
+            </div>
+        </div>
+    </div>
+</li>
+
+        </ul>
+
+        <div class="flex justify-center text-slate-700 text-lg">
+            <div>
+                Could not find the answer to your question? Describe your issue in &nbsp;<button class="js-faq-chat-btn text-gray-950 underline cursor-pointer">  live chat </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+
+<div class="sw-container-wrapper relative rounded-2xl overflow-hidden z-1">
+    <picture>
+        <source media="(min-width: 1024px)" srcset="/i/v2/page-bg-xl.jpg" type="image/jpeg">
+        <source media="(min-width: 768px)" srcset="/i/v2/page-bg-lg.webp" type="image/webp">
+        <img src="/i/v2/page-bg-sm.jpg" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434" loading="lazy">
+    </picture>
+    
+    <section class="sw-container py-18">
+        <div class="container mx-auto grid lg:grid-cols-[4fr_3fr] gap-10 items-center">
+            <div>
+                <h2 class="text-white text-4xl md:text-7xl font-medium mb-6 md:mb-4 [&amp;&gt;span]:opacity-60 leading-[1.2]">Buy on the go<br><span>Anywhere. Anytime.</span></h2>
+                <p class="text-white/70 mb-6 md:mb-16 lg:text-xl">Buy crypto with your credit card from anywhere. Live rates, transparent fees, and 3D Secure on every order - the full Switchere card-buy experience in your pocket.</p>
+
+                
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--light.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--light.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+</div>
+
+
+                <div class="hidden lg:flex items-center gap-6 mt-16">
+                    <div class="flex items-center justify-center border-[#FFFFFF1F] border rounded-2xl backdrop-blur-2xl bg-[#FFFFFF14] p-4">
+                        <img src="/i/v2/mob-qr.jpg" alt="QR Code" class="w-24 h-24 rounded-lg shadow" loading="lazy">
+                    </div>
+                    <p class="text-gray-300 max-w-52">Scan to download the app iOS and Android</p>
+                </div>
+            </div>
+
+            <div class="flex justify-center">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.webp?v=2" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.png?v=2" type="image/png">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.webp?v=2" type="image/webp">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.png?v=2" type="image/png">
+                    <img src="/i/v2/sections/mobile/img.png?v=2" alt="Switchere Mobile Interface" class="m-auto max-w-64 sm:max-w-none" width="388" height="756" loading="lazy">
+                </picture>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+            </main>
+        </div>
+
+        
+
+            
+
+
+
+
+<footer class="text-white">
+  <div class="sw-container py-10 md:py-16">
+        <nav class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 md:mb-14">
+          <div class="flex gap-8 md:gap-30">
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a href="/privacy-policy" class="block hover:text-white/50">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="/cookies-policy" class="block hover:text-white/50">Cookie Policy</a>
+              </li>
+              <li>
+                <a href="/aml-policy" class="block hover:text-white/50">AML/KYC Policy</a>
+              </li>
+              <li>
+                <a href="/terms-of-use" class="block hover:text-white/50">Terms of Use</a>
+              </li>
+              <li>
+                <a href="/disclaimer-and-consent" class="block hover:text-white/50">Disclaimer and Consent</a>
+              </li>
+            </ul>
+
+            <div class="space-y-4">
+              <a href="/about" class="block text-white hover:text-white/50 text-sm">About Us</a>
+              <a href="/faq" class="block text-white hover:text-white/50 text-sm">FAQ</a>
+              <a href="/contact" class="block text-white hover:text-white/50 text-sm">Contact Us</a>
+              <a href="/contact-sales" class="block text-white hover:text-white/50 text-sm">Contact Sales</a>
+            </div>
+          </div>
+
+          <div class="md:justify-self-end">
+            <h3 class="text-white/50 font-medium mb-5">Social networks</h3>
+            <div class="flex gap-5">
+              <a href="https://www.facebook.com/Switchere-111264546945092" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/facebook.svg" alt="facebook" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.instagram.com/switchere_com/" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/instagram.svg" alt="instagram" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://x.com/Switchere_com" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/x.svg" alt="x" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.linkedin.com/company/switchere/" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/linkedin.svg" alt="linkedin" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.reddit.com/user/switchere" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/reddit.svg" alt="reddit" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://t.me/switchere" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/telegram.svg" alt="telegram" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+            </div>
+          </div>
+        </nav>
+
+        <div class="pt-6">
+          <img src="/i/v2/logo.svg" alt="Switchere" width="208" height="49" loading="lazy" class="mb-6">
+          <address class="text-sm text-slate-400/80 max-w-4xl mb-8 md:mb-14 leading-normal not-italic">
+            The website (www.switchere.com) is owned and operated by SH EUROPE UAB (reg. Number 306126973), LVIVO G. 25-701, VILNIUS, Lithuania. All virtual currency services on this website are provided by PAYBIS POLAND Sp. z o.o. (reg. Number 0001041711), Hoża 86/210, Warsaw, Poland, 00-682 and its affiliated entities.
+          </address>
+
+          <p class="text-sm text-slate-400/80">
+            © 2026 Switchere. All rights reserved.
+          </p>
+        </div>
+  </div>
+</footer>
+
+    <div class="js-notification print:hidden fixed inset-x-0 bottom-0 w-full py-4 bg-[#5D5FEF] text-white z-[100] transition-all duration-500 shadow-[0_-5px_10px_-5px_rgba(0,0,0,0.7)]">
+    <div>
+        <div class="flex items-center justify-center flex-col md:flex-row">
+            <div class="flex items-center justify-center px-2">
+                <div class="w-6 min-w-6 h-6 ">
+                    <img src="/i/notify_cookie.svg" aria-hidden="true" width="24" height="24" loading="lazy">
+                </div>
+
+                <p class="mb-0 px-5">
+                    Our website uses cookies. <a href="/cookies-policy" class="text-white underline hover:text-white" alt="Cookies policy"> Our Cookie Policy </a>
+                </p>
+            </div>
+
+            <button type="button" class="js-notify-cookies-hide rounded font-medium bg-white text-[#5D5FEF] min-w-[150px] h-[38px] w-full max-w-[350px] mt-2.5 md:w-auto md:max-w-none md:mt-0 hover:shadow-[0_5px_10px_2px_rgba(0,0,0,0.2)]" data-hide-flag="_gdpr">
+                Accept
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    var notifyButton = document.querySelector('.js-notify-cookies-hide');
+
+    notifyButton.addEventListener('click', function () {
+        document.cookie = '_gdpr=1; expires=' + new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toUTCString() + '; path=/';
+        const notification = document.querySelector('.js-notification');
+        notification.remove();
+    });
+</script>
+
+
+
+        
+
+    
+
+
+
+
+        
+
+
+
+        <script>
+            window.mergeDeep=function r(...e){const c=r=>r&&"object"==typeof r;return e.reduce((e,o)=>(Object.keys(o).forEach(t=>{const n=e[t],a=o[t];Array.isArray(n)&&Array.isArray(a)?e[t]=n.concat(...a):c(n)&&c(a)?e[t]=r(n,a):e[t]=a}),e),{})};
+        </script>
+
+            <script src="/dist_v2/global-Dji3JJB-.js" type="module"></script>
+
+        
+
+
+        <script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"onramp_query_params":{},"sdk_widget_params":{}});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"features":["akurateco_iframe","akurateco_save_card","basic_verify","cabinet","changelly_swap","checkout_payout_billing_address","client_balances","client_deletion","client_wallets","crypto_ultra_fast","download_app_banner","footer_seo_link","google_one_tap","korean_won_local_banking","mobile_facebook_signin","mobile_home_page","mobile_navbar","neteller","new_link_footer","new_main_page","new_ramp","new_widget_withdrawal","nft","nuvei_iframe","partner_generate_url","partner_transactions","partner_widget_playground","payin_card_token","price_pages","push_notifications","rate_limiter_enabled","referral_widget","registration","slider_registration","sumsub_address_verify","sumsub_card_verify","switchere_widget","tether_landing","widget_sell","xgo_rates_and_counter"]});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"client_data":{"limit_level":"unverified","is_authorized":false,"country_by_ip":"IN","referrer_id":"","partner_id":"","nft_cart_count":0}});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"google_client_id":"693789394305-cqgjqib8d4sf7vqq633pc1m70n6iiocl.apps.googleusercontent.com"});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"is_chatra_required":1});</script>
+        <script src="/dist_v2/index-CyGM9ZPm.js" type="module"></script><script src="/dist_v2/ramp-wrapper-CFVUW1nb.js" type="module"></script><script src="/dist_v2/header-D1R2MikX.js" type="module"></script><script>
+    document.addEventListener('DOMContentLoaded', function() {
+
+
+    });
+</script>
+
+    
+
+<div class="j-chatra-button chatra-button"></div><div class="chatra--webkit chatra--side-bottom chatra--pos-right chatra--custom-button chatra--style-round chatra--visible" id="chatra" data-turbolinks-permanent="" style="width: 60px; height: 60px; transform: none; z-index: 9999;"><div id="chatra__iframe-wrapper"><iframe frameborder="0" id="chatra__iframe" allowtransparency="true" title="Chatra live chat" allow="autoplay" src="https://chat.chatra.io/?isModern=true#hostId=eCgfaxk8SEjMLaGLz&amp;mode=widget&amp;clientId=60dmuSZ7r22KnT_3cqZGdcgV8TDL3z0W1ieGCbAl&amp;buttonType=round&amp;lang=en&amp;currentPage=https%3A%2F%2Fswitchere.com%2F&amp;currentPageTitle=Buy%20Crypto%20with%20a%20Credit%20Card%20Instantly%20%7C%20Switchere&amp;prevPage=https%3A%2F%2Fwww.bing.com%2F&amp;referrer=https%3A%2F%2Fwww.bing.com%2F" style="width: 380px; height: 600px; position: absolute;"></iframe></div></div></body></html>
+
+
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="apple-itunes-app" content="app-id=1550289857">
+
+
+            <title>Buy Crypto with a Credit Card Instantly | Switchere</title>
+
+        
+<link rel="alternate" hreflang="x-default" href="https://switchere.com">
+<link rel="alternate" hreflang="en" href="https://switchere.com">
+
+    <link rel="alternate" hreflang="es" href="https://switchere.com/es">
+    <link rel="alternate" hreflang="ko" href="https://switchere.com/ko">
+    <link rel="alternate" hreflang="de" href="https://switchere.com/de">
+    <link rel="alternate" hreflang="uk" href="https://switchere.com/uk">
+    <link rel="alternate" hreflang="tr" href="https://switchere.com/tr">
+    <link rel="alternate" hreflang="da" href="https://switchere.com/da">
+    <link rel="alternate" hreflang="nl" href="https://switchere.com/nl">
+    <link rel="alternate" hreflang="pl" href="https://switchere.com/pl">
+    <link rel="alternate" hreflang="pt-br" href="https://switchere.com/pt-br">
+    <link rel="alternate" hreflang="it" href="https://switchere.com/it">
+    <link rel="alternate" hreflang="fr" href="https://switchere.com/fr">
+
+
+
+            <link rel="preload" href="/dist_v2/GeneralSans-Medium-DvEF04Ne.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="/dist_v2/GeneralSans-Regular-BeAhF2WT.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+            <link rel="preload" as="image" href="/i/v2/page-bg-xl.jpg" type="image/jpeg" media="(min-width: 1024px)" fetchpriority="high">
+<link rel="preload" as="image" href="/i/v2/page-bg-lg.webp" type="image/webp" media="(min-width: 768px) and (max-width: 1023.98px)" fetchpriority="high">
+<link rel="preload" as="image" href="/i/v2/page-bg-sm.jpg" type="image/jpeg" media="(max-width: 767.98px)" fetchpriority="high">
+
+
+
+
+            <meta name="description" content="Buy crypto with your VISA or Mastercard credit card. Higher per-order limits, 3D Secure on every transaction, transparent fees, and the coins on the way to your wallet as soon as the authorization clears.">
+
+            <meta property="og:title" content="Buy Crypto with a Credit Card, Instantly">
+            <meta name="twitter:title" content="Buy Crypto with a Credit Card, Instantly">
+
+            <meta property="og:description" content="A credit card pays the order in seconds, ships the coins to your wallet, and gives you the limit headroom that debit and bank rails do not. Live rates, transparent fees, no surprise deductions.">
+            <meta name="twitter:description" content="A credit card pays the order in seconds, ships the coins to your wallet, and gives you the limit headroom that debit and bank rails do not. Live rates, transparent fees, no surprise deductions.">
+
+        <meta property="og:site_name" content="Switchere">
+        <meta property="og:url" content="https://switchere.com/">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="https://switchere.com/i/og-logo.png?v1">
+        <meta property="og:image" content="https://switchere.com/i/og-facebook.jpg?v1">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:site" content="@Switchere_com">
+        <meta name="twitter:image" content="https://switchere.com/i/og-logo.png">
+
+        <meta property="vk:image" content="https://switchere.com/i/og-logo.png">
+
+
+            <link rel="canonical" href="https://switchere.com">
+
+
+        <link rel="icon" href="/i/favicon/favicon.ico" sizes="32x32">
+<link rel="icon" href="/i/favicon/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/i/favicon/icon-180.png">
+
+
+
+            <link href="/dist_v2/global-XsLueyWK.css" rel="stylesheet">
+            <link rel="stylesheet" href="/dist/all_v2.0243f6fa8022.css" as="style" onload="this.rel='stylesheet'">
+
+
+
+        
+
+
+
+            
+
+        <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-82NH58T7G0&amp;cx=c&amp;gtm=4e65c0"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-N5V7B9W"></script><script>
+        (function(w, d, s, l, i) {
+            var iframeMode = false;
+
+            if (iframeMode && w.parent !== w) {
+                try {
+                    if (w.parent.location.origin === w.location.origin) {
+                        w[l] = w.parent[l] || (w.parent[l] = []);
+                        w[l].push();
+                        return;
+                    }
+                } catch (e) {/* cross-origin: проваливаемся в общий бутстрап */ }
+            }
+
+            w[l] = w[l] || [];
+            w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+            w[l].push();
+        })(window, document, 'script', 'dataLayer', 'GTM-N5V7B9W');
+        </script>
+
+
+
+
+        
+
+
+        <meta name="msvalidate.01" content="CCB2AF1592519EE70735C7A579BD7449">
+    <script async="" src="https://call.chatra.io/chatra.js"></script><style>@-webkit-keyframes chatra-chat-appear-from-bottom {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(20px) scale(.97);
+    transform: translateY(20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes chatra-chat-appear-from-bottom {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(20px) scale(.97);
+    transform: translateY(20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@-webkit-keyframes chatra-chat-appear-from-top {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-20px) scale(.97);
+    transform: translateY(-20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes chatra-chat-appear-from-top {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-20px) scale(.97);
+    transform: translateY(-20px) scale(.97);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+    transform: translateY(0) scale(1);
+  }
+}
+@-webkit-keyframes chatra-chat-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.95);
+    transform: scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-chat-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.95);
+    transform: scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-round-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.5);
+    transform: scale(.5);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-round-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.5);
+    transform: scale(.5);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-tab-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.9);
+    transform: scale(.9);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@keyframes chatra-tab-button-appear {
+  from {
+    opacity: 0;
+    -webkit-transform: scale(.9);
+    transform: scale(.9);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+@-webkit-keyframes chatra-transparent-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+@keyframes chatra-transparent-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+html.chatra-mobile-widget-expanded,
+body.chatra-mobile-widget-expanded {
+  overflow: hidden !important;
+  height: 100% !important;
+  width: 100% !important;
+  position: fixed !important;
+  margin: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+#chatra {
+  visibility: hidden;
+  opacity: 0;
+  position: fixed;
+  max-height: calc(100% - 40px);
+  max-width: calc(100% - 40px);
+  -webkit-transition: .2s linear;
+  transition: .2s linear;
+  -webkit-transition-property: visibility,opacity;
+  transition-property: visibility,opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+  display: block;
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+  padding: 0;
+  margin: 0;
+}
+@media print {
+  #chatra {
+    display: none;
+  }
+}
+#chatra__iframe {
+  color-scheme: light;
+}
+#chatra__iframe-wrapper,
+#chatra__iframe {
+  left: 0 !important;
+  top: 0 !important;
+  height: 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  min-height: 100% !important;
+  max-height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  background: transparent !important;
+  opacity: 1;
+  -webkit-transform: none;
+  transform: none;
+}
+#chatra__iframe-wrapper {
+  position: absolute;
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 10px rgba(0,0,0,0.3);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 10px rgba(0,0,0,0.3);
+  overflow: hidden !important;
+}
+#chatra #chatra__iframe-wrapper,
+#chatra.chatra--safari #chatra__iframe,
+#chatra.chatra--webkit.chatra--expanded #chatra__iframe {
+  border-radius: 12px;
+}
+#chatra.chatra--mobile-widget:not(.chatra--expanded),
+#chatra.chatra--mobile-widget:not(.chatra--expanded) * {
+  cursor: pointer;
+}
+#chatra.chatra--safari #chatra__iframe {
+  -webkit-mask-image: -webkit-gradient(linear,left top, left bottom,from(#000),to(#000));
+  -webkit-mask-image: linear-gradient(#000,#000);
+  mask-image: -webkit-gradient(linear,left top, left bottom,from(#000),to(#000));
+  mask-image: linear-gradient(#000,#000);
+  -webkit-mask-position: 50% 50%;
+  mask-position: 50% 50%;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+#chatra:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-transition: .2s linear;
+  transition: .2s linear;
+  -webkit-transition-property: -webkit-box-shadow;
+  transition-property: -webkit-box-shadow;
+  transition-property: box-shadow;
+  transition-property: box-shadow, -webkit-box-shadow;
+}
+#chatra:not(.chatra--expanded):hover #chatra__iframe-wrapper {
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 15px rgba(0,0,0,0.4);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 0 15px rgba(0,0,0,0.4);
+}
+#chatra.chatra--visible {
+  visibility: visible;
+  opacity: 1;
+}
+#chatra.chatra--animating {
+  -webkit-transition: 350ms cubic-bezier(.25,.1,0,1);
+  transition: 350ms cubic-bezier(.25,.1,0,1);
+  -webkit-transition-property: height,width,max-width,max-height,top,bottom,left,right,-webkit-transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,-webkit-transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,transform;
+  transition-property: height,width,max-width,max-height,top,bottom,left,right,transform,-webkit-transform;
+}
+#chatra.chatra--style-round:not(.chatra--expanded) #chatra__iframe-wrapper,
+#chatra.chatra--style-round.chatra--safari:not(.chatra--expanded) #chatra__iframe {
+  border-radius: 50%;
+}
+#chatra.chatra--custom-button:not(.chatra--expanded) {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none;
+  -webkit-transition: none;
+  transition: none;
+}
+#chatra.chatra--fast-toggle.chatra--style-round:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-animation: chatra-round-button-appear 150ms ease-out 50ms both;
+  animation: chatra-round-button-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--style-tab:not(.chatra--expanded) #chatra__iframe-wrapper {
+  -webkit-animation: chatra-tab-button-appear 150ms ease-out 50ms both;
+  animation: chatra-tab-button-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-animation: chatra-chat-appear 150ms ease-out 50ms both;
+  animation: chatra-chat-appear 150ms ease-out 50ms both;
+}
+#chatra.chatra--fast-toggle.chatra--transparent #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-transparent-appear;
+  animation-name: chatra-transparent-appear;
+}
+#chatra.chatra--fast-toggle.chatra--expanded:not(.chatra--mobile-widget):not(.chatra--transparent) #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-chat-appear-from-bottom;
+  animation-name: chatra-chat-appear-from-bottom;
+}
+#chatra.chatra--fast-toggle.chatra--pos-top.chatra--expanded:not(.chatra--mobile-widget):not(.chatra--transparent) #chatra__iframe-wrapper {
+  -webkit-animation-name: chatra-chat-appear-from-top;
+  animation-name: chatra-chat-appear-from-top;
+}
+#chatra.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-box-shadow: 0 0 3px rgba(0,0,0,0.1),0 5px 50px rgba(0,0,0,0.2);
+  box-shadow: 0 0 3px rgba(0,0,0,0.1),0 5px 50px rgba(0,0,0,0.2);
+}
+#chatra.chatra--side-bottom {
+  bottom: 20px;
+}
+#chatra.chatra--side-left {
+  left: 20px;
+}
+#chatra.chatra--side-left.chatra--style-tab:not(.chatra--expanded) {
+  left: 10px;
+}
+#chatra.chatra--side-right {
+  right: 20px;
+}
+#chatra.chatra--side-right.chatra--style-tab:not(.chatra--expanded) {
+  right: 10px;
+}
+#chatra.chatra--side-left.chatra--expanded {
+  bottom: 20px;
+  left: 20px;
+}
+#chatra.chatra--side-right.chatra--expanded {
+  bottom: 20px;
+  right: 20px;
+}
+#chatra.chatra--pos-right {
+  right: 20px;
+}
+#chatra.chatra--pos-left {
+  left: 20px;
+}
+#chatra.chatra--pos-center {
+  left: 50%;
+}
+#chatra.chatra--pos-top.chatra--style-tab:not(.chatra--expanded) {
+  bottom: 100%;
+  margin-bottom: -20px;
+}
+#chatra.chatra--pos-top.chatra--style-round:not(.chatra--expanded) {
+  top: 20px;
+}
+#chatra.chatra--pos-bottom:not(.chatra--expanded) {
+  bottom: 20px;
+}
+#chatra.chatra--pos-middle:not(.chatra--expanded) {
+  bottom: 50%;
+}
+#chatra.chatra--mobile-widget.chatra--expanded:not(.chatra--transparent) {
+  max-width: none;
+  max-height: none;
+  top: 0 !important;
+  bottom: 0 !important;
+}
+#chatra.chatra--mobile-widget.chatra--expanded #chatra__iframe-wrapper,
+#chatra.chatra--safari.chatra--mobile-widget.chatra--expanded #chatra__iframe,
+#chatra.chatra--webkit.chatra--mobile-widget.chatra--expanded #chatra__iframe {
+  border-radius: .1px;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-right:not(.chatra--transparent) {
+  right: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-left:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--pos-center:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--side-right:not(.chatra--transparent) {
+  right: 0;
+}
+#chatra.chatra--mobile-widget.chatra--expanded.chatra--side-left:not(.chatra--transparent) {
+  left: 0;
+}
+#chatra.chatra--transparent.chatra--expanded {
+  bottom: 10px;
+}
+#chatra.chatra--transparent.chatra--expanded #chatra__iframe-wrapper {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+#chatra.chatra--side-left.chatra--transparent,
+#chatra.chatra--pos-left.chatra--transparent {
+  left: 10px;
+}
+#chatra.chatra--side-right.chatra--transparent,
+#chatra.chatra--pos-right.chatra--transparent {
+  right: 10px;
+}
+#chatra.chatra--mobile-widget.chatra--transparent {
+  max-height: 300px;
+}
+#chatra.chatra--bg-white {
+  background: #fff;
+}
+</style></head>
+
+
+<body style="position: relative;" class="body index">
+
+            
+            <script>
+                (function() {
+                    const overlay = document.getElementById('v2-overlay');
+                    overlay.style.opacity = '1';
+
+                    setTimeout(() => {
+                        overlay.style.opacity = '0';
+                    }, 500);
+
+
+                    setTimeout(() => {
+                        overlay.remove();
+                    }, 2000);
+                })();
+            </script>
+
+        
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5V7B9W"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+
+        <div class="page js-page ">
+
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/page-bg-xl.jpg" type="image/jpeg">
+                    <source media="(min-width: 768px)" srcset="/i/v2/page-bg-lg.webp" type="image/webp">
+                    <img src="/i/v2/page-bg-sm.jpg" fetchpriority="high" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434">
+                </picture>
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header id="header" class="fixed top-0 left-0 w-full transition duration-500 text-white z-50">
+  <nav class="sw-container flex items-center justify-between h-14 sm:h-19" aria-label="Main navigation">
+      <ul class="flex items-center w-full gap-8 font-medium">
+        <li class="mr-12">
+          <a href="/" class="flex items-center min-w-36" aria-label="Main page">
+            <img src="/i/v2/logo.svg" alt="Switchere" width="146" height="22">
+          </a>
+        </li>
+
+          <li class="hidden lg:block">
+              <a href="/exchange" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Buy</a>
+          </li>
+          <li class="hidden lg:block">
+              <a href="/sell" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Sell</a>
+          </li>
+          <li class="hidden lg:block">
+              <a href="/swap" class="hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">Swap</a>
+          </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="payment-methods-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="payment-methods-menu">
+              Payment Methods
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="payment-methods-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/apple-pay" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Apple Pay
+                </a>
+                <a href="/google-pay" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Google Pay
+                </a>
+                <a href="/bank-account" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Bank Account
+                </a>
+                <a href="/debit-card" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Debit Card
+                </a>
+                <a href="/neteller" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Neteller
+                </a>
+                <a href="/paypal" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  PayPal
+                </a>
+                <a href="/revolut" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Revolut
+                </a>
+                <a href="/skrill" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Skrill
+                </a>
+                <a href="/" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300 whitespace-nowrap" role="menuitem">
+                  Credit Card
+                </a>
+            </div>
+          </div>
+        </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="resources-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="resources-menu">
+              Resources
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="resources-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/guides" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Guides
+                </a>
+                <a href="/converter" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Converter
+                </a>
+                <a href="/trading" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Trading
+                </a>
+            </div>
+          </div>
+        </li>
+
+        <li class="hidden lg:block">
+          <div class="relative inline-block group cursor-pointer">
+            <button id="nft-btn" type="button" class="flex items-center cursor-pointer py-1" aria-haspopup="menu" aria-expanded="false" aria-controls="nft-menu">
+              NFT
+                <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+
+            <div id="nft-menu" class="absolute left-0 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+                    transition-all duration-200 ease-out
+                    group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+                <a href="/nft" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Main
+                </a>
+                <a href="/nft/market" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  Explore
+                </a>
+                <a href="/nft/listing" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+                  List
+                </a>
+            </div>
+          </div>
+        </li>
+
+          <li class="grow hidden lg:flex justify-end">
+              
+  <div class="relative inline-block group cursor-pointer">
+    <button id="lang-btn" type="button" class="px-4 py-2 flex items-center cursor-pointer" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">
+        <div class="border border-[#FFFFFF33] rounded-full">
+          <img src="/i/v2/langs/eng.png" alt="eng" class="min-w-5" width="20" height="20" loading="lazy">
+        </div>
+
+        <svg class="w-4 h-4 ml-1" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </button>
+
+    <div id="lang-menu" class="absolute left-0 w-40 rounded-md bg-white shadow-lg opacity-0 scale-95 invisible
+            transition-all duration-200 ease-out
+            group-hover:opacity-100 group-hover:scale-100 group-hover:visible" role="menu">
+        <a href="/" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/eng.png" src="" class="w-5 h-5 mr-4" alt="eng" width="20" height="20" loading="lazy">
+          English
+        </a>
+        <a href="/es" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/spa.png" src="" class="w-5 h-5 mr-4" alt="spa" width="20" height="20" loading="lazy">
+          Español
+        </a>
+        <a href="/ko" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/kor.png" src="" class="w-5 h-5 mr-4" alt="kor" width="20" height="20" loading="lazy">
+          한국어
+        </a>
+        <a href="/de" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/deu.png" src="" class="w-5 h-5 mr-4" alt="deu" width="20" height="20" loading="lazy">
+          Deutsch
+        </a>
+        <a href="/uk" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/ukr.png" src="" class="w-5 h-5 mr-4" alt="ukr" width="20" height="20" loading="lazy">
+          Українська
+        </a>
+        <a href="/tr" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/tur.png" src="" class="w-5 h-5 mr-4" alt="tur" width="20" height="20" loading="lazy">
+          Türkçe
+        </a>
+        <a href="/da" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/dan.png" src="" class="w-5 h-5 mr-4" alt="dan" width="20" height="20" loading="lazy">
+          Dansk
+        </a>
+        <a href="/nl" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/nld.png" src="" class="w-5 h-5 mr-4" alt="nld" width="20" height="20" loading="lazy">
+          Nederlands
+        </a>
+        <a href="/pl" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/pol.png" src="" class="w-5 h-5 mr-4" alt="pol" width="20" height="20" loading="lazy">
+          Polski
+        </a>
+        <a href="/pt-br" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/pbr.png" src="" class="w-5 h-5 mr-4" alt="pbr" width="20" height="20" loading="lazy">
+          Português (Brasil)
+        </a>
+        <a href="/it" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/ita.png" src="" class="w-5 h-5 mr-4" alt="ita" width="20" height="20" loading="lazy">
+          Italiano
+        </a>
+        <a href="/fr" class="js-header-lang-link flex items-center px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+          <img data-lang-img="" data-src="/i/v2/langs/fra.png" src="" class="w-5 h-5 mr-4" alt="fra" width="20" height="20" loading="lazy">
+          Français
+        </a>
+    </div>
+  </div>
+
+          </li>
+
+        <li class="hidden lg:block">
+          <a href="/sign-up" class="js-header-auth-cta block ml-4 px-5 py-3 text-sm rounded-lg border border-white/15 bg-white/10 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" data-auth-text="My Account" data-guest-text="Get Started">
+            Get Started
+          </a>
+        </li>
+      </ul>
+
+
+    <button id="header-menu-btn" type="button" class="group lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600 transition-all duration-300" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open mobile menu">
+      <svg id="burger-icon" class="h-6 w-6 transition-all duration-300 group-aria-[expanded=true]:opacity-0 group-aria-[expanded=true]:rotate-90" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+      <svg id="close-icon" class="h-6 w-6 transition-all duration-300 opacity-0 absolute -rotate-90 group-aria-[expanded=true]:opacity-100 group-aria-[expanded=true]:rotate-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </nav>
+</header>
+
+<div id="header-mobile-menu" class="mob-menu-bg fixed left-1/2 transform -translate-x-1/2 w-[calc(100vw-8px)] bg-gradient-to-b from-blue-900 to-purple-900 rounded-2xl shadow-2xl opacity-0 invisible scale-95 transition-all duration-300 ease-in-out lg:hidden z-50 overflow-hidden" aria-label="Mobile menu">
+  <div class="px-3 pt-12 pb-12 overflow-y-auto scroll-smooth scrollbar-thin scrollbar-thumb-white/20 scrollbar-track-transparent">
+
+      <ul class="flex flex-col items-center gap-6">
+          <li>
+            <a href="/exchange" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Buy</a>
+          </li>
+          <li>
+            <a href="/sell" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Sell</a>
+          </li>
+          <li>
+            <a href="/swap" class="block text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 py-2 px-4">Swap</a>
+          </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-payment-methods-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-payment-methods-menu">
+            Payment Methods
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-payment-methods-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/apple-pay" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Apple Pay</a>
+              <a href="/google-pay" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Google Pay</a>
+              <a href="/bank-account" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Bank Account</a>
+              <a href="/debit-card" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Debit Card</a>
+              <a href="/neteller" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Neteller</a>
+              <a href="/paypal" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">PayPal</a>
+              <a href="/revolut" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Revolut</a>
+              <a href="/skrill" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Skrill</a>
+              <a href="/" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Credit Card</a>
+          </div>
+        </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-resources-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-resources-menu">
+            Resources
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-resources-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/guides" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Guides</a>
+              <a href="/converter" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Converter</a>
+              <a href="/trading" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Trading</a>
+          </div>
+        </li>
+
+        <li class="mobile-header-dropdown">
+          <button id="mobile-nft-btn" type="button" class="group flex items-center text-white text-xl font-medium hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-nft-menu">
+            NFT
+            <svg class="w-5 h-5 ml-2 transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div id="mobile-nft-menu" class="space-y-3 pt-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+              <a href="/nft" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Main</a>
+              <a href="/nft/market" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">Explore</a>
+              <a href="/nft/listing" class="block text-xl text-white/70 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg py-1">List</a>
+          </div>
+        </li>
+
+        <li class="w-full">
+          <a href="/sign-up" class="js-header-auth-cta block w-full px-5 py-3 rounded-lg border border-white/20 bg-white/10 hover:bg-white/20 text-white text-center font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50" data-auth-text="My Account" data-guest-text="Get Started">
+            Get Started
+          </a>
+        </li>
+
+        <li class="mt-4">
+            
+  <div class="mobile-header-dropdown">
+    <button id="mobile-lang-btn" type="button" class="group flex gap-2 justify-center items-center hover:text-gray-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 rounded-lg px-2 py-2 w-full" aria-haspopup="menu" aria-expanded="false" aria-controls="mobile-lang-menu">
+      <img src="/i/v2/langs/eng.png" alt="eng" class="min-w-5" width="20" height="20" loading="lazy">
+      <span class="text-sm text-slate-400">English</span>
+      <svg class="w-5 h-5 text-white transition-transform duration-300 group-aria-[expanded=true]:rotate-180" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </button>
+
+    <div id="mobile-lang-menu" role="menu" class="space-y-2 opacity-0 max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-center">
+      <div class="flex flex-wrap gap-2">
+          <a href="/" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/eng.png" src="" class="w-12 h-12" alt="eng" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/es" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/spa.png" src="" class="w-12 h-12" alt="spa" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/ko" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/kor.png" src="" class="w-12 h-12" alt="kor" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/de" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/deu.png" src="" class="w-12 h-12" alt="deu" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/uk" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/ukr.png" src="" class="w-12 h-12" alt="ukr" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/tr" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/tur.png" src="" class="w-12 h-12" alt="tur" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/da" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/dan.png" src="" class="w-12 h-12" alt="dan" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/nl" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/nld.png" src="" class="w-12 h-12" alt="nld" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/pl" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/pol.png" src="" class="w-12 h-12" alt="pol" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/pt-br" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/pbr.png" src="" class="w-12 h-12" alt="pbr" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/it" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/ita.png" src="" class="w-12 h-12" alt="ita" width="48" height="48" loading="lazy">
+          </a>
+          <a href="/fr" class="js-header-lang-link flex items-center p-2 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300" role="menuitem">
+            <img data-lang-img="" data-src="/i/v2/langs/fra.png" src="" class="w-12 h-12" alt="fra" width="48" height="48" loading="lazy">
+          </a>
+      </div>
+    </div>
+  </div>
+
+        </li>
+      </ul>
+  </div>
+</div>
+
+
+            <main>
+                
+
+
+                
+
+
+
+
+
+<section class="sw-container pt-6">
+  <div class="pb-12 lg:pb-24 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-y-0 lg:gap-x-12 xl:gap-x-32 relative">
+
+    <div class="lg:mt-8 xl:mt-20">
+        <h1 class="text-5xl lg:text-7xl font-medium mt-0 lg:mt-12 mb-4 sm:mb-6 text-white [&amp;&gt;span]:opacity-60 leading-[1.2]">Buy Crypto<br><span>with a Credit Card</span></h1>
+    </div>
+
+    <div class="w-full lg:w-auto flex justify-center lg:block max-[639px]:w-[calc(100%+24px)] max-[639px]:-mx-[12px] mb-8 lg:mb-0 lg:col-start-2 lg:row-span-2">
+      <div class="p-2 border-[#FFFFFF1F] border rounded-2xl backdrop-blur-2xl bg-[#FFFFFF14] inline-block w-full max-w-[450px] sm:max-w-none sm:w-auto">
+          
+    <script>
+        window._ab_hw = 1;
+    </script>
+
+
+
+<div class="js-ramp-wrapper rounded-xl min-h-[400px] sm:min-w-[450px] bg-white loading">
+    <iframe class="w-full rounded-xl overflow-hidden" src="https://switchere.com/ramp" title="Switchere Widget" style="height: 493px;"></iframe>
+</div>
+
+      </div>
+    </div>
+
+    <div>
+      <p class="text-lg md:text-xl mb-8 xl:mb-16 max-w-xl text-white/60 leading-[1.4]">Pay with the VISA or Mastercard credit card you already use, pass 3D Secure on your phone, and the coins ship to the wallet address you provide. Higher per-order ceilings than debit, the cleanest checkout on a card-funded buy.</p>
+
+      <div class="mb-8 xl:mb-24 ">
+        
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--light.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52">
+    </a>
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--light.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52">
+    </a>
+</div>
+
+      </div>
+
+        <div class="flex mb-6 pb-2 overflow-auto">
+          <img src="/i/v2/index/hero/method_google-pay.png" alt="Google Pay" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_pay-pal.png" alt="Pay Pal" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_motional.png" alt="Motional" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_visa.png" alt="VISA" class="m-auto" width="92" height="34" loading="lazy">
+          <img src="/i/v2/index/hero/method_mastercard.png" alt="Mastercard" class="m-auto" width="92" height="34" loading="lazy">
+        </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="mb-18 lg:mt-32">
+    
+<section class="sw-container">
+    <h2 class="text-white text-center text-4xl md:text-5xl font-medium mb-6 [&amp;&gt;span]:opacity-60 leading-[1.2]">How to buy crypto with a credit<br><span>card on Switchere</span></h2>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-8 lg:mb-12 text-gray-300">
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/swipe.svg" alt="swipe" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">Step-by-step guidance</span>
+        </div>
+
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/card.svg" alt="card" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">Easy credit card payments</span>
+        </div>
+
+        
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-[#FFFFFF1F] rounded-full bg-[#FFFFFF14]">
+                <img src="/i/v2/icons/btn.svg" alt="btn" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm text-white">3D Secure on every order</span>
+        </div>
+
+    </div>
+
+    <ol id="sw-how-to-by-slider" class="hide-scroll flex overflow-auto justify-around gap-8 pb-4 lg:pb-0">
+
+
+        <li class="text-center min-w-full lg:min-w-auto">
+            <div class="mb-6">
+                <picture>
+                    <source srcset="/i/v2/index/steps/step-1--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-1--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-1--desk.png" alt="Step 1 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+            </div>
+            <div class="font-light text-slate-400 mb-4">01</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Choose the cryptocurrency pair</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Select the coin you want to buy, the fiat currency, and the amount. The platform shows the exchange rate, the service fee, and the final crypto amount before you confirm.</p>
+        </li>
+        <li class="text-center min-w-full lg:min-w-auto j-lazy-slide" data-step-number="2">
+            <div class="mb-6">
+                <picture class="hidden lg:block">
+                    <source srcset="/i/v2/index/steps/step-2--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-2--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-2--desk.png" alt="Step 2 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+                <div class="j-lazy-slide-image block lg:hidden m-auto w-64 min-w-64" data-step-number="2" style="height: 327px; background: transparent;"></div>
+            </div>
+            <div class="font-light text-slate-400 mb-4">02</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Enter your crypto wallet address</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Paste the receiving address for the coin you are buying and continue to the card payment step.</p>
+        </li>
+        <li class="text-center min-w-full lg:min-w-auto j-lazy-slide" data-step-number="3">
+            <div class="mb-6">
+                <picture class="hidden lg:block">
+                    <source srcset="/i/v2/index/steps/step-3--desk.webp" type="image/webp">
+                    <source srcset="/i/v2/index/steps/step-3--desk.png" type="image/png">
+                    <img src="/i/v2/index/steps/step-3--desk.png" alt="Step 3 illustration" class="m-auto w-64 min-w-64" width="225" height="327" loading="lazy">
+                </picture>
+                <div class="j-lazy-slide-image block lg:hidden m-auto w-64 min-w-64" data-step-number="3" style="height: 327px; background: transparent;"></div>
+            </div>
+            <div class="font-light text-slate-400 mb-4">03</div>
+            <h3 class="text-lg lg:text-2xl font-medium text-white mb-4 mx-auto max-w-72">Confirm the payment and receive your crypto</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mx-auto max-w-72">Submit your card details, pass the 3D Secure check from your bank, and the coins arrive in your wallet as soon as the destination network confirms the transfer.</p>
+        </li>
+    </ol>
+
+    <div class="flex lg:hidden justify-center gap-2">
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-gradient-to-r from-[#5D5FEF] to-[#48C6EF]"></div>
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-slate-100/40"></div>
+        <div class="j-how-to-by-bullet w-6 h-1 rounded-full bg-slate-100/40"></div>
+    </div>
+</section>
+
+</div>
+
+<div class="sw-container-wrapper bg-white py-12 lg:py-28 mb-2">
+    
+
+<section class="sw-container">
+    <h2 class="text-4xl md:text-5xl font-medium text-center leading-[1.2] mb-10 [&amp;&gt;span]:text-[#4063BD]">Benefits of buying cryptocurrency<br><span>with a credit card</span></h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-6">
+        <div class="flex flex-col gap-2 md:gap-6">
+            <div class="rounded-2xl bg-gray-100/80 max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/1--mob.webp" type="image/webp" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/1--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/1.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/1.png" type="image/png">
+
+                    <img src="/i/v2/sections/benefits/1.png" alt="Payment methods" class="m-auto" width="620" height="372" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">Higher per-order ceilings</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">Credit cards typically allow larger per-transaction values than debit cards, which is the practical difference between buying a small position and building a serious one. Verified accounts unlock further headroom.</p>
+            </div>
+
+            <div class="rounded-2xl bg-gray-100/80 grow max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/2--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/2.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/2.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/2.png" alt="Dialog with client" class="m-auto" width="620" height="202" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">24/7 customer care</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">A frontline and professional customer care team is available round the clock, including for first-time card-funded orders.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-2 md:gap-6">
+            <div class="rounded-2xl bg-gray-100/80 max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/3--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/3.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/3.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/3.png" alt="Currency pair" class="m-auto" width="620" height="211" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-gray-950 mb-2 text-center">3D Secure on every transaction</h3>
+                <p class="text-lg text-gray-600 leading-relaxed text-center max-w-md m-auto mb-14">Each order passes through your bank's authentication flow - one-time SMS code, banking-app push, or in-app biometric - before the platform releases the crypto. Strong protection against unauthorized card use.</p>
+            </div>
+
+            <div class="rounded-2xl bg-[linear-gradient(108.26deg,#5D5FEF_13.74%,#48C6EF_97.27%)] md:p-8 grow max-w-md md:max-w-none m-auto">
+                <picture>
+                    <source srcset="/i/v2/sections/benefits/4--mob.webp" type="image/webp" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/4--mob.png" type="image/png" media="(max-width: 767px)">
+                    <source srcset="/i/v2/sections/benefits/4.webp" type="image/webp">
+                    <source srcset="/i/v2/sections/benefits/4.png" type="image/png">
+                    <img src="/i/v2/sections/benefits/4.png" alt="Low Fees" class="m-auto" width="555" height="315" loading="lazy">
+                </picture>
+
+                <h3 class="text-3xl font-medium text-white mb-2 text-center">Transparent, market-competitive pricing</h3>
+                <p class="text-lg text-white leading-relaxed text-center max-w-md m-auto mb-14">The exchange rate, the service fee, and the final crypto amount are shown on the confirmation screen before you submit the card. No hidden spreads, no surprise deductions.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    
+
+<section class="sw-container py-12 lg:py-28">
+    <div class="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-30 items-center">
+        <div class="">
+            <div class="relative max-w-xl mx-auto">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.webp?v=2" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.png?v=2" type="image/png">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.webp?v=2" type="image/webp">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.png?v=2" type="image/png">
+                    <img src="/i/v2/sections/mobile/img.png?v=2" alt="Switchere Mobile Interface" class="m-auto max-w-64 sm:max-w-none" width="388" height="756" loading="lazy">
+                </picture>
+            </div>
+        </div>
+
+        <div class="">
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-6 [&amp;&gt;span]:text-[#4063BD]">Switchere mobile app<br><span>credit card crypto purchases on the go</span></h2>
+            <p class="text-slate-700 max-w-xl mb-8">Buy crypto with your credit card right from your phone. The Switchere mobile app handles 3D Secure pushes from your bank on the same device, so the whole order finishes without bouncing between apps.</p>
+
+            <div class="mb-10">
+                
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--dark.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(0,0,0,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--dark.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(0,0,0,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+</div>
+
+            </div>
+
+            <div>
+                <div class="flex mb-3">
+                    <img src="/i/v2/icons/btn--black.svg" alt="Button icon" class="mr-2" width="20" height="20" loading="lazy">
+                    <div class="font-medium">All-in-one functionality</div>
+                </div>
+                <p class="text-slate-700 mb-10">Save a card for repeat orders, place new buys in a few taps, and pass 3D Secure with a single push from your banking app.</p>
+
+                <div class="flex mb-3">
+                    <img src="/i/v2/icons/swipe--black.svg" alt="Swipe icon" class="mr-2" width="20" height="20" loading="lazy">
+                    <div class="font-medium">User-friendly and fast</div>
+                </div>
+                <p class="text-slate-700">Optimized for first-time buyers and experienced holders. Smooth navigation, instant card authorization.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+
+
+
+<div id="currency-table" class="sw-container-wrapper relative">
+    <picture>
+        <source media="(min-width: 768px)" srcset="/i/v2/sections/top_currrencies/bg.jpg" type="image/jpeg">
+        <img src="/i/v2/sections/top_currrencies/bg-mob.jpg" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434" loading="lazy">
+    </picture>
+
+    <section class="sw-container py-12 lg:py-28">
+        <div class="md:flex justify-between items-end mb-4 md:mb-10">
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight text-white [&amp;&gt;span]:opacity-60 mb-8 md:mb-0 mt-6 md:mt-0 pr-10 md:pr-0">Cryptocurrencies you can buy</h2>
+
+            <a href="/exchange" class="flex gap-2 py-3 md:py-0 transition-all hover:scale-102">
+                <span class="text-white font-medium">All cryptocurrencies</span>
+                <img src="/i/v2/icons/arrow-up-right.svg" alt="away" width="18" height="18" loading="lazy">
+            </a>
+        </div>
+
+        
+
+
+<ul class="divide-y divide-white/10">
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="NOT" src="/i/currencies/NOT.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">NOT</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Notcoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+
+                <a href="https://switchere.com/exchange/buy-notcoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Notcoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="TONCOIN" src="/i/currencies/TONCOIN.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">TON</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Toncoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+
+                <a href="https://switchere.com/exchange/buy-toncoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Toncoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="BTC" src="/i/currencies/BTC.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">BTC</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Bitcoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.68%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-bitcoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Bitcoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="USDT20" src="/i/currencies/USDT20.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">USDT</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Tether
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -0.02%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-usdt20" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Tether">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="XLM" src="/i/currencies/XLM.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">XLM</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Stellar
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -2.43%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-stellar" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Stellar">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="ETH" src="/i/currencies/ETH.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">ETH</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Ethereum
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-ethereum" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Ethereum">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="SOL" src="/i/currencies/SOL.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">SOL</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Solana
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -4.08%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-sol" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Solana">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="LTC" src="/i/currencies/LTC.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">LTC</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Litecoin
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.8%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-litecoin" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Litecoin">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="TRX" src="/i/currencies/TRX.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">TRX</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        TRON
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-emerald-400">
+                        +0.15%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-trx" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now TRON">
+                    Buy now
+                </a>
+            </div>
+        </li>
+
+
+
+        <li class="flex items-center justify-between py-4 first:border-t last:border-b border-white/10">
+            <div class="flex items-center gap-4 min-w-0">
+                <img alt="XRP" src="/i/currencies/XRP.svg?v7" width="44" height="44" class="rounded-full h-11 w-11 border-2 border-white/20" loading="lazy">
+                <div class="sm:flex">
+                    <div class="text-white text-lg md:text-xl font-semibold truncate mr-4">XRP</div>
+                    <div class="text-white/60 md:text-lg truncate">
+                        Ripple
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-6">
+                    <span class="text-sm font-semibold text-rose-500">
+                        -1.01%
+                    </span>
+
+                <a href="https://switchere.com/exchange/buy-ripple" class="px-5 py-3 rounded-xl border border-[#FFFFFF1F] bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition" aria-label="Buy now Ripple">
+                    Buy now
+                </a>
+            </div>
+        </li>
+</ul>
+
+    </section>
+</div>
+
+
+
+<div class="sw-container-wrapper bg-white mb-2 py-12 lg:py-20">
+    
+<section class="sw-container mb-16 lg:mb-28">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div>
+            <div class="mb-4">
+                
+        <div class="inline-flex items-center gap-2 px-4 py-2 border border-slate-200 rounded-full bg-slate-100">
+                <img src="/i/v2/icons/card--dark.svg" alt="card" class="m-auto" width="18" height="18" loading="lazy">
+            <span class="text-sm">Step-by-step guidance</span>
+        </div>
+
+            </div>
+            <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-6 [&amp;&gt;span]:text-[#4063BD]">Safe, secure, and instant<br><span>way to buy crypto with a card</span></h2>
+            <p class="lg:pr-16">Are you ready to enter the crypto market with the simplicity of a card payment? Convert your fiat into top-performing digital currencies in turbo mode using Switchere - the cleanest credit card on-ramp for first-time buyers and seasoned holders alike. Live rates, 3D Secure on every order, and a fee structure that does not surprise you at checkout.</p>
+        </div>
+
+        <div>
+            <picture>
+                <source srcset="/i/v2/index/safe/img.webp" type="image/webp">
+                <source srcset="/i/v2/index/safe/img.png" type="image/png">
+                <img src="/i/desktop/step1-crypto-selection.png" alt="Cryptocurrency selection interface" class="m-auto" width="636" height="520" loading="lazy">
+            </picture>
+        </div>
+    </div>
+</section>
+
+
+    
+
+<section class="sw-container max-w-3xl" itemscope="" itemtype="https://schema.org/FAQPage">
+    <div class="max-w-3xl m-auto">
+        <h2 class="text-4xl md:text-5xl font-medium leading-tight mb-10 text-center">Frequently asked questions</h2>
+
+        <ul class="mb-6 md:mb-10 flex flex-col items-center">
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Can I buy crypto with a credit card?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Yes. VISA and Mastercard credit cards are supported as the primary payment method for crypto purchases on the platform. The card needs to be active, issued in a supported region, and able to authenticate via 3D Secure. No cash advance, voucher redemption, or gift card workaround required.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                How do I buy crypto with a credit card on Switchere?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Open the converter, choose the coin and the amount, paste your wallet address, and submit your card details at checkout. Pass the 3D Secure check from your bank, and the coins are released to your wallet as soon as the destination network confirms the transfer. First-time users complete a quick identity check that takes a few minutes.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                What cryptocurrencies do you support for credit card purchases?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                The supported list covers BTC, ETH, USDT, XRP, USDC, MATIC, STND, TRX, ELK, DOGE, BCH, ADA, LTC, SOL and many more. The full live list is shown directly in the converter, with a per-coin minimum and maximum tied to your verification tier.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Where can I buy Bitcoin with a credit card?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Right here. Switchere supports Bitcoin and 30+ other cryptocurrencies for direct credit card purchases. Pick BTC in the converter, enter the amount, and the platform shows the rate, the fee, and the final delivery before you submit the card.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                Will my card issuer treat the purchase as a cash advance?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Some issuers code crypto purchases as cash advances, which adds a flat fee plus daily interest from day one. Other issuers treat them as regular purchases with no extra cost. Check your card issuer's policy before the order so you know which category applies. If your card charges cash advance fees on crypto, a debit card or bank transfer is typically the cheaper end-to-end option.
+            </div>
+        </div>
+    </div>
+</li>
+
+                
+
+<li class="group js-faq-item sw-faq-details inline-block lg:px-0 mt-2 rounded-2xl focus-within:outline-1 focus-within:outline-slate-200 w-full" itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <details class="peer rounded-t-2xl overflow-hidden bg-slate-100">
+        <summary class="p-6 pb-4 flex items-center justify-between cursor-pointer select-none
+                        focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-300">
+            <h3 class="md:text-xl font-medium" itemprop="name">
+                How long does it take to receive my crypto?
+            </h3>
+            <svg class="w-6 h-6 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"></path>
+            </svg>
+        </summary>
+    </details>
+
+    <div class="bg-slate-100 rounded-b-2xl m-auto pt-3">
+        <div class="content max-h-0 opacity-0 overflow-auto px-6
+                    peer-not-open:pointer-events-none group-has-[details[open]]:opacity-100 group-not-has-[details[open]]:hide-scroll" itemscope="" itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div class="pb-4" itemprop="text">
+                Card authorization clears in seconds. After that, the platform broadcasts the crypto transfer to the network - delivery to your wallet depends on the destination chain. Bitcoin typically takes 10-30 minutes during normal load, while networks like Tron or Polygon settle in under a minute.
+            </div>
+        </div>
+    </div>
+</li>
+
+        </ul>
+
+        <div class="flex justify-center text-slate-700 text-lg">
+            <div>
+                Could not find the answer to your question? Describe your issue in &nbsp;<button class="js-faq-chat-btn text-gray-950 underline cursor-pointer">  live chat </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+
+<div class="sw-container-wrapper relative rounded-2xl overflow-hidden z-1">
+    <picture>
+        <source media="(min-width: 1024px)" srcset="/i/v2/page-bg-xl.jpg" type="image/jpeg">
+        <source media="(min-width: 768px)" srcset="/i/v2/page-bg-lg.webp" type="image/webp">
+        <img src="/i/v2/page-bg-sm.jpg" alt="bg" class="absolute top-0 left-0 right-0 -z-1 w-full h-auto" width="750" height="434" loading="lazy">
+    </picture>
+    
+    <section class="sw-container py-18">
+        <div class="container mx-auto grid lg:grid-cols-[4fr_3fr] gap-10 items-center">
+            <div>
+                <h2 class="text-white text-4xl md:text-7xl font-medium mb-6 md:mb-4 [&amp;&gt;span]:opacity-60 leading-[1.2]">Buy on the go<br><span>Anywhere. Anytime.</span></h2>
+                <p class="text-white/70 mb-6 md:mb-16 lg:text-xl">Buy crypto with your credit card from anywhere. Live rates, transparent fees, and 3D Secure on every order - the full Switchere card-buy experience in your pocket.</p>
+
+                
+
+<div class="flex justify-center md:justify-start gap-4">
+    <a href="https://switchereios.onelink.me/6HzW/iosfooter">
+        <img src="/i/v2/app-store-btn--light.png" alt="App Store" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+    <a href="https://switchereandr.onelink.me/eyrf/footerlinkios">
+        <img src="/i/v2/google-play-btn--light.png" alt="Google Play" class="m-auto transition-all hover:shadow-[0_0_20px_5px_rgba(255,255,255,0.3)] hover:scale-105 rounded-xl duration-300" width="153" height="52" loading="lazy">
+    </a>
+</div>
+
+
+                <div class="hidden lg:flex items-center gap-6 mt-16">
+                    <div class="flex items-center justify-center border-[#FFFFFF1F] border rounded-2xl backdrop-blur-2xl bg-[#FFFFFF14] p-4">
+                        <img src="/i/v2/mob-qr.jpg" alt="QR Code" class="w-24 h-24 rounded-lg shadow" loading="lazy">
+                    </div>
+                    <p class="text-gray-300 max-w-52">Scan to download the app iOS and Android</p>
+                </div>
+            </div>
+
+            <div class="flex justify-center">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.webp?v=2" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="/i/v2/sections/mobile/img.png?v=2" type="image/png">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.webp?v=2" type="image/webp">
+                    <source media="(max-width: 1023px)" srcset="/i/v2/sections/mobile/img--mob.png?v=2" type="image/png">
+                    <img src="/i/v2/sections/mobile/img.png?v=2" alt="Switchere Mobile Interface" class="m-auto max-w-64 sm:max-w-none" width="388" height="756" loading="lazy">
+                </picture>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+            </main>
+        </div>
+
+        
+
+            
+
+
+
+
+<footer class="text-white">
+  <div class="sw-container py-10 md:py-16">
+        <nav class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 md:mb-14">
+          <div class="flex gap-8 md:gap-30">
+            <ul class="space-y-4 text-sm">
+              <li>
+                <a href="/privacy-policy" class="block hover:text-white/50">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="/cookies-policy" class="block hover:text-white/50">Cookie Policy</a>
+              </li>
+              <li>
+                <a href="/aml-policy" class="block hover:text-white/50">AML/KYC Policy</a>
+              </li>
+              <li>
+                <a href="/terms-of-use" class="block hover:text-white/50">Terms of Use</a>
+              </li>
+              <li>
+                <a href="/disclaimer-and-consent" class="block hover:text-white/50">Disclaimer and Consent</a>
+              </li>
+            </ul>
+
+            <div class="space-y-4">
+              <a href="/about" class="block text-white hover:text-white/50 text-sm">About Us</a>
+              <a href="/faq" class="block text-white hover:text-white/50 text-sm">FAQ</a>
+              <a href="/contact" class="block text-white hover:text-white/50 text-sm">Contact Us</a>
+              <a href="/contact-sales" class="block text-white hover:text-white/50 text-sm">Contact Sales</a>
+            </div>
+          </div>
+
+          <div class="md:justify-self-end">
+            <h3 class="text-white/50 font-medium mb-5">Social networks</h3>
+            <div class="flex gap-5">
+              <a href="https://www.facebook.com/Switchere-111264546945092" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/facebook.svg" alt="facebook" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.instagram.com/switchere_com/" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/instagram.svg" alt="instagram" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://x.com/Switchere_com" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/x.svg" alt="x" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.linkedin.com/company/switchere/" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/linkedin.svg" alt="linkedin" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://www.reddit.com/user/switchere" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/reddit.svg" alt="reddit" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+              <a href="https://t.me/switchere" target="_blank" rel="nofollow noreferrer noopener">
+                <img src="/i/v2/icons/social/telegram.svg" alt="telegram" width="20" height="20" class="hover:scale-125 transition-all duration-300" loading="lazy">
+              </a>
+            </div>
+          </div>
+        </nav>
+
+        <div class="pt-6">
+          <img src="/i/v2/logo.svg" alt="Switchere" width="208" height="49" loading="lazy" class="mb-6">
+          <address class="text-sm text-slate-400/80 max-w-4xl mb-8 md:mb-14 leading-normal not-italic">
+            The website (www.switchere.com) is owned and operated by SH EUROPE UAB (reg. Number 306126973), LVIVO G. 25-701, VILNIUS, Lithuania. All virtual currency services on this website are provided by PAYBIS POLAND Sp. z o.o. (reg. Number 0001041711), Hoża 86/210, Warsaw, Poland, 00-682 and its affiliated entities.
+          </address>
+
+          <p class="text-sm text-slate-400/80">
+            © 2026 Switchere. All rights reserved.
+          </p>
+        </div>
+  </div>
+</footer>
+
+    <div class="js-notification print:hidden fixed inset-x-0 bottom-0 w-full py-4 bg-[#5D5FEF] text-white z-[100] transition-all duration-500 shadow-[0_-5px_10px_-5px_rgba(0,0,0,0.7)]">
+    <div>
+        <div class="flex items-center justify-center flex-col md:flex-row">
+            <div class="flex items-center justify-center px-2">
+                <div class="w-6 min-w-6 h-6 ">
+                    <img src="/i/notify_cookie.svg" aria-hidden="true" width="24" height="24" loading="lazy">
+                </div>
+
+                <p class="mb-0 px-5">
+                    Our website uses cookies. <a href="/cookies-policy" class="text-white underline hover:text-white" alt="Cookies policy"> Our Cookie Policy </a>
+                </p>
+            </div>
+
+            <button type="button" class="js-notify-cookies-hide rounded font-medium bg-white text-[#5D5FEF] min-w-[150px] h-[38px] w-full max-w-[350px] mt-2.5 md:w-auto md:max-w-none md:mt-0 hover:shadow-[0_5px_10px_2px_rgba(0,0,0,0.2)]" data-hide-flag="_gdpr">
+                Accept
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    var notifyButton = document.querySelector('.js-notify-cookies-hide');
+
+    notifyButton.addEventListener('click', function () {
+        document.cookie = '_gdpr=1; expires=' + new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toUTCString() + '; path=/';
+        const notification = document.querySelector('.js-notification');
+        notification.remove();
+    });
+</script>
+
+
+
+        
+
+    
+
+
+
+
+        
+
+
+
+        <script>
+            window.mergeDeep=function r(...e){const c=r=>r&&"object"==typeof r;return e.reduce((e,o)=>(Object.keys(o).forEach(t=>{const n=e[t],a=o[t];Array.isArray(n)&&Array.isArray(a)?e[t]=n.concat(...a):c(n)&&c(a)?e[t]=r(n,a):e[t]=a}),e),{})};
+        </script>
+
+            <script src="/dist_v2/global-Dji3JJB-.js" type="module"></script>
+
+        
+
+
+        <script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"onramp_query_params":{},"sdk_widget_params":{}});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"features":["akurateco_iframe","akurateco_save_card","basic_verify","cabinet","changelly_swap","checkout_payout_billing_address","client_balances","client_deletion","client_wallets","crypto_ultra_fast","download_app_banner","footer_seo_link","google_one_tap","korean_won_local_banking","mobile_facebook_signin","mobile_home_page","mobile_navbar","neteller","new_link_footer","new_main_page","new_ramp","new_widget_withdrawal","nft","nuvei_iframe","partner_generate_url","partner_transactions","partner_widget_playground","payin_card_token","price_pages","push_notifications","rate_limiter_enabled","referral_widget","registration","slider_registration","sumsub_address_verify","sumsub_card_verify","switchere_widget","tether_landing","widget_sell","xgo_rates_and_counter"]});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"client_data":{"limit_level":"unverified","is_authorized":false,"country_by_ip":"IN","referrer_id":"","partner_id":"","nft_cart_count":0}});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"google_client_id":"693789394305-cqgjqib8d4sf7vqq633pc1m70n6iiocl.apps.googleusercontent.com"});</script><script>var JS_PARAMS = JS_PARAMS || {}; JS_PARAMS = mergeDeep(JS_PARAMS, {"is_chatra_required":1});</script>
+        <script src="/dist_v2/index-CyGM9ZPm.js" type="module"></script><script src="/dist_v2/ramp-wrapper-CFVUW1nb.js" type="module"></script><script src="/dist_v2/header-D1R2MikX.js" type="module"></script><script>
+    document.addEventListener('DOMContentLoaded', function() {
+
+
+    });
+</script>
+
+    
+
+<div class="j-chatra-button chatra-button"></div><div class="chatra--webkit chatra--side-bottom chatra--pos-right chatra--custom-button chatra--style-round chatra--visible" id="chatra" data-turbolinks-permanent="" style="width: 60px; height: 60px; transform: none; z-index: 9999;"><div id="chatra__iframe-wrapper"><iframe frameborder="0" id="chatra__iframe" allowtransparency="true" title="Chatra live chat" allow="autoplay" src="https://chat.chatra.io/?isModern=true#hostId=eCgfaxk8SEjMLaGLz&amp;mode=widget&amp;clientId=60dmuSZ7r22KnT_3cqZGdcgV8TDL3z0W1ieGCbAl&amp;buttonType=round&amp;lang=en&amp;currentPage=https%3A%2F%2Fswitchere.com%2F&amp;currentPageTitle=Buy%20Crypto%20with%20a%20Credit%20Card%20Instantly%20%7C%20Switchere&amp;prevPage=https%3A%2F%2Fwww.bing.com%2F&amp;referrer=https%3A%2F%2Fwww.bing.com%2F" style="width: 380px; height: 600px; position: absolute;"></iframe></div></div></body>

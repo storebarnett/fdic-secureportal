@@ -1,0 +1,437 @@
+Build a cutting-edge crypto fintech landing page inspired by the premium visual style and UX quality of Switchere.com.
+
+IMPORTANT:
+Do NOT clone or reproduce Switchere directly.
+Do NOT recreate their exact branding, copywriting, assets, or legal structure.
+Instead, recreate the same level of visual sophistication, motion quality, spacing discipline, and modern fintech UI architecture.
+
+The goal is to build a premium, scalable, production-quality landing page with elite UX polish.
+
+---------------------------------------------------
+TECH STACK
+---------------------------------------------------
+
+Use:
+
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- shadcn/ui
+- Lucide React Icons
+
+Project must be:
+- fully responsive
+- component-driven
+- accessible
+- scalable
+- dark-mode optimized
+- high performance
+- cleanly structured
+
+---------------------------------------------------
+DESIGN LANGUAGE
+---------------------------------------------------
+
+Overall aesthetic:
+- premium crypto fintech
+- dark futuristic UI
+- soft luxury feel
+- glassmorphism
+- subtle gradients
+- restrained animations
+- minimal but polished
+- spacious layouts
+- oversized typography
+- floating translucent cards
+
+Visual style inspiration:
+- Switchere
+- Stripe
+- Linear
+- Vercel
+- Coinbase modern landing pages
+
+---------------------------------------------------
+COLOR SYSTEM
+---------------------------------------------------
+
+Background colors:
+- #030712
+- #0F172A
+- #111827
+
+Accent gradients:
+- #5D5FEF
+- #4063BD
+- #48C6EF
+- rgba blues/purples
+
+Text hierarchy:
+- primary: rgba(255,255,255,0.95)
+- secondary: rgba(255,255,255,0.7)
+- muted: rgba(255,255,255,0.5)
+
+Borders:
+- subtle white transparency
+- rgba(255,255,255,0.08)
+- rgba(255,255,255,0.12)
+
+---------------------------------------------------
+TYPOGRAPHY
+---------------------------------------------------
+
+Use:
+- Inter font
+
+Typography style:
+- large headings
+- bold but not extra-bold
+- clean spacing
+- tight line-height
+- minimal text density
+
+Hero heading:
+- very large
+- responsive scaling
+- 56px–96px desktop
+- 36px mobile
+
+Use strong visual hierarchy.
+
+---------------------------------------------------
+LAYOUT PHILOSOPHY
+---------------------------------------------------
+
+Every section should breathe.
+
+Use:
+- generous vertical spacing
+- large padding
+- constrained content width
+- centered layouts
+- layered cards
+- floating effects
+
+Avoid:
+- cramped layouts
+- too much text
+- overcomplicated visuals
+- excessive borders
+
+Container width:
+- max-w-7xl
+
+---------------------------------------------------
+MOTION SYSTEM
+---------------------------------------------------
+
+Use Framer Motion carefully.
+
+Animation style:
+- subtle
+- elegant
+- soft transitions
+- opacity fades
+- slight upward motion
+- hover scaling
+- glow expansion
+
+DO NOT:
+- overanimate
+- use flashy effects
+- use parallax everywhere
+- use chaotic motion
+
+Preferred transitions:
+- 250ms–350ms
+- ease-out
+
+Hover behavior:
+- scale 1.02–1.05
+- soft shadow glow
+- border brightening
+
+---------------------------------------------------
+GLOBAL EFFECTS
+---------------------------------------------------
+
+Use:
+- backdrop blur
+- translucent cards
+- radial gradient glows
+- layered backgrounds
+- subtle grid overlays
+- soft shadows
+
+Cards should feel:
+- floating
+- premium
+- lightweight
+
+Border radius system:
+- cards: 24px
+- buttons: 16px
+- pills: full rounded
+
+---------------------------------------------------
+SITE STRUCTURE
+---------------------------------------------------
+
+Build these sections:
+
+1. Sticky Navbar
+2. Hero Section
+3. Trust Indicators
+4. Feature Grid
+5. Benefits Section
+6. Crypto Purchase Widget Mockup
+7. Mobile App Section
+8. Statistics Section
+9. Testimonials
+10. FAQ Accordion
+11. CTA Banner
+12. Footer
+
+---------------------------------------------------
+NAVBAR
+---------------------------------------------------
+
+Navbar should:
+- be transparent initially
+- become slightly blurred on scroll
+- sticky/fixed
+- contain dropdown menus
+- support mobile drawer navigation
+
+Desktop:
+- elegant spacing
+- subtle hover effects
+
+Mobile:
+- fullscreen slide/fade menu
+- blurred background
+- accordion dropdowns
+- animated open/close
+
+Navbar buttons:
+- glassmorphism
+- gradient hover states
+
+---------------------------------------------------
+HERO SECTION
+---------------------------------------------------
+
+This is the most important section.
+
+Layout:
+- left text content
+- right floating fintech UI cards
+
+Include:
+- massive headline
+- supporting paragraph
+- primary CTA
+- secondary CTA
+- trust badges
+- floating UI elements
+- glow effects
+
+Hero visual should simulate:
+- crypto purchase interface
+- charts
+- token cards
+- floating analytics
+
+Use layered depth.
+
+Background:
+- radial gradients
+- blurred glow orbs
+- subtle grid
+
+---------------------------------------------------
+FEATURE GRID
+---------------------------------------------------
+
+Use:
+- 3-column responsive layout
+- glass cards
+- hover animations
+- iconography
+
+Each feature card:
+- icon
+- title
+- short description
+- subtle hover lift
+
+---------------------------------------------------
+BENEFITS SECTION
+---------------------------------------------------
+
+Alternating layout:
+- text left / visual right
+- visual left / text right
+
+Include:
+- floating dashboards
+- analytics cards
+- token visuals
+- secure transaction visuals
+
+---------------------------------------------------
+PURCHASE WIDGET MOCKUP
+---------------------------------------------------
+
+Create a modern crypto purchase card UI.
+
+Features:
+- currency dropdown
+- amount field
+- token selection
+- animated conversion display
+- buy button
+- floating stats
+
+Must look:
+- premium
+- futuristic
+- trustworthy
+
+This is a VISUAL component only.
+No backend required.
+
+---------------------------------------------------
+TESTIMONIALS
+---------------------------------------------------
+
+Use:
+- horizontally scrolling cards OR grid
+
+Cards:
+- avatar
+- name
+- role
+- quote
+
+Style:
+- glass cards
+- subtle gradients
+- soft borders
+
+---------------------------------------------------
+FAQ
+---------------------------------------------------
+
+Use semantic accessible accordions.
+
+Requirements:
+- smooth expand/collapse
+- animated chevron rotation
+- lightweight implementation
+
+---------------------------------------------------
+FOOTER
+---------------------------------------------------
+
+Large premium footer:
+- multi-column
+- newsletter form
+- social icons
+- legal links
+- soft divider lines
+
+---------------------------------------------------
+RESPONSIVENESS
+---------------------------------------------------
+
+Extremely important.
+
+Optimize for:
+- mobile first
+- tablet
+- desktop
+- ultra-wide
+
+On mobile:
+- stacked layouts
+- reduced motion intensity
+- proper spacing
+- readable typography
+
+---------------------------------------------------
+PERFORMANCE REQUIREMENTS
+---------------------------------------------------
+
+Optimize for:
+- fast loading
+- minimal layout shift
+- reusable components
+- clean code
+- accessibility
+- semantic HTML
+
+Avoid:
+- giant dependency bloat
+- unnecessary packages
+- excessive animations
+- inline styles everywhere
+
+---------------------------------------------------
+COMPONENT STRUCTURE
+---------------------------------------------------
+
+Use architecture like:
+
+/components
+  /layout
+  /sections
+  /ui
+
+Reusable UI components:
+- Button
+- GlassCard
+- GradientBadge
+- SectionHeading
+- GlowBackground
+- FloatingCard
+- AnimatedContainer
+
+---------------------------------------------------
+DO NOT GENERATE
+---------------------------------------------------
+
+DO NOT include:
+- analytics
+- tracking scripts
+- GTM
+- chat widgets
+- SEO spam
+- unnecessary libraries
+- huge Tailwind utility duplication
+- fake backend systems
+- crypto APIs
+- authentication
+- payment processing
+- legal boilerplate
+
+---------------------------------------------------
+FINAL QUALITY TARGET
+---------------------------------------------------
+
+The final result should feel:
+- premium
+- modern
+- luxurious
+- trustworthy
+- highly polished
+- startup-investor quality
+- visually competitive with elite fintech startups
+
+The codebase must be:
+- clean
+- modular
+- scalable
+- maintainable
+- production ready
