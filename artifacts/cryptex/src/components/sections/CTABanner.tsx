@@ -36,7 +36,7 @@ export default function CTABanner() {
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <motion.a
-                href="#"
+                href="/signup"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white font-semibold text-sm"
@@ -46,7 +46,7 @@ export default function CTABanner() {
                 <ArrowRight className="w-4 h-4" />
               </motion.a>
               <motion.a
-                href="#"
+                href="/signup"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white/80 font-semibold text-sm"

@@ -49,7 +49,7 @@ export default function GovBanner() {
                 </div>
                 <div>
                   <p className="text-[12px] font-semibold text-white/90 mb-0.5">
-                    The .gov means it's official.
+                    The .replit.app means it's official.
                   </p>
                   <p className="text-[11px] text-white/50 leading-relaxed">
                     Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.

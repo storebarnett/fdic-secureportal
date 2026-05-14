@@ -97,7 +97,7 @@ export default function Navbar() {
         }}
       >
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <a href="#" className="flex items-center gap-3">
+          <a href="/" className="flex items-center gap-3">
             <img
               src="/fdic-icon.webp"
               alt="FDIC"
@@ -205,10 +205,10 @@ export default function Navbar() {
                 </div>
               ))}
               <div className="mt-auto pt-8 flex flex-col gap-3">
-                <a href="#" className="text-center py-3 rounded-2xl border border-white/10 text-white/80 text-sm font-medium">
+                <a href="/login" className="text-center py-3 rounded-2xl border border-white/10 text-white/80 text-sm font-medium">
                   Log in
                 </a>
-                <a href="#" className="text-center py-3 rounded-2xl text-white text-sm font-semibold"
+                <a href="/signup" className="text-center py-3 rounded-2xl text-white text-sm font-semibold"
                   style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)" }}>
                   Get Protected
                 </a>

@@ -157,7 +157,7 @@ export default function Hero() {
                 color: "#8B8EF8",
               }}
             >
-              <img src="/fdic-icon.webp" alt="FDIC" className="w-4 h-4 rounded-full object-cover" />
+              <img src="/fdic-nobg.png" alt="FDIC" className="w-4 h-4 object-contain" />
               Federally insured fraud protection since 1933
             </motion.div>
 
@@ -175,7 +175,7 @@ export default function Hero() {
 
             <div className="flex flex-wrap gap-4 mb-12">
               <motion.a
-                href="#"
+                href="/signup"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white font-semibold text-sm"
@@ -188,7 +188,7 @@ export default function Hero() {
                 <ArrowRight className="w-4 h-4" />
               </motion.a>
               <motion.a
-                href="#"
+                href="/dashboard"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl text-white/80 font-semibold text-sm border border-white/10 hover:border-white/20 hover:text-white transition-all duration-200"

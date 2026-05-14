@@ -102,7 +102,7 @@ export default function FAQ() {
               If your question isn't covered here, our security specialists are available 24/7 and typically respond within 3 minutes.
             </p>
             <a
-              href="#"
+              href="/signup"
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#5D5FEF] hover:text-[#48C6EF] transition-colors"
             >
               Contact Security Team

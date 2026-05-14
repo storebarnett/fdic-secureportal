@@ -88,7 +88,7 @@ export default function MobileApp() {
               </div>
               <div className="flex flex-wrap gap-4">
                 <motion.a
-                  href="#"
+                  href="/signup"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
                   className="flex items-center gap-3 px-6 py-3.5 rounded-2xl"
@@ -101,7 +101,7 @@ export default function MobileApp() {
                   </div>
                 </motion.a>
                 <motion.a
-                  href="#"
+                  href="/signup"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
                   className="flex items-center gap-3 px-6 py-3.5 rounded-2xl"
