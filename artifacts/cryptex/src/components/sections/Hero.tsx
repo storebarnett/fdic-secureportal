@@ -146,21 +146,6 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1, duration: 0.5 }}
-              className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-xs font-semibold mb-8"
-              style={{
-                background: "rgba(93,95,239,0.1)",
-                border: "1px solid rgba(93,95,239,0.25)",
-                color: "#8B8EF8",
-              }}
-            >
-              <img src="/fdic-nobg.png" alt="FDIC" className="w-4 h-4 object-contain" />
-              Federally insured fraud protection since 1933
-            </motion.div>
-
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] tracking-tight mb-6">
               Secure suspicious{" "}
               <span style={{ background: "linear-gradient(135deg, #5D5FEF, #48C6EF)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
