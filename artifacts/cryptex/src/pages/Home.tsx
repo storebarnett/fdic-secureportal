@@ -1,3 +1,4 @@
+import GovBanner from "@/components/sections/GovBanner";
 import Navbar from "@/components/sections/Navbar";
 import Hero from "@/components/sections/Hero";
 import TrustIndicators from "@/components/sections/TrustIndicators";
@@ -15,6 +16,7 @@ import Footer from "@/components/sections/Footer";
 export default function Home() {
   return (
     <div className="min-h-screen" style={{ background: "#030712" }}>
+      <GovBanner />
       <Navbar />
       <Hero />
       <TrustIndicators />
