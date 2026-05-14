@@ -251,7 +251,7 @@ export default function SOCFeed() {
             </div>
           </div>
 
-          <div className="grid grid-cols-4 gap-0 border-b border-white/5">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-0 border-b border-white/5">
             {[
               { label: "Transactions Monitored", value: stats.total.toLocaleString(), icon: Activity, color: "#5D5FEF" },
               { label: "Volume Processed", value: `$${(stats.volume / 1e6).toFixed(1)}M`, icon: Shield, color: "#48C6EF" },
@@ -260,7 +260,7 @@ export default function SOCFeed() {
             ].map((s, i) => {
               const Icon = s.icon;
               return (
-                <div key={s.label} className={`px-5 py-4 ${i < 3 ? "border-r border-white/5" : ""}`}>
+                <div key={s.label} className={`px-5 py-4 ${i % 2 === 0 ? "border-r border-white/5" : ""} ${i < 2 ? "border-b sm:border-b-0 border-white/5" : ""} ${i === 1 ? "sm:border-r border-white/5" : ""}`}>
                   <div className="flex items-center gap-2 mb-1">
                     <Icon className="w-3.5 h-3.5" style={{ color: s.color }} />
                     <span className="text-[10px] text-white/35 uppercase tracking-widest">{s.label}</span>
@@ -280,42 +280,46 @@ export default function SOCFeed() {
             })}
           </div>
 
-          <div className="px-4 py-2 border-b border-white/5">
-            <div
-              className="grid gap-3 px-2 py-1"
-              style={{ gridTemplateColumns: "1fr 110px 120px 90px 80px 100px" }}
-            >
-              {["Transaction / Institution", "Channel", "Amount", "Risk", "Time", "Status"].map((h) => (
-                <span key={h} className="text-[10px] font-semibold text-white/25 uppercase tracking-widest">{h}</span>
-              ))}
-            </div>
-          </div>
-
-          <div className="relative overflow-hidden" style={{ height: "420px" }}>
-            <div className="absolute inset-x-0 bottom-0 h-20 z-10 pointer-events-none"
-              style={{ background: "linear-gradient(to top, rgba(10,15,30,0.95), transparent)" }} />
-            <div className="overflow-y-auto h-full px-4 py-2 space-y-0.5 scrollbar-thin"
-              style={{ scrollbarWidth: "none" }}>
-              <AnimatePresence initial={false} mode="popLayout">
-                {events.map((tx) => (
-                  <TxRow key={tx.id} tx={tx} isNew={newIds.has(tx.id)} />
-                ))}
-              </AnimatePresence>
-            </div>
-          </div>
-
-          <div className="px-6 py-3 border-t border-white/5 flex items-center justify-between">
-            <div className="flex items-center gap-4">
-              {Object.entries(statusConfig).map(([status, cfg]) => (
-                <div key={status} className="flex items-center gap-1.5">
-                  <div className="w-1.5 h-1.5 rounded-full" style={{ background: cfg.dot }} />
-                  <span className="text-[10px] text-white/30">{status}</span>
+          <div className="overflow-x-auto">
+            <div style={{ minWidth: "640px" }}>
+              <div className="px-4 py-2 border-b border-white/5">
+                <div
+                  className="grid gap-3 px-2 py-1"
+                  style={{ gridTemplateColumns: "1fr 110px 120px 90px 80px 100px" }}
+                >
+                  {["Transaction / Institution", "Channel", "Amount", "Risk", "Time", "Status"].map((h) => (
+                    <span key={h} className="text-[10px] font-semibold text-white/25 uppercase tracking-widest">{h}</span>
+                  ))}
                 </div>
-              ))}
+              </div>
+
+              <div className="relative overflow-hidden" style={{ height: "420px" }}>
+                <div className="absolute inset-x-0 bottom-0 h-20 z-10 pointer-events-none"
+                  style={{ background: "linear-gradient(to top, rgba(10,15,30,0.95), transparent)" }} />
+                <div className="overflow-y-auto h-full px-4 py-2 space-y-0.5"
+                  style={{ scrollbarWidth: "none" }}>
+                  <AnimatePresence initial={false} mode="popLayout">
+                    {events.map((tx) => (
+                      <TxRow key={tx.id} tx={tx} isNew={newIds.has(tx.id)} />
+                    ))}
+                  </AnimatePresence>
+                </div>
+              </div>
+
+              <div className="px-6 py-3 border-t border-white/5 flex items-center justify-between gap-4">
+                <div className="flex items-center gap-3 flex-wrap">
+                  {Object.entries(statusConfig).map(([status, cfg]) => (
+                    <div key={status} className="flex items-center gap-1.5">
+                      <div className="w-1.5 h-1.5 rounded-full" style={{ background: cfg.dot }} />
+                      <span className="text-[10px] text-white/30">{status}</span>
+                    </div>
+                  ))}
+                </div>
+                <span className="text-[10px] font-mono text-white/25 whitespace-nowrap">
+                  {INTERVAL_MS}ms · {MAX_ROWS} rows
+                </span>
+              </div>
             </div>
-            <span className="text-[10px] font-mono text-white/25">
-              Refresh interval: {INTERVAL_MS}ms · Max rows: {MAX_ROWS}
-            </span>
           </div>
         </motion.div>
       </div>

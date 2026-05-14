@@ -72,10 +72,10 @@ export default function Features() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.07, duration: 0.5 }}
-              className="group relative flex gap-8 py-8 pr-8"
+              className={`group relative flex gap-8 py-8 pr-0 lg:pr-8 ${i % 2 === 0 ? "lg:border-r" : ""}`}
               style={{
                 borderTop: "1px solid rgba(255,255,255,0.06)",
-                borderRight: i % 2 === 0 ? "1px solid rgba(255,255,255,0.06)" : "none",
+                borderColor: "rgba(255,255,255,0.06)",
               }}
             >
               <div

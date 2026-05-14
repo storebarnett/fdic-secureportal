@@ -151,7 +151,7 @@ function ProfileSetup({ onComplete }: { onComplete: (p: Profile) => void }) {
 
         <form onSubmit={handleSubmit} className="rounded-3xl p-7 space-y-5"
           style={{ background: "rgba(15,23,42,0.7)", border: "1px solid rgba(255,255,255,0.08)" }}>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <ProfileField label="First name" field="firstName" placeholder="Jane" icon={User} value={form.firstName} error={errors.firstName} onChange={handleChange} />
             <ProfileField label="Last name" field="lastName" placeholder="Smith" icon={User} value={form.lastName} error={errors.lastName} onChange={handleChange} />
           </div>
@@ -250,7 +250,7 @@ function TxCard({ tx, profile }: { tx: typeof CARD_TX | typeof ACH_TX; profile: 
             className="overflow-hidden"
           >
             <div className="px-5 pb-5 pt-0 border-t border-white/5">
-              <div className="grid grid-cols-3 gap-3 mt-4 mb-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-4 mb-4">
                 {[
                   { label: "Date & Time", value: `${tx.date}, ${tx.timestamp}` },
                   { label: "Routing Number", value: tx.routing },

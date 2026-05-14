@@ -156,7 +156,7 @@ export default function Navbar() {
             className="fixed inset-0 z-40 lg:hidden"
             style={{ background: "rgba(3,7,18,0.98)", backdropFilter: "blur(20px)" }}
           >
-            <div className="flex flex-col h-full pt-20 px-6 pb-8 overflow-y-auto">
+            <div className="flex flex-col h-full pt-24 px-6 pb-8 overflow-y-auto">
               <div className="flex items-center gap-3 mb-8 pb-6 border-b border-white/5">
                 <img src="/fdic-icon.webp" alt="FDIC" className="w-10 h-10 rounded-full object-cover" />
                 <div>

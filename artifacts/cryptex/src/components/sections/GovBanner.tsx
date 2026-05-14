@@ -14,9 +14,10 @@ export default function GovBanner() {
           aria-expanded={open}
         >
           <span className="text-base leading-none" aria-hidden="true">🇺🇸</span>
-          <span className="text-[11px] text-white/60 font-medium">
+          <span className="text-[11px] text-white/60 font-medium hidden xs:inline sm:inline">
             An official website of the United States government
           </span>
+          <span className="text-[11px] text-white/60 font-medium xs:hidden sm:hidden">Official U.S. Gov site</span>
           <span className="flex items-center gap-0.5 text-[11px] text-[#48C6EF] font-medium ml-0.5 underline underline-offset-2 decoration-dotted group-hover:text-[#7dd3fc] transition-colors">
             Here's how you know
             <ChevronDown

@@ -109,7 +109,7 @@ export default function FAQ() {
             </a>
           </motion.div>
 
-          <div className="rounded-3xl overflow-hidden" style={{ background: "rgba(15,23,42,0.4)", border: "1px solid rgba(255,255,255,0.07)", padding: "8px 24px" }}>
+          <div className="rounded-3xl overflow-hidden px-4 sm:px-6 py-2" style={{ background: "rgba(15,23,42,0.4)", border: "1px solid rgba(255,255,255,0.07)" }}>
             {faqs.map((item, i) => (
               <FAQItem key={item.q} q={item.q} a={item.a} index={i} />
             ))}

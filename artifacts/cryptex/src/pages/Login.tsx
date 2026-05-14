@@ -39,7 +39,7 @@ export default function Login() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="w-full max-w-md relative z-10"
       >
-        <div className="rounded-3xl p-8" style={{ background: "rgba(15,23,42,0.8)", border: "1px solid rgba(255,255,255,0.09)", backdropFilter: "blur(32px)", boxShadow: "0 40px 100px rgba(0,0,0,0.5), 0 0 60px rgba(93,95,239,0.08)" }}>
+        <div className="rounded-3xl px-6 py-8 sm:p-8" style={{ background: "rgba(15,23,42,0.8)", border: "1px solid rgba(255,255,255,0.09)", backdropFilter: "blur(32px)", boxShadow: "0 40px 100px rgba(0,0,0,0.5), 0 0 60px rgba(93,95,239,0.08)" }}>
           <div className="flex flex-col items-center mb-8">
             <img src="/fdic-icon.webp" alt="FDIC" className="w-14 h-14 rounded-full object-cover mb-4" style={{ boxShadow: "0 0 30px rgba(93,95,239,0.3)" }} />
             <h1 className="text-2xl font-bold text-white tracking-tight">Welcome back</h1>

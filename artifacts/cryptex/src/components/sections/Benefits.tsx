@@ -122,7 +122,7 @@ const benefits = [
 export default function Benefits() {
   return (
     <section className="py-24 lg:py-32">
-      <div className="max-w-7xl mx-auto px-6 flex flex-col gap-24">
+      <div className="max-w-7xl mx-auto px-6 flex flex-col gap-16 lg:gap-24">
         {benefits.map((b, i) => (
           <motion.div
             key={b.tag}

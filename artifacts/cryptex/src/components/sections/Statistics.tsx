@@ -52,7 +52,7 @@ function StatItem({ value, suffix, prefix, label, sublabel, index }: typeof stat
       transition={{ delay: index * 0.1, duration: 0.5 }}
       className="text-center"
     >
-      <div className="text-5xl lg:text-6xl font-bold tracking-tight mb-2"
+      <div className="text-4xl lg:text-6xl font-bold tracking-tight mb-2"
         style={{ background: "linear-gradient(135deg, #fff 60%, rgba(255,255,255,0.5))", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
         {prefix}{isDecimal ? `${count}.${String(value).split(".")[1]}` : count.toLocaleString()}{suffix}
       </div>

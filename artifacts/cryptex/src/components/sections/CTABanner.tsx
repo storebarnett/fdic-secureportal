@@ -10,7 +10,7 @@ export default function CTABanner() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative rounded-3xl overflow-hidden p-12 lg:p-20 text-center"
+          className="relative rounded-3xl overflow-hidden px-6 py-12 sm:p-12 lg:p-20 text-center"
           style={{ background: "linear-gradient(135deg, rgba(93,95,239,0.2), rgba(64,99,189,0.25), rgba(72,198,239,0.15))", border: "1px solid rgba(93,95,239,0.25)" }}
         >
           <div className="absolute inset-0 pointer-events-none">
@@ -28,7 +28,7 @@ export default function CTABanner() {
                 style={{ boxShadow: "0 0 40px rgba(93,95,239,0.25)" }}
               />
             </div>
-            <h2 className="text-4xl lg:text-6xl font-bold text-white tracking-tight mb-5">
+            <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight mb-5">
               Start protecting your institution today
             </h2>
             <p className="text-xl text-white/60 max-w-2xl mx-auto mb-10">

@@ -78,7 +78,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="lg:col-span-3 grid sm:grid-cols-4 gap-8">
+          <div className="lg:col-span-3 grid grid-cols-2 sm:grid-cols-4 gap-8">
             {Object.entries(footerLinks).map(([category, links]) => (
               <div key={category}>
                 <h4 className="text-xs font-semibold text-white/50 uppercase tracking-wider mb-4">{category}</h4>
