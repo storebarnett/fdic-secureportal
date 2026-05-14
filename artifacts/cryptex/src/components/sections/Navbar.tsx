@@ -124,11 +124,11 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden lg:flex items-center gap-3">
-            <a href="#" className="text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium px-4 py-2">
+            <a href="/login" className="text-white/70 hover:text-white transition-colors duration-200 text-sm font-medium px-4 py-2">
               Log in
             </a>
             <a
-              href="#"
+              href="/signup"
               className="text-sm font-semibold px-5 py-2.5 rounded-2xl text-white transition-all duration-200 hover:scale-105"
               style={{ background: "linear-gradient(135deg, #5D5FEF, #4063BD)", boxShadow: "0 0 20px rgba(93,95,239,0.3)" }}
             >

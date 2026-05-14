@@ -4,8 +4,9 @@ import TrustIndicators from "@/components/sections/TrustIndicators";
 import Features from "@/components/sections/Features";
 import Benefits from "@/components/sections/Benefits";
 import PurchaseWidget from "@/components/sections/PurchaseWidget";
-import MobileApp from "@/components/sections/MobileApp";
+import SOCFeed from "@/components/sections/SOCFeed";
 import Statistics from "@/components/sections/Statistics";
+import MobileApp from "@/components/sections/MobileApp";
 import Testimonials from "@/components/sections/Testimonials";
 import FAQ from "@/components/sections/FAQ";
 import CTABanner from "@/components/sections/CTABanner";
@@ -20,6 +21,7 @@ export default function Home() {
       <Features />
       <Benefits />
       <PurchaseWidget />
+      <SOCFeed />
       <Statistics />
       <MobileApp />
       <Testimonials />
